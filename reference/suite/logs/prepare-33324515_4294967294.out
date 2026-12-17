@@ -1,0 +1,10 @@
+READY /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right (24 sequence tasks; each contains 2 roles)
+READY /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below (24 sequence tasks; each contains 2 roles)
+READY /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background (24 sequence tasks; each contains 2 roles)
+READY /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording (24 sequence tasks; each contains 2 roles)
+READY /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/whatsup_left_right (50 sequence tasks; each contains 2 roles)
+READY /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path (5 sequence tasks; each contains 2 roles)
+READY /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig (5 sequence tasks; each contains 2 roles)
+Submitted workers: 33324744
+Submitted report: 33324746
+Prepared suite: 156 pending tasks, 0 preparation failures

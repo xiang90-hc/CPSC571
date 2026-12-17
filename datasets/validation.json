@@ -1,0 +1,6 @@
+{
+  "source_jpegs": 144,
+  "model_input_paths": 532,
+  "distinct_inputs": 512,
+  "control_masks": 72
+}

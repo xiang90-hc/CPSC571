@@ -1,0 +1,10 @@
+dataset,split,metric,mean,ci_low,ci_high,n_pairs,n_observations
+coco,dev,control_abs_score_change,0.6554746627807617,,,1,2
+coco,dev,control_cancellation,0.9148008805353969,,,1,2
+coco,dev,endpoint_abs_score_change,6.838811635971069,5.199179649353027,8.478443622589111,2,10
+coco,dev,endpoint_accuracy,1.0,1.0,1.0,2,10
+coco,dev,endpoint_sign_flip_rate,1.0,1.0,1.0,2,8
+coco,dev,labeled_frame_accuracy,0.984375,0.96875,1.0,2,10
+coco,dev,path_cancellation,0.3333859582085058,0.2940228803354499,0.37274903608156174,2,8
+coco,dev,role_swap_antisymmetry_abs_error,1.5537846353318956,1.3789470460679796,1.7286222245958116,2,45
+coco,dev,role_swap_sign_opposition,0.9351851851851851,0.9259259259259259,0.9444444444444444,2,45

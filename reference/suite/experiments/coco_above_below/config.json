@@ -1,0 +1,104 @@
+{
+  "name": "final_fp32_ig32_128",
+  "description": "Reduced final-project design: 24 COCO test sequences and 50 real photo pairs, two roles.",
+  "model": {
+    "backend": "qwen",
+    "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "device": "cuda",
+    "dtype": "float32",
+    "image_size": 448,
+    "answer_positive": "above",
+    "answer_negative": "below",
+    "local_files_only": true,
+    "snapshot_path": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  "data": {
+    "kind": "real",
+    "size": 448,
+    "frames": 9,
+    "seed": 42,
+    "object_size": 120,
+    "travel": 150,
+    "vertical_offset": 25,
+    "smoke_sequences": 1,
+    "coco": {
+      "enabled": true,
+      "root": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/coco",
+      "download": true,
+      "dev_categories": [
+        "apple",
+        "bottle",
+        "cup"
+      ],
+      "test_categories": [
+        "banana",
+        "bowl",
+        "clock",
+        "scissors",
+        "teddy bear",
+        "vase",
+        "backpack",
+        "remote"
+      ],
+      "dev_pairs": 2,
+      "test_pairs": 10,
+      "dev_controls": 1,
+      "test_controls": 4,
+      "selection_json": "configs/coco_selection.json",
+      "min_area": 5000,
+      "border_margin": 4
+    },
+    "whatsup": {
+      "enabled": false,
+      "root": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/whatsup",
+      "download": true,
+      "subsets": [
+        "A",
+        "B"
+      ],
+      "max_pairs": 50,
+      "seed": 42,
+      "pairs_csv": null
+    },
+    "relation": "above_below"
+  },
+  "experiment": {
+    "roles": [
+      "ab",
+      "ba"
+    ],
+    "prompts": [
+      "Where is the {A} relative to the {B}? Answer with one word: above or below."
+    ],
+    "k_values": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "main_k": 8,
+    "random_repeats": 10,
+    "delta_norm": false,
+    "score_tolerance": 0.001
+  },
+  "ig": {
+    "steps": 32,
+    "max_steps": 128,
+    "photo_steps": 32,
+    "photo_max_steps": 64,
+    "rtol": 0.1,
+    "atol": 0.05
+  },
+  "statistics": {
+    "bootstrap_samples": 1000,
+    "seed": 42
+  },
+  "runtime": {
+    "injection_atol": 0.1,
+    "injection_rtol": 0.005,
+    "fail_on_completeness": false
+  }
+}

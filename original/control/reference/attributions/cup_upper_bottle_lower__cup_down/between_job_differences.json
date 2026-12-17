@@ -1,0 +1,22 @@
+{
+  "end": {
+    "above_below": {
+      "bottle": 0.0,
+      "cup": 0.0
+    },
+    "below_above": {
+      "bottle": 0.0,
+      "cup": 0.0
+    }
+  },
+  "start": {
+    "above_below": {
+      "bottle": 0.0,
+      "cup": 0.0
+    },
+    "below_above": {
+      "bottle": 0.0,
+      "cup": 0.0
+    }
+  }
+}

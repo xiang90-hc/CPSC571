@@ -1,0 +1,165 @@
+{
+  "assets": {
+    "apple": {
+      "alpha_sha256": "347419b891985cbfbbc9c33ac3494ee8ba4a43bb6e990a88e5cd0ec00bb6cf80",
+      "annotation_id": 1047723,
+      "annotation_sha256": "4862947664007d0afed7ab1c04306038d314075ed21613a908f2a9d6f382c513",
+      "image_id": 213935,
+      "name": "apple",
+      "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/coco/val2017/000000213935.jpg",
+      "source_sha256": "89dae8d757228c672004d256d5b441cc2f17571f007b598a7dc8ca70f159a81d",
+      "sprite_sha256": "10ded382ba029149f86ef7234f6c89e7d0b9d87aac7e4304aa3d562c6958ec50",
+      "sprite_size": [
+        120,
+        120
+      ]
+    },
+    "bottle": {
+      "alpha_sha256": "2e9d1f4c3ff9051791b3ca4226e1c24003bb3bb7cf111694278f09b7e00b85d9",
+      "annotation_id": 79735,
+      "annotation_sha256": "455335ff7ce6d223648bfc30983d9780cc377fbdea2bb77227d191aea254b145",
+      "image_id": 102707,
+      "name": "bottle",
+      "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/coco/val2017/000000102707.jpg",
+      "source_sha256": "a4e68e6ae9eef4884fcc8d010ceaf4f72d55c234dc68a03c027f9aef2976436e",
+      "sprite_sha256": "04683610aa858ebaa6d5805b751f4662562c7974cb9ac5c610b0ec48a9b00052",
+      "sprite_size": [
+        46,
+        120
+      ]
+    },
+    "cup": {
+      "alpha_sha256": "872480702af35ecc8a06b8ac6f9649f9d193a29a6e38750fa31eeb194dffadd8",
+      "annotation_id": 670367,
+      "annotation_sha256": "5b9d7dd2d7444aa2cecfc1e0a12b821824de3f626d6323acbb0e8de5dc4a2bf2",
+      "image_id": 311303,
+      "name": "cup",
+      "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/coco/val2017/000000311303.jpg",
+      "source_sha256": "bce26964fc249081299c7ecfbfa59fedf79f5430a4f274472312d71b86a249c0",
+      "sprite_sha256": "1c1cdbdcbe49f4cc7a787e4bd3202f3ae1445defbf857fcf45c8348af42193ee",
+      "sprite_size": [
+        91,
+        120
+      ]
+    }
+  },
+  "behavior": {
+    "k_of_8": 2,
+    "mean_K": 0.446765661239624,
+    "n_binary_truth": 176,
+    "n_correct": 108,
+    "n_scenes": 46,
+    "n_trials": 184
+  },
+  "gpu": "NVIDIA A40",
+  "inputs": {
+    "code_sha256": {
+      "analysis.py": "415477cb4e3e39116f14630ed14627c72d569d343600627bc607e3a81b14bbf0",
+      "attribution.py": "e77b444f9e124408e7e192f7adb411b851085d30aa888b35e7fd7b03ba7a73f9",
+      "confirmation.py": "7c28683f0664b0ea4c610d66f499be85db291aa64ac74cae33d8da8c96fb5b4a",
+      "plan_worker.py": "814e50936e8e5fe7559adc0e16ae279ad2ca1bda3bf7da4c204a15ae04169121",
+      "stimuli.py": "2f3db325e40b0c10fc0f8342ee9e78d119dd2c555f6e73326e204e5de938e962"
+    },
+    "plan_sha256": "fa2ae224cbd80951c455c9b3c36b8016baa4c522e42838591a4b7e016f60025b",
+    "trials_sha256": "393d6f81da010a152809fca8a59ff725c53b80b109fd8df0332e8d00d3bfe4f0"
+  },
+  "metrics": {
+    "binary_truth_count": 176,
+    "completed_units": 3,
+    "correct_binary_answers": 108,
+    "distinct_images": 46,
+    "groups_passing": 2,
+    "mean_K": 0.446765661239624,
+    "native_rows": 184,
+    "new_native_forwards": 0,
+    "newly_scheduled_native_rows": 0,
+    "newly_scheduled_numerical_unresolved": 0,
+    "newly_scheduled_trajectories": 3,
+    "trajectories_in_packet": 4
+  },
+  "model": {
+    "answer_negative": "below",
+    "answer_positive": "above",
+    "answer_token_ids": [
+      48432,
+      53177
+    ],
+    "backend": "qwen",
+    "device": "cuda",
+    "dtype": "torch.float32",
+    "hidden_size": 2048,
+    "image_size": 448,
+    "math_sdpa": true,
+    "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "n_visual_tokens": 256,
+    "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "score_definition": "first_token_logit_positive_minus_negative",
+    "snapshot_config_sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.1"
+  },
+  "sample_size": 3,
+  "scope": "Single development triple. Unit for this stage is a scheduled crossing, including numerical unresolved cases.",
+  "slurm_job_id": "35894521",
+  "stage": "dev_attr_rest",
+  "stage_seconds": 1106.7824676306918,
+  "status": "completed",
+  "study_id": "2a88e47dbf464c8ca8f343bb795c32c1",
+  "timing": {
+    "behavior_seconds_this_allocation": 0.9534783754497766,
+    "native_scores_this_allocation": 0,
+    "read_from_trial_cache": 184,
+    "trajectory_resources": [
+      {
+        "direction": "down",
+        "injection_question_forwards": 64,
+        "layout": "cup_upper_bottle_lower",
+        "mover": "cup",
+        "native_image_question_forwards": 8,
+        "recovered_integration_seconds": 0.0,
+        "recovered_single_question_gradients": 0,
+        "single_question_gradient_evaluations": 1680,
+        "vision_only_encodes": 6,
+        "wall_seconds": 278.1336873518303
+      },
+      {
+        "direction": "up",
+        "injection_question_forwards": 64,
+        "layout": "cup_upper_bottle_lower",
+        "mover": "bottle",
+        "native_image_question_forwards": 8,
+        "recovered_integration_seconds": 0.0,
+        "recovered_single_question_gradients": 0,
+        "single_question_gradient_evaluations": 720,
+        "vision_only_encodes": 6,
+        "wall_seconds": 196.52686745673418
+      },
+      {
+        "direction": "down",
+        "injection_question_forwards": 64,
+        "layout": "bottle_upper_cup_lower",
+        "mover": "bottle",
+        "native_image_question_forwards": 8,
+        "recovered_integration_seconds": 0.0,
+        "recovered_single_question_gradients": 0,
+        "single_question_gradient_evaluations": 1680,
+        "vision_only_encodes": 6,
+        "wall_seconds": 440.2361048106104
+      },
+      {
+        "direction": "up",
+        "injection_question_forwards": 64,
+        "layout": "bottle_upper_cup_lower",
+        "mover": "cup",
+        "native_image_question_forwards": 8,
+        "recovered_integration_seconds": 0.0,
+        "recovered_single_question_gradients": 0,
+        "single_question_gradient_evaluations": 1680,
+        "vision_only_encodes": 5,
+        "wall_seconds": 439.6931786695495
+      }
+    ]
+  },
+  "triplet_id": null
+}

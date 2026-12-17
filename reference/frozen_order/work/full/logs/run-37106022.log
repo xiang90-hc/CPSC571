@@ -1,0 +1,48 @@
+UTC 2026-12-13T11:51:34Z | JobID 37106022 | run full | Python /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/envs/spatial-ig/bin/python
+/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/envs/spatial-ig/bin/python /nfs/roberts/project/cpsc4710/cpsc4710_hx259/frozen_order/experiment.py run --mode full --output /nfs/roberts/project/cpsc4710/cpsc4710_hx259/frozen_order/work/full --original /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig --experiments /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments 
+Verified pre-scoring plan: 50fdd472ba9f1ab56781f3064ecd5b16568defb157e36fa1a7fe37a67f818c31
+Verified 0/40 saved trajectories. 40 pending.
+Offline snapshot: /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3
+Inputs ready: 40 trajectories, 0 using original feature checkpoints.
+[1/40] left_right_0000_coco-test-teddy-bear-1159335_vase-1153429-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[2/40] above_below_0000_coco-test-teddy-bear-1159335_vase-1153429-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+Both axis pilots passed; continuing full set.
+[3/40] left_right_0001_coco-test-teddy-bear-1159335_vase-1153429-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[4/40] above_below_0001_coco-test-teddy-bear-1159335_vase-1153429-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[5/40] left_right_0003_coco-test-clock-340344_remote-1111918-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[6/40] above_below_0003_coco-test-clock-340344_remote-1111918-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[7/40] left_right_0004_coco-test-clock-340344_remote-1111918-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[8/40] above_below_0004_coco-test-clock-340344_remote-1111918-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[9/40] left_right_0006_coco-test-banana-1042596_bowl-1533127-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[10/40] above_below_0006_coco-test-banana-1042596_bowl-1533127-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[11/40] left_right_0007_coco-test-banana-1042596_bowl-1533127-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[12/40] above_below_0007_coco-test-banana-1042596_bowl-1533127-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[13/40] left_right_0009_coco-test-backpack-1164368_scissors-1157946-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[14/40] above_below_0009_coco-test-backpack-1164368_scissors-1157946-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[15/40] left_right_0010_coco-test-backpack-1164368_scissors-1157946-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[16/40] above_below_0010_coco-test-backpack-1164368_scissors-1157946-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[17/40] left_right_0012_coco-test-clock-340344_vase-1153429-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[18/40] above_below_0012_coco-test-clock-340344_vase-1153429-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[19/40] left_right_0013_coco-test-clock-340344_vase-1153429-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[20/40] above_below_0013_coco-test-clock-340344_vase-1153429-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[21/40] left_right_0014_coco-test-remote-1111918_teddy-bear-1159335-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[22/40] above_below_0014_coco-test-remote-1111918_teddy-bear-1159335-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[23/40] left_right_0015_coco-test-remote-1111918_teddy-bear-1159335-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[24/40] above_below_0015_coco-test-remote-1111918_teddy-bear-1159335-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[25/40] left_right_0016_coco-test-clock-340344_teddy-bear-1159335-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[26/40] above_below_0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[27/40] left_right_0017_coco-test-clock-340344_teddy-bear-1159335-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[28/40] above_below_0017_coco-test-clock-340344_teddy-bear-1159335-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[29/40] left_right_0018_coco-test-banana-1042596_vase-1153429-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[30/40] above_below_0018_coco-test-banana-1042596_vase-1153429-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[31/40] left_right_0019_coco-test-banana-1042596_vase-1153429-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[32/40] above_below_0019_coco-test-banana-1042596_vase-1153429-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[33/40] left_right_0020_coco-test-bowl-1533127_vase-1153429-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[34/40] above_below_0020_coco-test-bowl-1533127_vase-1153429-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[35/40] left_right_0021_coco-test-bowl-1533127_vase-1153429-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[36/40] above_below_0021_coco-test-bowl-1533127_vase-1153429-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[37/40] left_right_0022_coco-test-backpack-1164368_clock-340344-a_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[38/40] above_below_0022_coco-test-backpack-1164368_clock-340344-a_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[39/40] left_right_0023_coco-test-backpack-1164368_clock-340344-b_move | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+[40/40] above_below_0023_coco-test-backpack-1164368_clock-340344-b_move-above_below | native max drift 0 | 16 pairs / 64 reversed-order patches saved
+COMPLETE full | 640 pairs | 2560 patches | /nfs/roberts/project/cpsc4710/cpsc4710_hx259/frozen_order/work/full/results.zip

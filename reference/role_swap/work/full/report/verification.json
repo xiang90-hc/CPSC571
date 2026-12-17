@@ -1,0 +1,1202 @@
+{
+  "left_right_0000_coco-test-teddy-bear-1159335_vase-1153429-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0000_coco-test-teddy-bear-1159335_vase-1153429-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0001_coco-test-teddy-bear-1159335_vase-1153429-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0001_coco-test-teddy-bear-1159335_vase-1153429-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0003_coco-test-clock-340344_remote-1111918-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0003_coco-test-clock-340344_remote-1111918-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0004_coco-test-clock-340344_remote-1111918-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0004_coco-test-clock-340344_remote-1111918-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0006_coco-test-banana-1042596_bowl-1533127-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0006_coco-test-banana-1042596_bowl-1533127-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0007_coco-test-banana-1042596_bowl-1533127-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0007_coco-test-banana-1042596_bowl-1533127-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0009_coco-test-backpack-1164368_scissors-1157946-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0009_coco-test-backpack-1164368_scissors-1157946-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0010_coco-test-backpack-1164368_scissors-1157946-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0010_coco-test-backpack-1164368_scissors-1157946-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0012_coco-test-clock-340344_vase-1153429-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0012_coco-test-clock-340344_vase-1153429-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0013_coco-test-clock-340344_vase-1153429-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0013_coco-test-clock-340344_vase-1153429-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0014_coco-test-remote-1111918_teddy-bear-1159335-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0014_coco-test-remote-1111918_teddy-bear-1159335-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0015_coco-test-remote-1111918_teddy-bear-1159335-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0015_coco-test-remote-1111918_teddy-bear-1159335-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0016_coco-test-clock-340344_teddy-bear-1159335-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0017_coco-test-clock-340344_teddy-bear-1159335-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0017_coco-test-clock-340344_teddy-bear-1159335-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0018_coco-test-banana-1042596_vase-1153429-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0018_coco-test-banana-1042596_vase-1153429-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0019_coco-test-banana-1042596_vase-1153429-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0019_coco-test-banana-1042596_vase-1153429-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0020_coco-test-bowl-1533127_vase-1153429-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0020_coco-test-bowl-1533127_vase-1153429-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0021_coco-test-bowl-1533127_vase-1153429-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0021_coco-test-bowl-1533127_vase-1153429-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0022_coco-test-backpack-1164368_clock-340344-a_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0022_coco-test-backpack-1164368_clock-340344-a_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "left_right_0023_coco-test-backpack-1164368_clock-340344-b_move": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "left",
+      "answer_negative": "right",
+      "answer_token_ids": [
+        2359,
+        1291
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  },
+  "above_below_0023_coco-test-backpack-1164368_clock-340344-b_move-above_below": {
+    "max_baseline_error": 0.0,
+    "max_native_patch_error": 0.0,
+    "replay_threshold_changes": 0,
+    "unique_patch_forwards": 84,
+    "input_kind": "verified_png",
+    "model": {
+      "backend": "qwen",
+      "model_id": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "transformers": "4.57.1",
+      "torch": "2.8.0+cu128",
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "image_size": 448,
+      "n_visual_tokens": 256,
+      "hidden_size": 2048,
+      "answer_positive": "above",
+      "answer_negative": "below",
+      "answer_token_ids": [
+        48432,
+        53177
+      ],
+      "score_definition": "first_token_logit_positive_minus_negative",
+      "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+      "math_sdpa": true
+    },
+    "gpu": "NVIDIA A40"
+  }
+}

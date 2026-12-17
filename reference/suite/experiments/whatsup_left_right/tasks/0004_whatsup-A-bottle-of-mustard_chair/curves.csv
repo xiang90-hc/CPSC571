@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0004_whatsup-A-bottle-of-mustard_chair,whatsup,test,whatsup-A-bottle-of-mustard_chair,whatsup-A-bottle-of-mustard_chair,ab,0,0,4.442541122436523,left,left,1
+0004_whatsup-A-bottle-of-mustard_chair,whatsup,test,whatsup-A-bottle-of-mustard_chair,whatsup-A-bottle-of-mustard_chair,ab,0,1,-1.0167865753173828,right,right,1
+0004_whatsup-A-bottle-of-mustard_chair,whatsup,test,whatsup-A-bottle-of-mustard_chair,whatsup-A-bottle-of-mustard_chair,ba,0,0,-0.11967086791992188,right,right,1
+0004_whatsup-A-bottle-of-mustard_chair,whatsup,test,whatsup-A-bottle-of-mustard_chair,whatsup-A-bottle-of-mustard_chair,ba,0,1,1.6200885772705078,left,left,1

@@ -1,0 +1,133 @@
+Metric,Computed,In_report,Match
+A.frame_0,4.608573913574219,4.609,True
+A.frame_1,4.434974670410156,4.435,True
+A.frame_8,-4.328746795654297,-4.329,True
+A.small_left_half,8,8,True
+A.large_right_half,5,5,True
+A.overlap,0,0,True
+A.source_1.sign_1.k_8.effect,0.7501926422119141,0.75,True
+A.source_1.sign_1.k_8.final,5.358766555786133,5.359,True
+A.source_8.sign_1.k_8.effect,-0.6813907623291016,-0.681,True
+A.source_8.sign_1.k_8.final,3.927183151245117,3.927,True
+A.source_8.sign_-1.k_8.effect,1.4579010009765625,1.458,True
+A.source_8.sign_-1.k_8.final,3.1506729125976562,3.151,True
+A.source_8.sign_-1.k_32.final,0.06251907348632812,0.063,True
+B.overlap_k8,5,5,True
+B.Bowl.initial,4.309562683105469,4.31,True
+B.Bowl.source,-3.335512161254883,-3.336,True
+B.Bowl.positions_k2,"[137, 148]","[137, 148]",True
+B.Bowl.first_flip,32,32,True
+B.Bowl.F_k2,2.575349807739258,2.575,True
+B.Bowl.F_k16,0.6489715576171875,0.649,True
+B.Bowl.F_k32,-0.3471107482910156,-0.347,True
+B.Bowl.archived_greedy,3.6017608642578125,3.602,True
+B.Flower.initial,-3.1895198822021484,-3.19,True
+B.Flower.source,6.064905166625977,6.065,True
+B.Flower.positions_k2,"[137, 148]","[137, 148]",True
+B.Flower.first_flip,4,4,True
+B.Flower.F_k2,-1.5498771667480469,-1.55,True
+B.Flower.F_k4,0.20003128051757812,0.2,True
+B.Flower.archived_greedy,4.480461120605469,4.48,True
+B.cup_spoon.positions_0,"[121, 132]","[121, 132]",True
+B.cup_spoon.d_0,2.3950271606445312,2.395,True
+B.cup_spoon.positions_1,"[121, 132]","[121, 132]",True
+B.cup_spoon.d_1,-0.026966094970703125,-0.027,True
+B.max_left,"('0032_whatsup-B-bowl_flower', 'ba')","('0032_whatsup-B-bowl_flower', 'ba')",True
+B.shared_k2,9,9,True
+B.shared_k2_both_d_gt_0.1,7,7,True
+B.shared_k8,0,0,True
+B.positive,100,100,True
+B.d_gt_0.1,98,98,True
+B.already,23,23,True
+B.eligible,77,77,True
+B.flips,28,28,True
+B.pair_flips,"{1: 26, 0: 23, 2: 1}","{0: 23, 1: 26, 2: 1}",True
+B.model_changes,75,75,True
+B.reproduced,28,28,True
+Table6.Flower.left.Random,0.32485160827636717,0.325,True
+Table6.Flower.left.Grad_x_DeltaH,0.2839393615722656,0.284,True
+Table6.Flower.left.Endpoint_IG,4.005985260009766,4.006,True
+Table6.Flower.left.Final_F,0.8164653778076172,0.816,True
+Table6.Flower.left.Answer,left,left,True
+Table6.Bowl.right.Random,0.49549503326416017,0.495,True
+Table6.Bowl.right.Grad_x_DeltaH,2.2048568725585938,2.205,True
+Table6.Bowl.right.Endpoint_IG,3.3313980102539062,3.331,True
+Table6.Bowl.right.Final_F,0.9781646728515625,0.978,True
+Table6.Bowl.right.Answer,left,left,True
+Table6.Flower.right.Random,-0.32485160827636717,-0.325,True
+Table6.Flower.right.Grad_x_DeltaH,-2.2243480682373047,-2.224,True
+Table6.Flower.right.Endpoint_IG,0.12432670593261719,0.124,True
+Table6.Flower.right.Final_F,-3.3138465881347656,-3.314,True
+Table6.Flower.right.Answer,right,right,True
+Table6.Bowl.left.Random,-0.49549503326416017,-0.495,True
+Table6.Bowl.left.Grad_x_DeltaH,-2.9645538330078125,-2.965,True
+Table6.Bowl.left.Endpoint_IG,0.12236213684082031,0.122,True
+Table6.Bowl.left.Final_F,4.431924819946289,4.432,True
+Table6.Bowl.left.Answer,left,left,True
+Figure7.frame_0.ab,3.900259017944336,3.9,True
+Figure7.frame_0.ba,0.181365966796875,0.18,True
+Figure7.frame_2.ab,2.565258026123047,2.57,True
+Figure7.frame_2.ba,0.6741085052490234,0.67,True
+Figure7.frame_4.ab,1.1936874389648438,1.19,True
+Figure7.frame_4.ba,0.8544807434082031,0.85,True
+Figure7.frame_7.ab,-0.4819793701171875,-0.48,True
+Figure7.frame_7.ba,4.3446197509765625,4.34,True
+Figure7.frame_8.ab,-1.6147918701171875,-1.61,True
+Figure7.frame_8.ba,3.8358421325683594,3.84,True
+C.bear_random,0.07158985137939453,0.072,True
+C.bear_gradient,0.4186248779296875,0.419,True
+C.bear_raise,0.3252429962158203,0.325,True
+C.bear_raise_after,-0.1567363739013672,-0.157,True
+C.bear_after_7,-1.3837642669677734,-1.384,True
+C.vase_reuse_7,4.108707427978516,4.109,True
+C.vase_reselect,4.451932907104492,4.452,True
+C.bear_after_0,2.440155029296875,2.44,True
+C.vase_reuse_0,0.5672588348388672,0.567,True
+C.candidates,7,7,True
+C.Bear only.successes,2,2,True
+C.Vase only.successes,2,2,True
+C.Mean.successes,4,4,True
+C.Mean.heldout_flips,0,0,True
+C.Mean.lambda,[3],[3],True
+C.Mean.mean,0.4951610565185547,0.495,True
+C.Mean.min,0.17206192016601562,0.172,True
+C.Robust.successes,4,4,True
+C.Robust.heldout_flips,0,0,True
+C.Robust.lambda,[2],[2],True
+C.Robust.mean,0.37070226669311523,0.371,True
+C.Robust.min,0.1985759735107422,0.199,True
+C.single_overlap,1,1,True
+C.Mean_only,[166],[166],True
+C.Robust_only,[171],[171],True
+Table7.Bear only.Orig_Bear,0.9017848968505859,0.902,True
+Table7.Bear only.Orig_Vase,-0.23591232299804688,-0.236,True
+Table7.Bear only.Orig_rev_Bear,0.7061061859130859,0.706,True
+Table7.Bear only.Orig_rev_Vase,-0.1257610321044922,-0.126,True
+Table7.Bear only.New_Bear,1.4031181335449219,1.403,True
+Table7.Bear only.New_Vase,-0.18866539001464844,-0.189,True
+Table7.Bear only.New_rev_Bear,1.2491950988769531,1.249,True
+Table7.Bear only.New_rev_Vase,-0.013729095458984375,-0.014,True
+Table7.Vase only.Orig_Bear,0.09048843383789062,0.09,True
+Table7.Vase only.Orig_Vase,0.10731315612792969,0.107,True
+Table7.Vase only.Orig_rev_Bear,0.04115867614746094,0.041,True
+Table7.Vase only.Orig_rev_Vase,0.07550048828125,0.076,True
+Table7.Vase only.New_Bear,0.23804664611816406,0.238,True
+Table7.Vase only.New_Vase,0.01316070556640625,0.013,True
+Table7.Vase only.New_rev_Bear,0.16765403747558594,0.168,True
+Table7.Vase only.New_rev_Vase,0.06307601928710938,0.063,True
+Table7.Mean.Orig_Bear,0.5457649230957031,0.546,True
+Table7.Mean.Orig_Vase,0.15598678588867188,0.156,True
+Table7.Mean.Orig_rev_Bear,0.4306354522705078,0.431,True
+Table7.Mean.Orig_rev_Vase,0.22435379028320312,0.224,True
+Table7.Mean.New_Bear,0.7361907958984375,0.736,True
+Table7.Mean.New_Vase,0.17206192016601562,0.172,True
+Table7.Mean.New_rev_Bear,0.7984046936035156,0.798,True
+Table7.Mean.New_rev_Vase,0.27398681640625,0.274,True
+Table7.Robust.Orig_Bear,0.3794975280761719,0.379,True
+Table7.Robust.Orig_Vase,0.2490692138671875,0.249,True
+Table7.Robust.Orig_rev_Bear,0.3195362091064453,0.32,True
+Table7.Robust.Orig_rev_Vase,0.19675827026367188,0.197,True
+Table7.Robust.New_Bear,0.5008964538574219,0.501,True
+Table7.Robust.New_Vase,0.1987285614013672,0.199,True
+Table7.Robust.New_rev_Bear,0.5846080780029297,0.585,True
+Table7.Robust.New_rev_Vase,0.1985759735107422,0.199,True

@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0016_whatsup-A-painting_chair,whatsup,test,whatsup-A-chair_painting,whatsup-A-painting_chair,ab,0,0,3.7708873748779297,left,left,1
+0016_whatsup-A-painting_chair,whatsup,test,whatsup-A-chair_painting,whatsup-A-painting_chair,ab,0,1,-1.103912353515625,right,right,1
+0016_whatsup-A-painting_chair,whatsup,test,whatsup-A-chair_painting,whatsup-A-painting_chair,ba,0,0,0.9431972503662109,right,left,0
+0016_whatsup-A-painting_chair,whatsup,test,whatsup-A-chair_painting,whatsup-A-painting_chair,ba,0,1,1.6180801391601562,left,left,1

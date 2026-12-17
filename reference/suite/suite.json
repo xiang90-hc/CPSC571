@@ -1,0 +1,59 @@
+{
+  "baseline_run": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/20261103T202613Z-dev-3506435",
+  "baseline_config_hash": "698e6c044174224ee18bad4e8037f2b81ee32638e57128687c0a35be0540008b",
+  "source_hash": "f5fae0968395ccf775f946a933ff3950da89ec39ff4841b7a7cb81106e91efc2",
+  "concurrency": 4,
+  "experiments": [
+    {
+      "name": "coco_left_right",
+      "split": "test",
+      "expected_tasks": 24,
+      "purpose": "Held-out primary interventions and endpoint ablation",
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right"
+    },
+    {
+      "name": "coco_above_below",
+      "split": "test",
+      "expected_tasks": 24,
+      "purpose": "Second spatial relation on matched object pairs",
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below"
+    },
+    {
+      "name": "coco_background",
+      "split": "test",
+      "expected_tasks": 24,
+      "purpose": "Matched pairs on an alternate solid background",
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background"
+    },
+    {
+      "name": "coco_wording",
+      "split": "test",
+      "expected_tasks": 24,
+      "purpose": "Matched pairs with an alternate question",
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording"
+    },
+    {
+      "name": "whatsup_left_right",
+      "split": "whatsup",
+      "expected_tasks": 50,
+      "purpose": "Real-photo endpoint interventions",
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/whatsup_left_right"
+    },
+    {
+      "name": "dev_dense_path",
+      "split": "dev",
+      "expected_tasks": 5,
+      "purpose": "Development-only anchor-density sensitivity",
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path"
+    },
+    {
+      "name": "dev_dense_ig",
+      "split": "dev",
+      "expected_tasks": 5,
+      "purpose": "Development-only quadrature-density sensitivity",
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig"
+    }
+  ],
+  "expected_tasks": 156,
+  "created_utc": "2026-11-13T21:10:54.208823+00:00"
+}

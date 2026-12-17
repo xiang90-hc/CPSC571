@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0047_whatsup-B-remote_flower,whatsup,test,whatsup-B-flower_remote,whatsup-B-remote_flower,ab,0,0,4.938264846801758,left,left,1
+0047_whatsup-B-remote_flower,whatsup,test,whatsup-B-flower_remote,whatsup-B-remote_flower,ab,0,1,-2.3962059020996094,right,right,1
+0047_whatsup-B-remote_flower,whatsup,test,whatsup-B-flower_remote,whatsup-B-remote_flower,ba,0,0,-2.0774459838867188,right,right,1
+0047_whatsup-B-remote_flower,whatsup,test,whatsup-B-flower_remote,whatsup-B-remote_flower,ba,0,1,4.161899566650391,left,left,1

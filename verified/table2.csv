@@ -1,0 +1,6 @@
+condition,axis,image_pairs,comparisons,trials
+Small,Horizontal,160,320,640
+Small,Vertical,160,320,640
+Large,Horizontal,20,40,80
+Large,Vertical,20,40,80
+What'sUp,Horizontal,50,100,200

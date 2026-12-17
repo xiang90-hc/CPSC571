@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0011_whatsup-A-kettle_table,whatsup,test,whatsup-A-kettle_table,whatsup-A-kettle_table,ab,0,0,3.029359817504883,left,left,1
+0011_whatsup-A-kettle_table,whatsup,test,whatsup-A-kettle_table,whatsup-A-kettle_table,ab,0,1,-0.7591342926025391,right,right,1
+0011_whatsup-A-kettle_table,whatsup,test,whatsup-A-kettle_table,whatsup-A-kettle_table,ba,0,0,0.8637657165527344,right,left,0
+0011_whatsup-A-kettle_table,whatsup,test,whatsup-A-kettle_table,whatsup-A-kettle_table,ba,0,1,1.2804107666015625,left,left,1

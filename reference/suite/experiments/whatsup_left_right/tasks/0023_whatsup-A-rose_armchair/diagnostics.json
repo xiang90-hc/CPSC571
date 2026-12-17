@@ -1,0 +1,149 @@
+{
+  "task_id": "0023_whatsup-A-rose_armchair",
+  "dataset": "whatsup",
+  "split": "test",
+  "pair_id": "whatsup-A-armchair_rose",
+  "sequence_id": "whatsup-A-rose_armchair",
+  "movement": "photo_pair",
+  "status": "complete",
+  "injection": [
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 2.957429885864258,
+      "injected": 2.957429885864258,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": -1.1585464477539062,
+      "injected": -1.1585464477539062,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 0.7694053649902344,
+      "injected": 0.7694053649902344,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": 1.0131568908691406,
+      "injected": 1.0131568908691406,
+      "abs_error": 0.0,
+      "passed": true
+    }
+  ],
+  "segments": [],
+  "endpoint": [
+    {
+      "task_id": "0023_whatsup-A-rose_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_rose",
+      "sequence_id": "whatsup-A-rose_armchair",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 2.957429885864258,
+      "f1": -1.1585464477539062,
+      "steps": 32,
+      "abs_error": 0.13886656219983706,
+      "rel_error": 0.03373842581785836,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.13886656219983706,
+          "passed": true
+        }
+      ],
+      "matched_path_budget": false
+    },
+    {
+      "task_id": "0023_whatsup-A-rose_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_rose",
+      "sequence_id": "whatsup-A-rose_armchair",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 0.7694053649902344,
+      "f1": 1.0131568908691406,
+      "steps": 32,
+      "abs_error": 0.03734394324419554,
+      "rel_error": 0.15320496193631095,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.03734394324419554,
+          "passed": true
+        }
+      ],
+      "matched_path_budget": false
+    }
+  ],
+  "cancellation": [
+    {
+      "task_id": "0023_whatsup-A-rose_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_rose",
+      "sequence_id": "whatsup-A-rose_armchair",
+      "role": "ab",
+      "prompt_id": 0,
+      "ratio": 0.2814545691439546,
+      "segment_ratio": 0.2814545691439546
+    },
+    {
+      "task_id": "0023_whatsup-A-rose_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_rose",
+      "sequence_id": "whatsup-A-rose_armchair",
+      "role": "ba",
+      "prompt_id": 0,
+      "ratio": 0.8449544401972693,
+      "segment_ratio": 0.8449544401972693
+    }
+  ],
+  "metadata": {
+    "backend": "qwen",
+    "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "transformers": "4.57.1",
+    "torch": "2.8.0+cu128",
+    "dtype": "torch.float32",
+    "device": "cuda",
+    "image_size": 448,
+    "n_visual_tokens": 256,
+    "hidden_size": 2048,
+    "answer_positive": "left",
+    "answer_negative": "right",
+    "answer_token_ids": [
+      2359,
+      1291
+    ],
+    "score_definition": "first_token_logit_positive_minus_negative",
+    "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+    "math_sdpa": true
+  },
+  "ig_failed_count": 0,
+  "elapsed_seconds": 49.31347179412842,
+  "peak_gpu_memory_gb": 16.022021770477295
+}

@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0048_whatsup-B-remote_fork,whatsup,test,whatsup-B-fork_remote,whatsup-B-remote_fork,ab,0,0,5.145225524902344,left,left,1
+0048_whatsup-B-remote_fork,whatsup,test,whatsup-B-fork_remote,whatsup-B-remote_fork,ab,0,1,-2.9412078857421875,right,right,1
+0048_whatsup-B-remote_fork,whatsup,test,whatsup-B-fork_remote,whatsup-B-remote_fork,ba,0,0,-1.818511962890625,right,right,1
+0048_whatsup-B-remote_fork,whatsup,test,whatsup-B-fork_remote,whatsup-B-remote_fork,ba,0,1,5.166467666625977,left,left,1

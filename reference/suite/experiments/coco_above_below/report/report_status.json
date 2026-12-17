@@ -1,0 +1,15 @@
+{
+  "expected_tasks": 24,
+  "completed_tasks": 24,
+  "complete": true,
+  "mock": false,
+  "relation": "above_below",
+  "answer_positive": "above",
+  "answer_negative": "below",
+  "bootstrap_samples": 1000,
+  "seed": 42,
+  "warnings": [
+    "20/432 IG integrals did not meet the configured completeness tolerance. Their patch observations are retained and flagged; inspect completeness.csv before drawing conclusions.",
+    "Confidence intervals resample object pairs with equal pair weight, separately by dataset and split. Pairs sharing object instances/categories are not fully independent; intervals do not establish generalization to unseen categories. CIs are unavailable with fewer than two pairs. No multiplicity correction is applied."
+  ]
+}

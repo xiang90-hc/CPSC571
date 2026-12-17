@@ -1,0 +1,6 @@
+task_id,dataset,split,pair_id,status,detail
+0000_coco-dev-apple-1047723_cup-670367-a_move,coco,dev,apple-1047723_cup-670367,complete,
+0001_coco-dev-apple-1047723_cup-670367-b_move,coco,dev,apple-1047723_cup-670367,complete,
+0002_coco-dev-apple-1047723_cup-670367-both_move,coco,dev,apple-1047723_cup-670367,complete,
+0003_coco-dev-apple-1047723_bottle-79735-a_move,coco,dev,apple-1047723_bottle-79735,complete,
+0004_coco-dev-apple-1047723_bottle-79735-b_move,coco,dev,apple-1047723_bottle-79735,complete,

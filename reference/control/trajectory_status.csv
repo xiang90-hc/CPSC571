@@ -1,0 +1,49 @@
+﻿triplet_id,layout,mover_role,mover_name,direction,contrast,single,unresolved_objectives
+confirm_01,bottle_upper_cup_lower,bottle,scissors,down,complete,complete,
+confirm_01,bottle_upper_cup_lower,cup,elephant,up,complete,numerical_unresolved,single
+confirm_01,cup_upper_bottle_lower,bottle,scissors,up,complete,complete,
+confirm_01,cup_upper_bottle_lower,cup,elephant,down,complete,numerical_unresolved,single
+confirm_02,bottle_upper_cup_lower,bottle,sink,down,complete,complete,
+confirm_02,bottle_upper_cup_lower,cup,backpack,up,complete,complete,
+confirm_02,cup_upper_bottle_lower,bottle,sink,up,complete,numerical_unresolved,single
+confirm_02,cup_upper_bottle_lower,cup,backpack,down,complete,complete,
+confirm_03,bottle_upper_cup_lower,bottle,snowboard,down,complete,complete,
+confirm_03,bottle_upper_cup_lower,cup,baseball bat,up,complete,complete,
+confirm_03,cup_upper_bottle_lower,bottle,snowboard,up,complete,complete,
+confirm_03,cup_upper_bottle_lower,cup,baseball bat,down,complete,complete,
+confirm_04,bottle_upper_cup_lower,bottle,spoon,down,numerical_unresolved,complete,contrast
+confirm_04,bottle_upper_cup_lower,cup,bird,up,numerical_unresolved,complete,contrast
+confirm_04,cup_upper_bottle_lower,bottle,spoon,up,numerical_unresolved,numerical_unresolved,contrast + single
+confirm_04,cup_upper_bottle_lower,cup,bird,down,complete,complete,
+confirm_05,bottle_upper_cup_lower,bottle,stop sign,down,complete,complete,
+confirm_05,bottle_upper_cup_lower,cup,boat,up,numerical_unresolved,numerical_unresolved,contrast + single
+confirm_05,cup_upper_bottle_lower,bottle,stop sign,up,numerical_unresolved,numerical_unresolved,contrast + single
+confirm_05,cup_upper_bottle_lower,cup,boat,down,numerical_unresolved,numerical_unresolved,contrast + single
+confirm_06,bottle_upper_cup_lower,bottle,book,down,complete,complete,
+confirm_06,bottle_upper_cup_lower,cup,kite,up,complete,complete,
+confirm_06,cup_upper_bottle_lower,bottle,book,up,complete,complete,
+confirm_06,cup_upper_bottle_lower,cup,kite,down,complete,complete,
+confirm_07,bottle_upper_cup_lower,bottle,knife,down,complete,complete,
+confirm_07,bottle_upper_cup_lower,cup,bottle,up,complete,complete,
+confirm_07,cup_upper_bottle_lower,bottle,knife,up,numerical_unresolved,complete,contrast
+confirm_07,cup_upper_bottle_lower,cup,bottle,down,complete,complete,
+confirm_08,bottle_upper_cup_lower,bottle,tie,down,complete,complete,
+confirm_08,bottle_upper_cup_lower,cup,laptop,up,numerical_unresolved,complete,contrast
+confirm_08,cup_upper_bottle_lower,bottle,tie,up,complete,complete,
+confirm_08,cup_upper_bottle_lower,cup,laptop,down,numerical_unresolved,complete,contrast
+confirm_09,bottle_upper_cup_lower,bottle,toothbrush,down,complete,complete,
+confirm_09,bottle_upper_cup_lower,cup,motorcycle,up,complete,complete,
+confirm_09,cup_upper_bottle_lower,bottle,toothbrush,up,complete,complete,
+confirm_09,cup_upper_bottle_lower,cup,motorcycle,down,complete,complete,
+confirm_10,bottle_upper_cup_lower,bottle,carrot,down,numerical_unresolved,complete,contrast
+confirm_10,bottle_upper_cup_lower,cup,truck,up,numerical_unresolved,numerical_unresolved,contrast + single
+confirm_10,cup_upper_bottle_lower,bottle,carrot,up,complete,complete,
+confirm_10,cup_upper_bottle_lower,cup,truck,down,complete,complete,
+confirm_11,bottle_upper_cup_lower,bottle,umbrella,down,complete,numerical_unresolved,single
+confirm_11,bottle_upper_cup_lower,cup,clock,up,complete,complete,
+confirm_11,cup_upper_bottle_lower,bottle,umbrella,up,numerical_unresolved,numerical_unresolved,contrast + single
+confirm_11,cup_upper_bottle_lower,cup,clock,down,complete,complete,
+confirm_12,bottle_upper_cup_lower,bottle,sandwich,down,complete,complete,
+confirm_12,bottle_upper_cup_lower,cup,dining table,up,numerical_unresolved,numerical_unresolved,contrast + single
+confirm_12,cup_upper_bottle_lower,bottle,sandwich,up,complete,complete,
+confirm_12,cup_upper_bottle_lower,cup,dining table,down,complete,complete,

@@ -1,0 +1,31 @@
+{
+  "source_suite": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435",
+  "task_hash": "f27476c5e3e56fd3c10ffb45bd541727a8cc28772334ed5196270dc507cf9d1d",
+  "inputs": {
+    "coco_left_right": {
+      "tasks.jsonl": "19e59aeca5b12d0808cc92115bbd7010f5d6f13a465944eaf0eee1a6b6ce1c85",
+      "config.json": "055261510bbcd1c29e1ceb70d7708cdb16a1ef4d3d5de9b3ea63ebcba7b2c4a8",
+      "ready.json": "26d9ae167dbc787f147537959fc416f1c1a3f8b08f6b2e256cbc9e0010407bd3"
+    },
+    "coco_above_below": {
+      "tasks.jsonl": "973add6c82bab09e9f87fadce32c32d0804bc41be633f5977d02a0ccfb3b480b",
+      "config.json": "c84d567053469f70edefc6f25ac9c70b3e9ab4d99076879e10b6bfd8e82ef52b",
+      "ready.json": "8ebab788573c817eed485d5ad4dbdad94941e4b4731863d392b6822e4642205b"
+    },
+    "coco_background": {
+      "tasks.jsonl": "99542ee2b95563df8c05cd370e858bdcea62375487e0f526f67f27a337ce0bd7",
+      "config.json": "6fc7bef87443ef73b74473e846e15c827a5d7738b139223d722e4fc7aa5bbf00",
+      "ready.json": "3c3f44af465464619c7553ecf629e7e586a4275e1d44534f4e690a6ae290dfe1"
+    },
+    "coco_wording": {
+      "tasks.jsonl": "d199463419a55a3ebd0ebcecdc2d0047122bd2d5ec222dad53adc26c470def54",
+      "config.json": "2a4d8cc526dfeded989d04ec577b2e4a327767b35eb88b1a0f89e00dcee842cd",
+      "ready.json": "a0e6bad95f117b9e734f5ccaa3dbb8f72be4c6509d8219b24080193be78e2150"
+    },
+    "whatsup_left_right": {
+      "tasks.jsonl": "9657c439224737c74872f8673940d518344b8595828ee34a0908f7aaace41808",
+      "config.json": "6df76d4e2d358f9a7824a73c42f874ef32a2cb1c87ebb8664cb74cec04fbb962",
+      "ready.json": "af8620f3ac369f36b3bb891428be72b0d71c641f3b320bfaa921a86e3be04faa"
+    }
+  }
+}

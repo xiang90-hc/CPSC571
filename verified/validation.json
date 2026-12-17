@@ -1,0 +1,21 @@
+{
+  "source": "archived",
+  "experiments": 5,
+  "tables": [
+    "table1.csv",
+    "table2.csv",
+    "table3.csv",
+    "table4.csv",
+    "table5.csv",
+    "table6.csv",
+    "table7.csv",
+    "table8.csv"
+  ],
+  "directional_threshold": 0.1,
+  "reproduction": "Strict sign change among discordant original answers",
+  "main_groups_passed": 64,
+  "main_groups_total": 64,
+  "appendix_passed": 132,
+  "appendix_total": 132,
+  "discrepancies": []
+}

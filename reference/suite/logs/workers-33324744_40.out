@@ -1,0 +1,18 @@
+{"experiment": "coco_above_below", "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below", "task_index": 16}
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 1/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 2/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 3/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 4/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 5/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 6/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 7/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ab segment 8/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 1/8 completeness=False
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 2/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 3/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 4/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 5/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 6/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 7/8 completeness=True
+0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below p0_ba segment 8/8 completeness=True
+DONE 0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below 1207.1s; IG failures=1

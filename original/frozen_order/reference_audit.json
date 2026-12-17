@@ -1,0 +1,25 @@
+{
+  "original_job": 37104590,
+  "reference_sha256": "1b3908cf34f9d20227f37af613827cc674269b4d13b70edba2a538859a17d523",
+  "original_csv_sha256": "c743b226f02ec4a2cad5a7c803f4651db38ac30312c988007d47575b7ffb3923",
+  "frozen_plan_sha256": "50fdd472ba9f1ab56781f3064ecd5b16568defb157e36fa1a7fe37a67f818c31",
+  "trajectories": 40,
+  "unique_object_pairs": 10,
+  "conditions": 640,
+  "reversed_interventions": 2560,
+  "reversed_baselines": 720,
+  "both_valid": 614,
+  "split_by_axis": {
+    "left_right": 320,
+    "above_below": 320
+  },
+  "selector_disagreements": 336,
+  "original_order_success_counts": {
+    "max_min": 514,
+    "sum_ig": 480,
+    "frozen_ab": 473,
+    "frozen_ba": 454,
+    "oracle": 545
+  },
+  "new_scores_used_to_select": false
+}

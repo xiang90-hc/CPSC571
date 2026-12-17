@@ -1,0 +1,9 @@
+dataset,split,metric,mean,ci_low,ci_high,n_pairs,n_observations
+whatsup,test,endpoint_abs_score_change,5.160459003448486,4.3769529361724855,5.889371651172637,50,100
+whatsup,test,endpoint_accuracy,0.875,0.835,0.91,50,100
+whatsup,test,endpoint_sign_flip_rate,0.75,0.67,0.82,50,100
+whatsup,test,labeled_frame_accuracy,0.875,0.835,0.91,50,100
+whatsup,test,path_cancellation,0.40869412136741984,0.37153300268150197,0.45027773268271476,50,100
+whatsup,test,path_segment_cancellation,0.40869412136741984,0.37153300268150197,0.45027773268271476,50,100
+whatsup,test,role_swap_antisymmetry_abs_error,2.8755000114440916,2.7381022086143494,3.002372970581055,50,100
+whatsup,test,role_swap_sign_opposition,0.75,0.67,0.82,50,100

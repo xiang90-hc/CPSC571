@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "expected": 130,
+  "source_errors": {},
+  "backends": {
+    "coco_left_right": "qwen",
+    "coco_above_below": "qwen",
+    "coco_background": "qwen",
+    "coco_wording": "qwen",
+    "whatsup_left_right": "qwen"
+  },
+  "completed": 130,
+  "failed": 0,
+  "missing": 0,
+  "invalid": 0,
+  "experiments": {
+    "coco_left_right": {
+      "completed": 20,
+      "failed": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "coco_above_below": {
+      "completed": 20,
+      "failed": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "coco_background": {
+      "completed": 20,
+      "failed": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "coco_wording": {
+      "completed": 20,
+      "failed": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "whatsup_left_right": {
+      "completed": 50,
+      "failed": 0,
+      "missing": 0,
+      "invalid": 0
+    }
+  }
+}

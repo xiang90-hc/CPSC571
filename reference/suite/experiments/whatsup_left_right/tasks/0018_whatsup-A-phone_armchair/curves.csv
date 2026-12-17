@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0018_whatsup-A-phone_armchair,whatsup,test,whatsup-A-armchair_phone,whatsup-A-phone_armchair,ab,0,0,4.16499137878418,left,left,1
+0018_whatsup-A-phone_armchair,whatsup,test,whatsup-A-armchair_phone,whatsup-A-phone_armchair,ab,0,1,-0.4380302429199219,right,right,1
+0018_whatsup-A-phone_armchair,whatsup,test,whatsup-A-armchair_phone,whatsup-A-phone_armchair,ba,0,0,0.9570484161376953,right,left,0
+0018_whatsup-A-phone_armchair,whatsup,test,whatsup-A-armchair_phone,whatsup-A-phone_armchair,ba,0,1,1.0687751770019531,left,left,1

@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0045_whatsup-B-plate_phone,whatsup,test,whatsup-B-phone_plate,whatsup-B-plate_phone,ab,0,0,4.821722030639648,left,left,1
+0045_whatsup-B-plate_phone,whatsup,test,whatsup-B-phone_plate,whatsup-B-plate_phone,ab,0,1,-1.7248363494873047,right,right,1
+0045_whatsup-B-plate_phone,whatsup,test,whatsup-B-phone_plate,whatsup-B-plate_phone,ba,0,0,-2.2179393768310547,right,right,1
+0045_whatsup-B-plate_phone,whatsup,test,whatsup-B-phone_plate,whatsup-B-plate_phone,ba,0,1,5.744228363037109,left,left,1

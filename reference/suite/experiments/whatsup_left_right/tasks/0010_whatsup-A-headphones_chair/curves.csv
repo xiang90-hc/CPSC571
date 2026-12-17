@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0010_whatsup-A-headphones_chair,whatsup,test,whatsup-A-chair_headphones,whatsup-A-headphones_chair,ab,0,0,3.7443981170654297,left,left,1
+0010_whatsup-A-headphones_chair,whatsup,test,whatsup-A-chair_headphones,whatsup-A-headphones_chair,ab,0,1,-0.9783229827880859,right,right,1
+0010_whatsup-A-headphones_chair,whatsup,test,whatsup-A-chair_headphones,whatsup-A-headphones_chair,ba,0,0,0.3687400817871094,right,left,0
+0010_whatsup-A-headphones_chair,whatsup,test,whatsup-A-chair_headphones,whatsup-A-headphones_chair,ba,0,1,1.5501708984375,left,left,1

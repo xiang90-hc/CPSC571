@@ -1,0 +1,8 @@
+name,split,expected_tasks,purpose,run_dir
+coco_left_right,test,24,Held-out primary interventions and endpoint ablation,/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right
+coco_above_below,test,24,Second spatial relation on matched object pairs,/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below
+coco_background,test,24,Matched pairs on an alternate solid background,/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background
+coco_wording,test,24,Matched pairs with an alternate question,/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording
+whatsup_left_right,whatsup,50,Real-photo endpoint interventions,/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/whatsup_left_right
+dev_dense_path,dev,5,Development-only anchor-density sensitivity,/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path
+dev_dense_ig,dev,5,Development-only quadrature-density sensitivity,/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig

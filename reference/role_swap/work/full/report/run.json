@@ -1,0 +1,19 @@
+{
+  "mode": "full",
+  "complete": true,
+  "backend": "Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "role_swap_conditions": 1600,
+  "trajectories": 40,
+  "created": "2026-12-16T22:03:40.360980+00:00",
+  "reference_sha256": "1b3908cf34f9d20227f37af613827cc674269b4d13b70edba2a538859a17d523",
+  "signature": "55f7a226df2e823361e5c1951add8cc1408b636937da7166a58d1efe79843eb1",
+  "tolerance": 0.001,
+  "replay_atol": 0.005,
+  "replay_rtol": 0.0005,
+  "max_baseline_error": 0.0,
+  "max_native_patch_error": 0.0,
+  "same_success_changes_vs_archive": 0,
+  "controls": "same and source re-scored with drift checks; target random from 10 original patches",
+  "both_valid": "original ig_passed for both roles, conservative shared validity at endpoints"
+}

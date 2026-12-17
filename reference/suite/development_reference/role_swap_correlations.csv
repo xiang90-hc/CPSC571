@@ -1,0 +1,6 @@
+task_id,dataset,pair_id,prompt_id,correlation,n_tokens
+0000_coco-dev-apple-1047723_cup-670367-a_move,coco,apple-1047723_cup-670367,p0,-0.5716475693635649,256
+0001_coco-dev-apple-1047723_cup-670367-b_move,coco,apple-1047723_cup-670367,p0,-0.8388110164338166,256
+0002_coco-dev-apple-1047723_cup-670367-both_move,coco,apple-1047723_cup-670367,p0,-0.7099595684899985,256
+0003_coco-dev-apple-1047723_bottle-79735-a_move,coco,apple-1047723_bottle-79735,p0,-0.6354031121717613,256
+0004_coco-dev-apple-1047723_bottle-79735-b_move,coco,apple-1047723_bottle-79735,p0,-0.732220204953858,256

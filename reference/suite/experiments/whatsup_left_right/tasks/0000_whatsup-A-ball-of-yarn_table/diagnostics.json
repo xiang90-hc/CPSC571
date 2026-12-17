@@ -1,0 +1,154 @@
+{
+  "task_id": "0000_whatsup-A-ball-of-yarn_table",
+  "dataset": "whatsup",
+  "split": "test",
+  "pair_id": "whatsup-A-ball-of-yarn_table",
+  "sequence_id": "whatsup-A-ball-of-yarn_table",
+  "movement": "photo_pair",
+  "status": "complete",
+  "injection": [
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 3.204008102416992,
+      "injected": 3.204008102416992,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": -1.233236312866211,
+      "injected": -1.233236312866211,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 0.66766357421875,
+      "injected": 0.66766357421875,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": 0.9185333251953125,
+      "injected": 0.9185333251953125,
+      "abs_error": 0.0,
+      "passed": true
+    }
+  ],
+  "segments": [],
+  "endpoint": [
+    {
+      "task_id": "0000_whatsup-A-ball-of-yarn_table",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-ball-of-yarn_table",
+      "sequence_id": "whatsup-A-ball-of-yarn_table",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 3.204008102416992,
+      "f1": -1.233236312866211,
+      "steps": 32,
+      "abs_error": 0.16348132434359286,
+      "rel_error": 0.03684298385288718,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.16348132434359286,
+          "passed": true
+        }
+      ],
+      "matched_path_budget": false
+    },
+    {
+      "task_id": "0000_whatsup-A-ball-of-yarn_table",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-ball-of-yarn_table",
+      "sequence_id": "whatsup-A-ball-of-yarn_table",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 0.66766357421875,
+      "f1": 0.9185333251953125,
+      "steps": 64,
+      "abs_error": 0.10177905837190337,
+      "rel_error": 0.40570478495596735,
+      "passed": false,
+      "gradient_evaluations": 96,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.12829718066495843,
+          "passed": false
+        },
+        {
+          "steps": 64,
+          "abs_error": 0.10177905837190337,
+          "passed": false
+        }
+      ],
+      "matched_path_budget": false
+    }
+  ],
+  "cancellation": [
+    {
+      "task_id": "0000_whatsup-A-ball-of-yarn_table",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-ball-of-yarn_table",
+      "sequence_id": "whatsup-A-ball-of-yarn_table",
+      "role": "ab",
+      "prompt_id": 0,
+      "ratio": 0.3191442076854074,
+      "segment_ratio": 0.3191442076854074
+    },
+    {
+      "task_id": "0000_whatsup-A-ball-of-yarn_table",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-ball-of-yarn_table",
+      "sequence_id": "whatsup-A-ball-of-yarn_table",
+      "role": "ba",
+      "prompt_id": 0,
+      "ratio": 0.8140054815935366,
+      "segment_ratio": 0.8140054815935366
+    }
+  ],
+  "metadata": {
+    "backend": "qwen",
+    "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "transformers": "4.57.1",
+    "torch": "2.8.0+cu128",
+    "dtype": "torch.float32",
+    "device": "cuda",
+    "image_size": 448,
+    "n_visual_tokens": 256,
+    "hidden_size": 2048,
+    "answer_positive": "left",
+    "answer_negative": "right",
+    "answer_token_ids": [
+      2359,
+      1291
+    ],
+    "score_definition": "first_token_logit_positive_minus_negative",
+    "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+    "math_sdpa": true
+  },
+  "ig_failed_count": 1,
+  "elapsed_seconds": 68.2093677520752,
+  "peak_gpu_memory_gb": 16.026512622833252
+}

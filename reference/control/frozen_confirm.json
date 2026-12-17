@@ -1,0 +1,1026 @@
+{
+  "coverage": 12,
+  "excluded_annotation_ids": [
+    79735,
+    87496,
+    334181,
+    340344,
+    371373,
+    668400,
+    670367,
+    674201,
+    713508,
+    1042592,
+    1042596,
+    1042964,
+    1047723,
+    1110900,
+    1111918,
+    1152444,
+    1152710,
+    1153429,
+    1157946,
+    1158620,
+    1159335,
+    1160351,
+    1162856,
+    1163790,
+    1164368,
+    1165324,
+    1533127,
+    1537654,
+    1550260,
+    1665654,
+    1974415,
+    2111404,
+    2147001
+  ],
+  "excluded_image_ids": [
+    3501,
+    37670,
+    50896,
+    99428,
+    102707,
+    123321,
+    138954,
+    145591,
+    156643,
+    161609,
+    164363,
+    173091,
+    213935,
+    222735,
+    253433,
+    262631,
+    298904,
+    305343,
+    311303,
+    357501,
+    368982,
+    370478,
+    407574,
+    407825,
+    409268,
+    419098,
+    424135,
+    463283,
+    482719,
+    521282,
+    521540,
+    537802,
+    545594
+  ],
+  "excluded_image_sha256": [
+    "3cb21f1a277e66bb9bab8c86105b50dbf512cb568a93d796a755af90ca56092a",
+    "818d0d0aa38c5f14ab15e3bae79a729c4dec8a41c7c383efd61cd82d146eb496",
+    "89dae8d757228c672004d256d5b441cc2f17571f007b598a7dc8ca70f159a81d",
+    "8c74b5f85f86940b3909c7c52bbc1b33be2a3dbdcceb2c3cdcb97090e378ad48",
+    "9615e4dc9099e860748ce3f839ed077fa6a1fa39a10b909c00600bf4e2b3f392",
+    "a4e68e6ae9eef4884fcc8d010ceaf4f72d55c234dc68a03c027f9aef2976436e",
+    "b17ade7d27315d9cab1ebc34b14ddcc08ecfafaee2a3c0f95fde3eac645d64a6",
+    "bce26964fc249081299c7ecfbfa59fedf79f5430a4f274472312d71b86a249c0",
+    "dbab49400b1bcc2dedab9fde0c1fbb9e908e71110eecdd3de38ac188b09e8664",
+    "e76c6f262920b8c8ba89654061dd83d50a8937291e3f8cda6e3215c9235c686b",
+    "f5ed1c21f176378a77e5e3dcd071908850d193cc200232790071fea5a1234aaf"
+  ],
+  "inventory": [
+    {
+      "path": "configs/coco_selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/auto_research/0f33c6c18ddb435ba130160aa7c128e7/sample_manifest.jsonl",
+      "sha256": "56886c30168e8ce29f514e95c4de8d03451ded767b42e19e7fddf2c66051d899"
+    },
+    {
+      "path": "work/auto_research/1fd481c95b07434b981009107f2a081c/provenance.json",
+      "sha256": "ed11bce6a9db20085927060df60789a8f571c03a9e6674f636ce037354e17441"
+    },
+    {
+      "path": "work/auto_research/1fd481c95b07434b981009107f2a081c/split_manifest.jsonl",
+      "sha256": "7e96d24cf59d3080c9c80c942bd4e72b0890390a2dce02f3b5d00134c88bdec7"
+    },
+    {
+      "path": "work/auto_research/367f15c8aae141f19c195abf2bbaf3e2/provenance.json",
+      "sha256": "630a8f86f6371c7e52b18a69f6ecef59fdc016e001bb030e6dadec411fd796a8"
+    },
+    {
+      "path": "work/auto_research/367f15c8aae141f19c195abf2bbaf3e2/split_manifest.jsonl",
+      "sha256": "d628cf08b743735edf3038d8f9b802d4f73c600a5b71557e25a04a5c20b97b13"
+    },
+    {
+      "path": "work/auto_research/64e6651821da40d39c8a62ad5d7b3975/sample_manifest.jsonl",
+      "sha256": "19d846a4625f8f13b8d2003fb654a41a9af55781d12e2e9ebdb59fdd9873b546"
+    },
+    {
+      "path": "work/auto_research/c7062556a3ba439cbb577c191fb1d09b/sample_manifest.jsonl",
+      "sha256": "c52b07d1dcd1d3741170b3b77c47963b4f919f45b129115888ef5677d4be4000"
+    },
+    {
+      "path": "work/auto_research/e61fcffe2f1247f3aee74d80332e7816/sample_manifest.jsonl",
+      "sha256": "216ada9e15e3de9fb3f03227f2c1292fe0e2fee6b7a6fa689998320c605e83f5"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/dev/triple/attributions/bottle_upper_cup_lower__bottle_down/candidates.json",
+      "sha256": "8053c1e88025cfba4918a4f0c86a84533be40c38ee5ba319c3ac7006fbb5bc18"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/dev/triple/attributions/bottle_upper_cup_lower__cup_up/candidates.json",
+      "sha256": "151b993f511b7021aa02312d52de05847b9fde970c79fef45f2c1022d0740dfe"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/dev/triple/attributions/cup_upper_bottle_lower__bottle_up/candidates.json",
+      "sha256": "566ffb597bbee916b7f7a9aa25d8baa554d1849d852bdfb3e16b4575b00a9268"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/dev/triple/attributions/cup_upper_bottle_lower__cup_down/candidates.json",
+      "sha256": "88617d6d1e25344e4fb644d12590eb1a3bd96f5e8ae71d696888a77fc4f7f3dd"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev144/dev/provenance.json",
+      "sha256": "04a708db41e812ac7215e935a8b49131bc40c4dde7b69da6bf354900e0972cd9"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev144/dev/sample_manifest.jsonl",
+      "sha256": "216ada9e15e3de9fb3f03227f2c1292fe0e2fee6b7a6fa689998320c605e83f5"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev40/dev/provenance.json",
+      "sha256": "e5d93729ff7663703ab8c8bae3739e6c5feba77ff3dbf7b3790f363c4710dea9"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev40/dev/sample_manifest.jsonl",
+      "sha256": "19d846a4625f8f13b8d2003fb654a41a9af55781d12e2e9ebdb59fdd9873b546"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev_attr_probe/dev/provenance.json",
+      "sha256": "aa1c9cc3656b972c9e720a97c6e3b003264699d5760a8af630b39c3cf25a92cc"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev_attr_probe/dev/sample_manifest.jsonl",
+      "sha256": "c52b07d1dcd1d3741170b3b77c47963b4f919f45b129115888ef5677d4be4000"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev_attr_rest/dev/provenance.json",
+      "sha256": "68d4442ad58c98e787eb242fd7a676f3b781d0ec7013a37efffa92107e29499d"
+    },
+    {
+      "path": "work/auto_research/endpoint_study_2a88e47dbf464c8ca8f343bb795c32c1/stages/dev_attr_rest/dev/sample_manifest.jsonl",
+      "sha256": "56886c30168e8ce29f514e95c4de8d03451ded767b42e19e7fddf2c66051d899"
+    },
+    {
+      "path": "work/runs/20261031T020613Z-smoke-2940680/data/shapes/manifest.jsonl",
+      "sha256": "53de838cfc19bf4f463b5760707289f4ea429a6dbf846be500d1dd78c711602d"
+    },
+    {
+      "path": "work/runs/20261031T020613Z-smoke-2940680/tasks.jsonl",
+      "sha256": "5c10ee1be0bf1ca8affd97137d25baadfb050c08e95c95fbd6ac7f086a7f362a"
+    },
+    {
+      "path": "work/runs/20261031T022457Z-dev-3712225/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/20261031T022457Z-dev-3712225/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/20261031T022457Z-dev-3712225/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/20261031T022457Z-dev-3712225/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/20261031T022457Z-dev-3712225/tasks.jsonl",
+      "sha256": "f1152a18b1baa06d12fa03c07b51cfcc25ad290ae7405e598dede7111eeb85ad"
+    },
+    {
+      "path": "work/runs/20261103T182448Z-dev-1790563/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/20261103T182448Z-dev-1790563/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/20261103T182448Z-dev-1790563/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/20261103T182448Z-dev-1790563/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/20261103T182448Z-dev-1790563/tasks.jsonl",
+      "sha256": "de386afbb9003d0ddf62c70a83ff36764c177ed57b0ecafb4cb87276be71234a"
+    },
+    {
+      "path": "work/runs/20261103T202613Z-dev-3506435/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/20261103T202613Z-dev-3506435/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/20261103T202613Z-dev-3506435/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/20261103T202613Z-dev-3506435/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/20261103T202613Z-dev-3506435/tasks.jsonl",
+      "sha256": "b8b6d16553341c0d89f743fa77fc8c9f320043b9dd4178564c6c6e799b4e5535"
+    },
+    {
+      "path": "work/runs/20261113T203411Z-full-3877039/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/20261113T203411Z-full-3877039/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/20261113T203411Z-full-3877039/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/20261113T203411Z-full-3877039/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/20261113T203411Z-full-3877039/data/whatsup/manifest.jsonl",
+      "sha256": "3089107a2d2c68888634fe65b47cc8b93eb898b7fa8f018211ca9ecfb6b96bac"
+    },
+    {
+      "path": "work/runs/20261113T203411Z-full-3877039/data/whatsup/source_provenance.json",
+      "sha256": "1edaee86e61386b4ebc645d5b0ca49ec068c22c444fa529a35c1c522b77300ce"
+    },
+    {
+      "path": "work/runs/20261113T203411Z-full-3877039/tasks.jsonl",
+      "sha256": "adec4b8a233887d418bb41a8f7ffd8af36fa4cfb931aeea4cf24bd7a2f7742cf"
+    },
+    {
+      "path": "work/runs/candidate-search-final-suite-20261103T202613Z-dev-3506435/tasks.jsonl",
+      "sha256": "2325e6a91fdc92565c8c69bc5ad78fcb3ad9f3f42f496ad7be56d5c15a375c05"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below/data/coco/manifest.jsonl",
+      "sha256": "846098c361eb9d1d1821da28f3c9961d33f902e9b4ee9be0edf11c11a42fef79"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below/tasks.jsonl",
+      "sha256": "973add6c82bab09e9f87fadce32c32d0804bc41be633f5977d02a0ccfb3b480b"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background/tasks.jsonl",
+      "sha256": "99542ee2b95563df8c05cd370e858bdcea62375487e0f526f67f27a337ce0bd7"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right/tasks.jsonl",
+      "sha256": "19e59aeca5b12d0808cc92115bbd7010f5d6f13a465944eaf0eee1a6b6ce1c85"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording/tasks.jsonl",
+      "sha256": "d199463419a55a3ebd0ebcecdc2d0047122bd2d5ec222dad53adc26c470def54"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig/data/coco/manifest.jsonl",
+      "sha256": "068a6d5a2e6ba149aec0c4c89c09f6ba51f7d17dd7411f6a49e3555d9043d9f3"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig/tasks.jsonl",
+      "sha256": "14ce00883b6451f39b1a394cc6414e694091d9ad58f290258157a43ee482643b"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path/data/coco/candidates.json",
+      "sha256": "db55092bb83b2100714bc00e5e5f833398afabe106df1f59ab9b693862dec5aa"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path/data/coco/manifest.jsonl",
+      "sha256": "f38de2572ea0b164f3e2799b32178a663c26e65536dc0b11122c55488954e7fe"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path/data/coco/selection.json",
+      "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path/data/coco/source_provenance.json",
+      "sha256": "80fc8c672174b3ddffb797cc897dd6144ee38501c64e75d8229e22b5b25b4078"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path/tasks.jsonl",
+      "sha256": "6ca21a7bc8f5a0eb8a5aa4d78bdd6d94e399ba559a8abb75819950ca2146d148"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/whatsup_left_right/data/whatsup/manifest.jsonl",
+      "sha256": "3089107a2d2c68888634fe65b47cc8b93eb898b7fa8f018211ca9ecfb6b96bac"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/whatsup_left_right/data/whatsup/source_provenance.json",
+      "sha256": "1edaee86e61386b4ebc645d5b0ca49ec068c22c444fa529a35c1c522b77300ce"
+    },
+    {
+      "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/whatsup_left_right/tasks.jsonl",
+      "sha256": "9657c439224737c74872f8673940d518344b8595828ee34a0908f7aaace41808"
+    },
+    {
+      "path": "owner_supplied_exclusions",
+      "sha256": "3b93263652cd3ca50dec5eeeefeaa82c592ac172bce1e4ee9d6fee13feb0a766"
+    },
+    {
+      "path": "package/data/historical_exclusions.json",
+      "sha256": "251e37cd5a7e94ab72155c17c08d3821d1c8395ffa071f472c425586bf85df55"
+    }
+  ],
+  "plan_sha256": "fa2ae224cbd80951c455c9b3c36b8016baa4c522e42838591a4b7e016f60025b",
+  "planned_count": 12,
+  "protocol": "spatial-endpoint-confirm-v1",
+  "reason": "",
+  "registry": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/annotations/instances_val2017.json",
+  "registry_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "schema": 1,
+  "scope": "Exclusion inventory covers this project's recorded historical runs, experiment spool, selection config and supplied additional identities. Unrecorded external experiments are outside this scope.",
+  "selection_rule": "Offline COCO val2017, noncrowd segmented crops, area>=5000, sides>12, border>=4, fill>=0.20. Prior selected/previewed cutouts, source photos, and previously recorded JPEG digests excluded. One photograph per object, three distinct names per triple. Deterministic salted identity matching, original question role and answer orders.",
+  "selection_sha256": "2053e31d0386fdb3018c52c2537a08d518d711ad91624d8fec3905b74313cdb6",
+  "status": "full",
+  "template_sha256": "393d6f81da010a152809fca8a59ff725c53b80b109fd8df0332e8d00d3bfe4f0",
+  "triples": [
+    {
+      "id": "confirm_01",
+      "objects": {
+        "apple": {
+          "annotation_id": 1907643,
+          "annotation_sha256": "91e306648b82c57ff8b7be316c336821c44b6d9a36e1175f936fd893b64348ff",
+          "area": 5068.2512,
+          "bbox": [
+            61.7,
+            27.63,
+            125.39,
+            77.63
+          ],
+          "image_id": 498919,
+          "name": "apple",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000498919.jpg",
+          "source_sha256": "207e1007cad81d6fdb5e4061c0a652c351b217c23570dbe0bac920929841d537"
+        },
+        "bottle": {
+          "annotation_id": 1159003,
+          "annotation_sha256": "9e21597697f65e45ad58eedddaefd4df99b2b710fcc6e2e1f0cafa58cc3b08e9",
+          "area": 5786.8886999999995,
+          "bbox": [
+            240.0,
+            70.81,
+            104.86,
+            132.97
+          ],
+          "image_id": 340930,
+          "name": "scissors",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000340930.jpg",
+          "source_sha256": "a5d2ff6f3bef3a3d053908adf0bfe7e4727c2287612391157711ad3ce5def638"
+        },
+        "cup": {
+          "annotation_id": 584692,
+          "annotation_sha256": "8e935dd1f5a1285376733606ab32443448b1189627bc9a1c122ff3880d385720",
+          "area": 90016.30930000001,
+          "bbox": [
+            19.59,
+            195.56,
+            510.48,
+            279.72
+          ],
+          "image_id": 384468,
+          "name": "elephant",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000384468.jpg",
+          "source_sha256": "48bd9dc34673e87bc289a035bd0cd2fcf91c02b3db5ce349445af0ad09f4596b"
+        }
+      }
+    },
+    {
+      "id": "confirm_02",
+      "objects": {
+        "apple": {
+          "annotation_id": 416562,
+          "annotation_sha256": "9567c5d7f3147574fd6e723c33320cbeb1cb05bb906ee11519901bb27de3f9f9",
+          "area": 15617.4022,
+          "bbox": [
+            245.67,
+            368.13,
+            107.09,
+            220.89
+          ],
+          "image_id": 441468,
+          "name": "fire hydrant",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000441468.jpg",
+          "source_sha256": "32fe328e4e9e63511f429d3ac48e2495b6a678ee4cb823c60e1deee2d3bbeb61"
+        },
+        "bottle": {
+          "annotation_id": 1982690,
+          "annotation_sha256": "61d5f67c02ed30b9ec6ece37f630102697937d2be995e917816d5b93c7c8a2f0",
+          "area": 24714.930750000003,
+          "bbox": [
+            228.23,
+            397.49,
+            197.09,
+            166.46
+          ],
+          "image_id": 466085,
+          "name": "sink",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000466085.jpg",
+          "source_sha256": "f0dc9224a570e5e078ff47793398848f100df778b3e923bfb3f7bb71bc6f6cdb"
+        },
+        "cup": {
+          "annotation_id": 1166503,
+          "annotation_sha256": "9511d9ba59121740e8412aa5dfe39a69a21bcd1bc16782d2ee7b3eae92e7ebfc",
+          "area": 6922.422450000001,
+          "bbox": [
+            139.15,
+            283.69,
+            84.13,
+            131.59
+          ],
+          "image_id": 76547,
+          "name": "backpack",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000076547.jpg",
+          "source_sha256": "f4f730a011b99aaa7b9ee851b6ba4c77fe2e3c4c81d12d58b7221d0f1b199c01"
+        }
+      }
+    },
+    {
+      "id": "confirm_03",
+      "objects": {
+        "apple": {
+          "annotation_id": 597107,
+          "annotation_sha256": "cc1b49fbdc2c8ab9251a11f83bf13185ebb07b4505a07f486a6bb6e25e3dffe0",
+          "area": 24853.339349999987,
+          "bbox": [
+            136.73,
+            72.52,
+            186.08,
+            393.16
+          ],
+          "image_id": 104619,
+          "name": "giraffe",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000104619.jpg",
+          "source_sha256": "fee25badbab3d64676b392665523bfcd5babae659be992b056095272b4d3941d"
+        },
+        "bottle": {
+          "annotation_id": 616981,
+          "annotation_sha256": "425b82e3f682f8e2a9edcd954e024d533d43081c529170143a9ea24d4ec8f037",
+          "area": 7615.324799999998,
+          "bbox": [
+            201.39,
+            266.67,
+            331.23,
+            72.27
+          ],
+          "image_id": 402118,
+          "name": "snowboard",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000402118.jpg",
+          "source_sha256": "9929f3551f62916f162403544a23cd69e152eab8e01f0f88f9a82384dd93f6bb"
+        },
+        "cup": {
+          "annotation_id": 628868,
+          "annotation_sha256": "741586779c83f084b9f6be8075762c224691d131a771c187491a9c51c53251b4",
+          "area": 5061.794500000007,
+          "bbox": [
+            135.08,
+            279.65,
+            381.64,
+            30.57
+          ],
+          "image_id": 292330,
+          "name": "baseball bat",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000292330.jpg",
+          "source_sha256": "69b3cc092cd58a3a62415a760fa09dc38cf576443d99464d17d5c42118843851"
+        }
+      }
+    },
+    {
+      "id": "confirm_04",
+      "objects": {
+        "apple": {
+          "annotation_id": 54844,
+          "annotation_sha256": "8542060337ebc5329931cea6a2b42d58619ea13a0eae33895275dfe840f63bd3",
+          "area": 47785.94509999999,
+          "bbox": [
+            120.69,
+            115.3,
+            394.09,
+            303.56
+          ],
+          "image_id": 382111,
+          "name": "horse",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000382111.jpg",
+          "source_sha256": "8f6fe40126d22774f86651a7d98b707290fb6e3fb894f2324ee40ffd6085ecba"
+        },
+        "bottle": {
+          "annotation_id": 1529722,
+          "annotation_sha256": "a6b98f777d9e9b90cdc850bca2807ac516eac9c73425f236240d8dcd1e87e797",
+          "area": 36031.663349999995,
+          "bbox": [
+            22.65,
+            151.01,
+            588.95,
+            158.56
+          ],
+          "image_id": 129113,
+          "name": "spoon",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000129113.jpg",
+          "source_sha256": "7afcf3b9fe07b838a808faf6cf1ba83e1527ad4e63fa79173f8a339bc3114d0d"
+        },
+        "cup": {
+          "annotation_id": 37047,
+          "annotation_sha256": "445eca3118d898c82a8e0ca7a69baaa66148615edab06d799816c2b2fb874c95",
+          "area": 52680.731750000006,
+          "bbox": [
+            147.27,
+            83.96,
+            282.15,
+            404.64
+          ],
+          "image_id": 482477,
+          "name": "bird",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000482477.jpg",
+          "source_sha256": "11756fa9063688cdbe68e468f5e1caa9d489ae1de4f435e953ef767bdc19a3f2"
+        }
+      }
+    },
+    {
+      "id": "confirm_05",
+      "objects": {
+        "apple": {
+          "annotation_id": 1067903,
+          "annotation_sha256": "c37d2ca9159a2c9ae8cbb2f3e3773b59e6ca99020d28106014fb343ff2acbedc",
+          "area": 6643.282399999999,
+          "bbox": [
+            68.22,
+            84.88,
+            135.41,
+            97.83
+          ],
+          "image_id": 400082,
+          "name": "hot dog",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000400082.jpg",
+          "source_sha256": "2a7d805a00ba4b5bacf9573e745de52ba9746743659bf622027d694f0d43cffb"
+        },
+        "bottle": {
+          "annotation_id": 269175,
+          "annotation_sha256": "17ca2d2a75dd78f0b57458c90583748246267877746df5839f845c627cd03fcf",
+          "area": 12427.657000000003,
+          "bbox": [
+            200.56,
+            155.06,
+            80.06,
+            215.73
+          ],
+          "image_id": 239843,
+          "name": "stop sign",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000239843.jpg",
+          "source_sha256": "1b84c6eb650f77532334b4cde867fe0bdeeaa6d4cb580f60b6e3601e09f94e93"
+        },
+        "cup": {
+          "annotation_id": 178187,
+          "annotation_sha256": "42080231fc750b3925420b05de67ca6377d1ead28de40d756b5370867e195895",
+          "area": 19430.044400000006,
+          "bbox": [
+            64.29,
+            122.89,
+            286.91,
+            129.54
+          ],
+          "image_id": 477227,
+          "name": "boat",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000477227.jpg",
+          "source_sha256": "98c0f1246858b67ac269275596311bd8b04007606fa759530af7d20bfd59ecf6"
+        }
+      }
+    },
+    {
+      "id": "confirm_06",
+      "objects": {
+        "apple": {
+          "annotation_id": 1185758,
+          "annotation_sha256": "27008a777e86bb6a268d2d7b3f1a86f93e678e4dc03583a56ab6b354ea4a3fe2",
+          "area": 5609.345350000001,
+          "bbox": [
+            382.4,
+            311.51,
+            75.19,
+            91.3
+          ],
+          "image_id": 190753,
+          "name": "suitcase",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000190753.jpg",
+          "source_sha256": "44e80dccef157b3c8db7096d10e78386c29d96bc901564a6fb9f43ed915c3b4e"
+        },
+        "bottle": {
+          "annotation_id": 1147902,
+          "annotation_sha256": "63f3d7d5cd0f2d5616599d22bd23b0e7ab7d0a157d7fbb1d6ac0018989e42187",
+          "area": 7680.393249999997,
+          "bbox": [
+            508.04,
+            18.34,
+            63.65,
+            140.22
+          ],
+          "image_id": 476810,
+          "name": "book",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000476810.jpg",
+          "source_sha256": "839a55abf664962806b4bf17111c33bcf9c082a0f7cb7a661d7257368de834d3"
+        },
+        "cup": {
+          "annotation_id": 1463108,
+          "annotation_sha256": "edf775d800e2b7a4eaf12026cb03f9d3815461be23bd3eeca3445257bef08e96",
+          "area": 22312.345099999995,
+          "bbox": [
+            260.12,
+            20.01,
+            220.66,
+            170.08
+          ],
+          "image_id": 450439,
+          "name": "kite",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000450439.jpg",
+          "source_sha256": "78606863d9db34150c552041ef05bcb17bbb2f2f3b706b5bd30c80ae1f9d38b9"
+        }
+      }
+    },
+    {
+      "id": "confirm_07",
+      "objects": {
+        "apple": {
+          "annotation_id": 657044,
+          "annotation_sha256": "0ba7bc041ee8a0be243831ff4d2d9f17f0e6978c3e6995daff0051a06e2f85b8",
+          "area": 9946.29045,
+          "bbox": [
+            114.58,
+            21.33,
+            127.48,
+            212.17
+          ],
+          "image_id": 361147,
+          "name": "tennis racket",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000361147.jpg",
+          "source_sha256": "1dde87767efc309a84d3449b83e53b98d8d3158da273afadd5b7f67baf981b00"
+        },
+        "bottle": {
+          "annotation_id": 693547,
+          "annotation_sha256": "4bcdc6bb321d951233a66fcc81a53c3b2b3a1bab1fb36f76d1d18c1f1ebfca12",
+          "area": 11017.630050000007,
+          "bbox": [
+            21.11,
+            338.72,
+            485.53,
+            82.52
+          ],
+          "image_id": 277051,
+          "name": "knife",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000277051.jpg",
+          "source_sha256": "931599e488b3d21bc7d1b79cd94287d4ff52c1edf84e53180764d80e0fbddbe7"
+        },
+        "cup": {
+          "annotation_id": 85826,
+          "annotation_sha256": "ed3eaa3856a9e127a9c9bb2c171d352c9f5f33d4228e303fb2ab40185b141224",
+          "area": 5077.0615499999985,
+          "bbox": [
+            53.54,
+            337.71,
+            67.7,
+            116.82
+          ],
+          "image_id": 492878,
+          "name": "bottle",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000492878.jpg",
+          "source_sha256": "cd77b71fa218eea179e9a94733b0b6c353617952198f20fdd63ab47b88ba7792"
+        }
+      }
+    },
+    {
+      "id": "confirm_08",
+      "objects": {
+        "apple": {
+          "annotation_id": 1915460,
+          "annotation_sha256": "d9246c54cbcb934a1daf15b6148583957e4fdb7b69d29655d6912d0130d9db33",
+          "area": 9917.154300000002,
+          "bbox": [
+            213.78,
+            209.0,
+            134.21,
+            117.68
+          ],
+          "image_id": 350388,
+          "name": "broccoli",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000350388.jpg",
+          "source_sha256": "ee7973cada25a734fafed6e6938823c5e7dee82e76ad2d3749350d193ea8179f"
+        },
+        "bottle": {
+          "annotation_id": 293563,
+          "annotation_sha256": "0efd48a1781e79a19347548858d4b1bc71d3032ddea4e93016eea040d2dd3f74",
+          "area": 5262.95325,
+          "bbox": [
+            136.15,
+            235.58,
+            45.16,
+            180.04
+          ],
+          "image_id": 6763,
+          "name": "tie",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000006763.jpg",
+          "source_sha256": "e3d8430df8ae6fd8021ca48ce988bcb8a1ae648be8bd3b73b1f0cc9c37f82484"
+        },
+        "cup": {
+          "annotation_id": 1098624,
+          "annotation_sha256": "7ebf8daa152e7eb141a88b88a51b7fedae67d30cff4b72679e4a99dbc24796a4",
+          "area": 12091.1361,
+          "bbox": [
+            314.46,
+            143.51,
+            135.43,
+            115.26
+          ],
+          "image_id": 131138,
+          "name": "laptop",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000131138.jpg",
+          "source_sha256": "2598539292e89180ada7b17491bb6f7d3793dd792897e22ef8bbe21f3eec87cb"
+        }
+      }
+    },
+    {
+      "id": "confirm_09",
+      "objects": {
+        "apple": {
+          "annotation_id": 346726,
+          "annotation_sha256": "0e55347ce7c3189ded83d1b4dd7868d0fbc97c5016f290a51c4f992bcf4e8cbe",
+          "area": 9760.5814,
+          "bbox": [
+            313.41,
+            248.15,
+            203.15,
+            67.18
+          ],
+          "image_id": 292997,
+          "name": "car",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000292997.jpg",
+          "source_sha256": "9cbd814d4a5dd69d5652df7570f59b9a9570b3c3ad706bcf343a06805267771c"
+        },
+        "bottle": {
+          "annotation_id": 341957,
+          "annotation_sha256": "633514aeaf0c1ea6355761e94bfa8a39ced10cb61cd17ed51b8c10201a552b1e",
+          "area": 9471.772649999997,
+          "bbox": [
+            155.33,
+            208.1,
+            53.21,
+            291.95
+          ],
+          "image_id": 311394,
+          "name": "toothbrush",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000311394.jpg",
+          "source_sha256": "630ac42e9d95acc23ae0dc0e43f024d9835e54b91f09b05eb5244e59404bf1dc"
+        },
+        "cup": {
+          "annotation_id": 151973,
+          "annotation_sha256": "66ede1469539d9c16f384986ed373b5c82e60245290d543357377f6a43d1a606",
+          "area": 15687.772249999996,
+          "bbox": [
+            188.06,
+            292.23,
+            138.52,
+            201.58
+          ],
+          "image_id": 574702,
+          "name": "motorcycle",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000574702.jpg",
+          "source_sha256": "43404f8739d1929d5d4e7dc52c28fa0c0730848e82e706783ea46c861947b412"
+        }
+      }
+    },
+    {
+      "id": "confirm_10",
+      "objects": {
+        "apple": {
+          "annotation_id": 1123098,
+          "annotation_sha256": "dab130c626dca4af8e19bf0572e66fb2bc12790913dcf48ca0f990565ea8f262",
+          "area": 97661.97624999999,
+          "bbox": [
+            32.58,
+            94.38,
+            288.77,
+            382.02
+          ],
+          "image_id": 136466,
+          "name": "oven",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000136466.jpg",
+          "source_sha256": "a5fa6720a287411e8c67feea268a9fd833c8c4cfebb0cd7f599a36d7c6bf1e13"
+        },
+        "bottle": {
+          "annotation_id": 1063531,
+          "annotation_sha256": "ee6f2ce434d923b81b58e8178338190254a98a8d0dd4a18b98dfb39a0ce2ae0a",
+          "area": 6395.7374500000005,
+          "bbox": [
+            78.71,
+            289.33,
+            124.73,
+            93.06
+          ],
+          "image_id": 105335,
+          "name": "carrot",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000105335.jpg",
+          "source_sha256": "c304cfc54f2b3ee939e1e9cb5a710a42cd8647c1256348c3e24cfd218e8a77a9"
+        },
+        "cup": {
+          "annotation_id": 399070,
+          "annotation_sha256": "59af55e3681c7efcf011a7fb91b0c998f3a8ece025924a0e663a47dba3af697c",
+          "area": 44093.66209999998,
+          "bbox": [
+            39.48,
+            229.9,
+            265.34,
+            198.19
+          ],
+          "image_id": 478474,
+          "name": "truck",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000478474.jpg",
+          "source_sha256": "c42290624ebf62118f2ca3ccee1ccaf905c3ba2468db26961f23b9a370d9f552"
+        }
+      }
+    },
+    {
+      "id": "confirm_11",
+      "objects": {
+        "apple": {
+          "annotation_id": 333104,
+          "annotation_sha256": "4e5e15f561950b8ae48684e338b5036b68ccd29203ea80da84806f03b5b92f52",
+          "area": 29000.021499999995,
+          "bbox": [
+            490.18,
+            111.59,
+            145.65,
+            241.08
+          ],
+          "image_id": 30213,
+          "name": "refrigerator",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000030213.jpg",
+          "source_sha256": "27fdc374629bb5fc3c059eb7f5516b940596f0b50087adf364b6b09922089eaf"
+        },
+        "bottle": {
+          "annotation_id": 284705,
+          "annotation_sha256": "035e2c2d6737228b2c0f5c031387e401bb0f13e547b7da99697da6388385beda",
+          "area": 7285.854000000001,
+          "bbox": [
+            324.67,
+            145.62,
+            152.09,
+            122.96
+          ],
+          "image_id": 161032,
+          "name": "umbrella",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000161032.jpg",
+          "source_sha256": "8c57b1f9042b59d09a82cfea238c0f11bca7ed54ad57a52c5a24b7b59c7b556e"
+        },
+        "cup": {
+          "annotation_id": 334295,
+          "annotation_sha256": "622b84cd5d1f501cd1b518161e07914f535cc1a950fdad8a2ceb783a5ba74102",
+          "area": 18399.06055,
+          "bbox": [
+            108.09,
+            95.5,
+            156.37,
+            149.02
+          ],
+          "image_id": 216419,
+          "name": "clock",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000216419.jpg",
+          "source_sha256": "abb81404f3a6cfcf5ad6bc07bf74127b671ddc3bff462528b9148a43bf7b65d7"
+        }
+      }
+    },
+    {
+      "id": "confirm_12",
+      "objects": {
+        "apple": {
+          "annotation_id": 591432,
+          "annotation_sha256": "a8e38610eb58e8bffe8d627d47edfa2767a9668cc925eac9ff7e45856632dbd4",
+          "area": 12895.831299999998,
+          "bbox": [
+            158.62,
+            290.35,
+            173.0,
+            124.33
+          ],
+          "image_id": 215245,
+          "name": "zebra",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000215245.jpg",
+          "source_sha256": "8f26d81db7cb960105b0dbfdd5e2846a4aace8d2fb352b0698f00afb3fe6ebb4"
+        },
+        "bottle": {
+          "annotation_id": 309693,
+          "annotation_sha256": "2c8f297c2e5d52f901df0b96bee46478459ced046dd81ee05b386ab390283490",
+          "area": 12427.833349999999,
+          "bbox": [
+            333.51,
+            27.47,
+            133.4,
+            132.09
+          ],
+          "image_id": 438226,
+          "name": "sandwich",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000438226.jpg",
+          "source_sha256": "af641faad7004d62ea7e1eaaf6876b8d4a3c1f0516f4cb45e1239abc734e4c63"
+        },
+        "cup": {
+          "annotation_id": 119383,
+          "annotation_sha256": "4cd4c41558840719c8fd84a80cd0426a60963a2ba5a1bb8323e98f5181aa646a",
+          "area": 12086.843950000002,
+          "bbox": [
+            384.06,
+            144.64,
+            189.57,
+            137.72
+          ],
+          "image_id": 13659,
+          "name": "dining table",
+          "source_image": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_endpoint_bouchet_20261208/work/runtime/coco/val2017/000000013659.jpg",
+          "source_sha256": "b357d19dee467587a8788ac4e5b45677f4fde1b62726c690795e188ae75d822b"
+        }
+      }
+    }
+  ]
+}

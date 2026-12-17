@@ -1,0 +1,48 @@
+{
+  "edition": "English",
+  "source_package_sha256": "8edd840601989f0dcee4ea4d0abfee56ba567e17d7b51d45aebded963511f1ab",
+  "notes": [
+    "The report, experimental data, score tables, selections and attribution arrays are unchanged. No new model inference was used.",
+    "English text replaces the earlier documentation, study plan, report templates, display names and corresponding test expectations. The three detailed offline reports were regenerated from the archived checkpoints.",
+    "Experiments 4 and 5 fingerprint the runner source and Experiment 5 also fingerprints method names. Their plan and checkpoint hashes were recalculated with the original verification algorithms. The new source freeze commits to exactly the same picks. Historical logs still describe the original jobs.",
+    "For each experiment below, checkpoint_content_sha256 hashes the mapping from relative checkpoint paths to the canonical digests of each content or payload object with only signature and frozen omitted. Canonical JSON uses sorted keys, default separators, UTF-8 and ensure_ascii=False. The same digest was verified before and after translation.",
+    "The control protocol includes an English rendering. The control verifier recognizes the exact source and translation digest pair and preserves the historical confirmation manifest."
+  ],
+  "role_swap": {
+    "archived_signature": "5420db22c1d7702e723959333183e9c80a5787f3c72a6963dd2121ac9d4d10a6",
+    "english_signature": "55f7a226df2e823361e5c1951add8cc1408b636937da7166a58d1efe79843eb1",
+    "english_runner": "57750cd8400ba0459c9c13752c5277024989a58d7588a1a819c3c48a76e2b933",
+    "checkpoint_count": 40,
+    "checkpoint_content_sha256": "2749203b1aaf48273ec231728a97d121661287e75d0a70191b7af3990b49220f",
+    "previous_report_timestamp": "2026-12-13T11:01:29.970652+00:00",
+    "source_report_sha256": "ffce65c52db073db2d2fcfb087f026a58541eca7340728d77f68ab0e5b06d200",
+    "english_report_sha256": "eb20942880cb6b558bd6bceb71aeb3f9aa15a2ec5a5e5be72dc9f55c484c8e47"
+  },
+  "robust_patch": {
+    "archived_signature": "778ed2e374a09e4868c342cd6770dca4ae031afe027b53aa566cc51279c6413a",
+    "english_signature": "0cd57f35fb58d98c2cd440cb275866fe2ba54d6295501815c06c28245ee0cfd8",
+    "english_runner": "4c4d84c322a89a2a98c5ad8aefda54a1946cd4568b8fe43b910f9c9496f59a18",
+    "checkpoint_count": 80,
+    "checkpoint_content_sha256": "3f1fbf02d270f5f80aa585df3a6ec8a1937933b64acaa7d7f240a41d4afd1b1b",
+    "previous_report_timestamp": "2026-12-13T17:18:49.266744+00:00",
+    "archived_freeze": "1d27f50b4e88f6014b812f80eb5c358667e75a6d9b1c36a7f22b84083f6a82b0",
+    "english_freeze": "664cc7be3e7cae41f0be1273c16482175168824ad348d3c3988510e0a5964fdc",
+    "original_report_job": "37107570",
+    "source_report_sha256": "fcde8818eb526f8ca9a3c13f723c444307e7635efec554b785077894df195070",
+    "english_report_sha256": "fb9a0a6bc5e0124258d6b8bb56acd9aaf25ecc901f0312b01ed4ec333cb4f3fa"
+  },
+  "frozen_order": {
+    "source_report_sha256": "9db995b0db2741f601f1a7224e47924846feb1d7897b79d65f8a1590504841fa",
+    "english_report_sha256": "9b05cc69d956d9d4df18ee591df95fa0982412a646e2a1f413b0494a353243c4"
+  },
+  "control_protocol": {
+    "source": {
+      "pdf": "1f2d40deb9c632e8cb034b2e68fbdede0f6e301704b2b5de697c410779d3539d",
+      "md": "fa2ae224cbd80951c455c9b3c36b8016baa4c522e42838591a4b7e016f60025b"
+    },
+    "english": {
+      "pdf": "05a14e10799a283ee0da803c29c15e101b485d828d5b18cddd77605df4c951c6",
+      "md": "06ae7e999f7f881ce356d07b75e42a1f511cab50dd853bb41b0de20d34b84b7d"
+    }
+  }
+}

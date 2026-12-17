@@ -1,0 +1,10 @@
+{
+  "fingerprint": "460770efc4c689a65dae890c3749c91aba3f6806cc7d3448f7626b978d7f8abe",
+  "outputs": {
+    "patches.csv": "1ac5214030269efcce39cf1be9cf2f611322c275fefc366003e0cedffe332b5b",
+    "curves.csv": "e23f05f2ea88fb4361ac5a2c48ece41b1837620592116cfd4c11304ab0d1d3a7",
+    "attributions.npz": "26b0b04549e856307767779126705e51f8f043c803b812157bc89a27f2884f20",
+    "diagnostics.json": "4313490807808aaf85cd7f0ee0e07745f354928e57897468efdc2e16bc722d75"
+  },
+  "completed_utc": "2026-11-13T23:39:41.911691+00:00"
+}

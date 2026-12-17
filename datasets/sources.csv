@@ -1,0 +1,145 @@
+group,file,object,annotation_id,sha256,origin
+COCO,coco/val2017/000000253433.jpg,teddy bear,1159335,e76c6f262920b8c8ba89654061dd83d50a8937291e3f8cda6e3215c9235c686b,coco.zip
+COCO,coco/val2017/000000262631.jpg,vase,1153429,dbab49400b1bcc2dedab9fde0c1fbb9e908e71110eecdd3de38ac188b09e8664,coco.zip
+COCO,coco/val2017/000000164363.jpg,clock,340344,8c74b5f85f86940b3909c7c52bbc1b33be2a3dbdcceb2c3cdcb97090e378ad48,coco.zip
+COCO,coco/val2017/000000222735.jpg,remote,1111918,818d0d0aa38c5f14ab15e3bae79a729c4dec8a41c7c383efd61cd82d146eb496,coco.zip
+COCO,coco/val2017/000000521540.jpg,banana,1042596,b17ade7d27315d9cab1ebc34b14ddcc08ecfafaee2a3c0f95fde3eac645d64a6,coco.zip
+COCO,coco/val2017/000000003501.jpg,bowl,1533127,9615e4dc9099e860748ce3f839ed077fa6a1fa39a10b909c00600bf4e2b3f392,coco.zip
+COCO,coco/val2017/000000370478.jpg,backpack,1164368,f5ed1c21f176378a77e5e3dcd071908850d193cc200232790071fea5a1234aaf,coco.zip
+COCO,coco/val2017/000000368982.jpg,scissors,1157946,3cb21f1a277e66bb9bab8c86105b50dbf512cb568a93d796a755af90ca56092a,coco.zip
+WhatsUp A,whatsup/controlled_images/ball-of-yarn_left_of_table.jpeg,A ball of yarn to the left of a table,,3a1ed08c6c1964acbe0a2acb8352b392a9d3c74041e6a122d282d6ff6b50e7d0,whatsup.zip
+WhatsUp A,whatsup/controlled_images/ball-of-yarn_right_of_table.jpeg,A ball of yarn to the right of a table,,267ac67430814c137fee953b9762683955f149da38893e09a1d66303fa72b8ed,whatsup.zip
+WhatsUp A,whatsup/controlled_images/banana_left_of_chair.jpeg,A banana to the left of a chair,,8aebdb94f37dcdeeba0e696f2e555dec9461237d3b75f295ab4903478dd50c8b,whatsup.zip
+WhatsUp A,whatsup/controlled_images/banana_right_of_chair.jpeg,A banana to the right of a chair,,382214188e94d28bd61550a4b9ea4aa804e37a0554b0cac2e47a7e877396e0bd,whatsup.zip
+WhatsUp A,whatsup/controlled_images/banjo_left_of_armchair.jpeg,A banjo to the left of a armchair,,8b8cdb6729a34b1fdc33efc34bb0ae46fc235c7cdb5daa3c285edf82d9f5181c,whatsup.zip
+WhatsUp A,whatsup/controlled_images/banjo_right_of_armchair.jpeg,A banjo to the right of a armchair,,da69644146083af6d487ca67808c256baf38c51f03913b22f14d57c8c5f504db,whatsup.zip
+WhatsUp A,whatsup/controlled_images/book_left_of_armchair.jpeg,A book to the left of a armchair,,b5f4f71fa72304893b71023ed129ae793410b3921ada7705caee3fd7a1838e12,whatsup.zip
+WhatsUp A,whatsup/controlled_images/book_right_of_armchair.jpeg,A book to the right of a armchair,,38a9ff688c99835c1d6fc331d40409a8ef0bd25e4f76551dc96fc1bcd4596cf3,whatsup.zip
+WhatsUp A,whatsup/controlled_images/bottle-of-mustard_left_of_chair.jpeg,A bottle of mustard to the left of a chair,,821049fb67b759c7b263ce7b77b93d4e3deefd5ad5adb75f9be44433f4e0986c,whatsup.zip
+WhatsUp A,whatsup/controlled_images/bottle-of-mustard_right_of_chair.jpeg,A bottle of mustard to the right of a chair,,dd3950f080f232171bc45640f59deafca135fa083d692168fd5dd0f0d695aefa,whatsup.zip
+WhatsUp A,whatsup/controlled_images/bottle_left_of_armchair.jpeg,A bottle to the left of a armchair,,a8fff52f86ec6bf1c22e09bb3d920725bad80b224843e70456b6fee6256e5420,whatsup.zip
+WhatsUp A,whatsup/controlled_images/bottle_right_of_armchair.jpeg,A bottle to the right of a armchair,,0676cb569e12cd38e6fa526cb10569344bcc7874a02cf69d8c999796cd627016,whatsup.zip
+WhatsUp A,whatsup/controlled_images/bottle_left_of_chair.jpeg,A bottle to the left of a chair,,bcc2d3c05380dc636284221e13feb9221262a1124839af52f46feb6cedaebf1a,whatsup.zip
+WhatsUp A,whatsup/controlled_images/bottle_right_of_chair.jpeg,A bottle to the right of a chair,,cacf4a1f65fdd4a18815f7c74b82de9b52324349c21d91e5aeca797a5383fcc5,whatsup.zip
+WhatsUp A,whatsup/controlled_images/dog_left_of_table.jpeg,A dog to the left of a table,,71323add4ceae784bb85198f42455a14b2bca1b65ec65ec024c5635ca0d16f66,whatsup.zip
+WhatsUp A,whatsup/controlled_images/dog_right_of_table.jpeg,A dog to the right of a table,,2532d0caa7ae64539798bf2c91dfbd3bad10a6f3a69bb87fb13095ed14d3ae78,whatsup.zip
+WhatsUp A,whatsup/controlled_images/hat_left_of_chair.jpeg,A hat to the left of a chair,,f6c4b29bf1f0ebe23cd69f57375894ac6c3adafe9db80e489fdfa49f3fcb0240,whatsup.zip
+WhatsUp A,whatsup/controlled_images/hat_right_of_chair.jpeg,A hat to the right of a chair,,b4f28ca5c88b5fc26c75ec1e4f738730cfbaa3f0b219743f298f14cc71ddc909,whatsup.zip
+WhatsUp A,whatsup/controlled_images/headphones_left_of_armchair.jpeg,A headphones to the left of a armchair,,c7611458c62569517fc064fed43a956e15d5ca9dc0a4c66611c79b234771def3,whatsup.zip
+WhatsUp A,whatsup/controlled_images/headphones_right_of_armchair.jpeg,A headphones to the right of a armchair,,9ec65d1bb143e8e868df7708e8662e39921f431c18f52c59986477e8d7679cd4,whatsup.zip
+WhatsUp A,whatsup/controlled_images/headphones_left_of_chair.jpeg,A headphones to the left of a chair,,e65b500d37e41b69181bbf3cb3d595338a04c3146889ee5e416aad0cfa909ea5,whatsup.zip
+WhatsUp A,whatsup/controlled_images/headphones_right_of_chair.jpeg,A headphones to the right of a chair,,f499d91c2b4969317ad57eea1260056792e8b6f6557ca929444ebd8822d23f72,whatsup.zip
+WhatsUp A,whatsup/controlled_images/kettle_left_of_table.jpeg,A kettle to the left of a table,,e60d85b03caef8b554f6d360d69c47c404a286134f1df7ece5fa684e29c81c5b,whatsup.zip
+WhatsUp A,whatsup/controlled_images/kettle_right_of_table.jpeg,A kettle to the right of a table,,e4c0a0fd81a711ba1678529d65f620c7fe09ba0e5c440ad79100e3e8dde0f5a9,whatsup.zip
+WhatsUp A,whatsup/controlled_images/knife_left_of_table.jpeg,A knife to the left of a table,,5f8bc773efdd08901e0a5d423c5c4592c85367121baf7a0f6ce2d2b2567375aa,whatsup.zip
+WhatsUp A,whatsup/controlled_images/knife_right_of_table.jpeg,A knife to the right of a table,,39600a4217a46ede05444dff11c03c7bf46579b2a72aab021ab057b2cdc0addc,whatsup.zip
+WhatsUp A,whatsup/controlled_images/lamp_left_of_chair.jpeg,A lamp to the left of a chair,,2bc1dbc8b7f33d1ec707bbe91eeb2496982e865617cfc7f65b209fc03ee32cca,whatsup.zip
+WhatsUp A,whatsup/controlled_images/lamp_right_of_chair.jpeg,A lamp to the right of a chair,,282b3c388578976cf4183e6fcf6545e06078027223ea22de109e16e80ce78ec5,whatsup.zip
+WhatsUp A,whatsup/controlled_images/laptop_left_of_armchair.jpeg,A laptop to the left of a armchair,,c4c5defed0c4e8fec8e3eb3cf493a5c3b68285f968659164dbacd8b8091aef3f,whatsup.zip
+WhatsUp A,whatsup/controlled_images/laptop_right_of_armchair.jpeg,A laptop to the right of a armchair,,740dae282a8af78ba0c2ddf8e5161f26f6eee3a2c70e30b0dd567d01f3204318,whatsup.zip
+WhatsUp A,whatsup/controlled_images/mug_left_of_armchair.jpeg,A mug to the left of a armchair,,ef0127781f64e99f0324e18f6897b2ea9f89857edb12893f73886287eb3549bf,whatsup.zip
+WhatsUp A,whatsup/controlled_images/mug_right_of_armchair.jpeg,A mug to the right of a armchair,,5dbf16a8eb9e05f84d21fcaf3d25f1d2f4266bd58fb8cd9ee84031e03ac2fac6,whatsup.zip
+WhatsUp A,whatsup/controlled_images/painting_left_of_chair.jpeg,A painting to the left of a chair,,8499d17464c75c10e7aba56775e0649f77ce8fe41da2421104aefe023c7e822c,whatsup.zip
+WhatsUp A,whatsup/controlled_images/painting_right_of_chair.jpeg,A painting to the right of a chair,,22c455de62e7c093e2119b85397bbdb6f6e9ac0d46652d051d8484331dda41f7,whatsup.zip
+WhatsUp A,whatsup/controlled_images/painting_left_of_table.jpeg,A painting to the left of a table,,c2a0489520eb34304a0646ae3530eec7f2a074bbb1706331b79f8173d349f1a3,whatsup.zip
+WhatsUp A,whatsup/controlled_images/painting_right_of_table.jpeg,A painting to the right of a table,,85f9cad8639ba776c743540012553fccd59a27441aff4e83b87a4053a3a2d4cf,whatsup.zip
+WhatsUp A,whatsup/controlled_images/phone_left_of_armchair.jpeg,A phone to the left of a armchair,,e9f3df394b0e69d71c1bcd45060d4cc0acb9847e339c7c147018910ab535d460,whatsup.zip
+WhatsUp A,whatsup/controlled_images/phone_right_of_armchair.jpeg,A phone to the right of a armchair,,c1cb15b170c29a97edcdc2d05c51949e0bcb45f24a102098d520e24e60053fff,whatsup.zip
+WhatsUp A,whatsup/controlled_images/pillow_left_of_table.jpeg,A pillow to the left of a table,,e3edef5254983fefbed541ac2add2cb03df1f4824c3977c84f63acd0bfa605bc,whatsup.zip
+WhatsUp A,whatsup/controlled_images/pillow_right_of_table.jpeg,A pillow to the right of a table,,2c660b1ee2330a8a983dd60a395a3a0ce65adc7caad2892b622252e2c21195ed,whatsup.zip
+WhatsUp A,whatsup/controlled_images/plate_left_of_chair.jpeg,A plate to the left of a chair,,09935f9a3ba64b575104591ceef875f0e3e12c460099333d269b82b1d57eeca3,whatsup.zip
+WhatsUp A,whatsup/controlled_images/plate_right_of_chair.jpeg,A plate to the right of a chair,,565cf883ab4236ee823eb2ea48df41979f7e14edba1249bb01b8a74319ec7866,whatsup.zip
+WhatsUp A,whatsup/controlled_images/remote_left_of_armchair.jpeg,A remote to the left of a armchair,,e87dd746613343f404705e916fa932b9dbb840658ed38db4dd52c9e0bb194824,whatsup.zip
+WhatsUp A,whatsup/controlled_images/remote_right_of_armchair.jpeg,A remote to the right of a armchair,,e72d862456725b2d5c1c847d44c057e0ab1a212c9582d775cb1cf4124ab6733c,whatsup.zip
+WhatsUp A,whatsup/controlled_images/remote_left_of_chair.jpeg,A remote to the left of a chair,,250b8b5c4361e9e8e53a08db9bc963dda429cbd398202672ef929c086498733a,whatsup.zip
+WhatsUp A,whatsup/controlled_images/remote_right_of_chair.jpeg,A remote to the right of a chair,,8567b0c24a16b9cdc5a39eff321c42d3cf69325c587fb7831746146e2dcce8fa,whatsup.zip
+WhatsUp A,whatsup/controlled_images/rose_left_of_armchair.jpeg,A rose to the left of a armchair,,6c69e745bab9ac00d7eb7f5ee0ec85bdcb9e82bb496dc33dd5517fae2923aac6,whatsup.zip
+WhatsUp A,whatsup/controlled_images/rose_right_of_armchair.jpeg,A rose to the right of a armchair,,f73819c0fc2c932d155fd686bb3459b636eb2fedb17b882f5e69a80545816bd6,whatsup.zip
+WhatsUp A,whatsup/controlled_images/scarf_left_of_armchair.jpeg,A scarf to the left of a armchair,,9f8b72c363a8394229e0ba0fd7b78fb82a68975287928a9457763683760ab16c,whatsup.zip
+WhatsUp A,whatsup/controlled_images/scarf_right_of_armchair.jpeg,A scarf to the right of a armchair,,5313a6538917dd0a72ca113002b91a167be22d339159b5608800777a85f2791b,whatsup.zip
+WhatsUp A,whatsup/controlled_images/scarf_left_of_chair.jpeg,A scarf to the left of a chair,,6e548a716b0a5389c809d1f455c6d2e227dea06084de31746249dae4e875e028,whatsup.zip
+WhatsUp A,whatsup/controlled_images/scarf_right_of_chair.jpeg,A scarf to the right of a chair,,59e1d90534015eae6d42f559292657d1efe58c1aa14038e7af8aae32c12e3316,whatsup.zip
+WhatsUp A,whatsup/controlled_images/shoes_left_of_chair.jpeg,A shoes to the left of a chair,,666c8277dc86dd980d120f34f26c4e53360821f01959189cfeee008b58e810e1,whatsup.zip
+WhatsUp A,whatsup/controlled_images/shoes_right_of_chair.jpeg,A shoes to the right of a chair,,007ed0e45d2af1d404bac81fd34d4343f06f3a3c0ad388ef4ca4308fa6f043a6,whatsup.zip
+WhatsUp A,whatsup/controlled_images/sunglasses_left_of_chair.jpeg,A sunglasses to the left of a chair,,bd4f2d400903e1a60101d009a45bb9a193540c4c41fcc132fd3d4b9bbeff9cd3,whatsup.zip
+WhatsUp A,whatsup/controlled_images/sunglasses_right_of_chair.jpeg,A sunglasses to the right of a chair,,db00814e411865560ad4519da6946e24324ccb51b647db461f70f46089dee75d,whatsup.zip
+WhatsUp A,whatsup/controlled_images/wineglass_left_of_chair.jpeg,A wineglass to the left of a chair,,351e6ae051dd725fd5921c73c713e04d18c95b49e349a33ec1b4cd52388f4fdb,whatsup.zip
+WhatsUp A,whatsup/controlled_images/wineglass_right_of_chair.jpeg,A wineglass to the right of a chair,,a4727e1a98ebfbcb858104f9a9e1a7af3c5283a1d3f936dd9732a808f8b68253,whatsup.zip
+WhatsUp A,whatsup/controlled_images/yarn_left_of_armchair.jpeg,A yarn to the left of a armchair,,20e7481c698930909438bb6b21c9335623b12915a66d7e73f3af176e7709b8dd,whatsup.zip
+WhatsUp A,whatsup/controlled_images/yarn_right_of_armchair.jpeg,A yarn to the right of a armchair,,f4ff031337a26fb71083c7822968faed0511a7bec8a6151644a4f2a510979a60,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/book_left_of_headphones.jpeg,A book to the left of a headphones,,a379cdcbc9ce15c6d0ae018e330729e882242728734888ec499210f2c51f8ea1,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/book_right_of_headphones.jpeg,A book to the right of a headphones,,e9e30eb48be546a0140940d18e4a0a4792e41133d4cb002a5bb0fd843b0f11d0,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_left_of_cup.jpeg,A bowl to the left of a cup,,4099e55a1e8e5c30710688daa323e60c79c6df6a0f806625e3d44a7fe37d1b27,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_right_of_cup.jpeg,A bowl to the right of a cup,,10efc126267ff35e60636f141b82a8bbe4085227011bcb9ac0d517b43bf029d7,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_left_of_flower.jpeg,A bowl to the left of a flower,,f1e74b3162c27f48cc424f5c9067e77e37aa5524d9c47d315c6961c51f67d44c,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_right_of_flower.jpeg,A bowl to the right of a flower,,bf4abdfb0ba1b8d4878be2d9f3a94ce5205f454d187cee569b88b5d1b53bd90c,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_left_of_spoon.jpeg,A bowl to the left of a spoon,,f86156166abac29e0f5855291dfd790136a9d8527af96e3b06b1b0321ee910ce,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_right_of_spoon.jpeg,A bowl to the right of a spoon,,03a5997ad7d20414df8a0d33dac3c932891e883865900f67c23376d54c8ccac2,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_left_of_sunglasses.jpeg,A bowl to the left of a sunglasses,,47e72429b06e05fd6f5f1a1754b43ab021d34514078903a9110c566b5f3f79a9,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/bowl_right_of_sunglasses.jpeg,A bowl to the right of a sunglasses,,c7869433f5e612ffa3f314042d4d1ff074f8443ccf28cce173c25f75b115bd4c,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/can_left_of_fork.jpeg,A can to the left of a fork,,3be3c6a2fc8e16de57ac9eef31302d395f6c37f9da0e92e9596458f1f024b875,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/can_right_of_fork.jpeg,A can to the right of a fork,,26f40d3ed11e40a98d46a17142c5011b93d9d5152ab74a40760798051772b23a,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/can_left_of_headphones.jpeg,A can to the left of a headphones,,75697c6852dad2ae8d4f88c7052b73cb64b2a0f944df8236610763e02a7c8ec9,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/can_right_of_headphones.jpeg,A can to the right of a headphones,,071a9ebe258e285c6847f6f6006d1b2002046221a90197219cb7cf2507f2657b,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/cup_left_of_knife.jpeg,A cup to the left of a knife,,14b1e810ed5a0e215fc1d9ae9236f98102df7fd8ed128e61b251bd36249b7b5a,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/cup_right_of_knife.jpeg,A cup to the right of a knife,,02e7a40882f480cfac7f9059405d0ab15a3c940ec2d1efdd164b77fb9394dc58,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/cup_left_of_spoon.jpeg,A cup to the left of a spoon,,4e044d026b57496c742ed1252ec7925ad1d944424388025f981ca272f7b53b32,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/cup_right_of_spoon.jpeg,A cup to the right of a spoon,,80d46c21c7e1eb1c5ed889fa97d4af20be746cbf901a1bc426795a36478c129f,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/cup_left_of_tape.jpeg,A cup to the left of a tape,,4d19e95b206bfdb3f909ed8a00fd13dc783ee70b618ff95d65364cf6efd109b1,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/cup_right_of_tape.jpeg,A cup to the right of a tape,,2dee78320122ae339afff202301c9d119eb722e3dfb65a185715f71456833079,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_left_of_can.jpeg,A mug to the left of a can,,170cd3f6faf250b74eb33f9c3fd35972397db95e0a9c1f062a23c21e41534202,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_right_of_can.jpeg,A mug to the right of a can,,81d708466c4386ed4f62723e3e4a1946e2fd0385bfd0acfec3baa2f27a4791b3,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_left_of_plate.jpeg,A mug to the left of a plate,,78a7769950013da4477c40466ced2efd02fa87de189fbe560cc145ed521082e4,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_right_of_plate.jpeg,A mug to the right of a plate,,df07eeef68868cd03691a4b6a6954802ce8e2c9739b75a69a598a8f88906f8f0,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_left_of_remote.jpeg,A mug to the left of a remote,,1ead6f1e9dec39b42f564c928c1f55e51e3c1e858976030fc1f2ea2899863a84,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_right_of_remote.jpeg,A mug to the right of a remote,,4749dc7e046b706e7ddead3fa581e1dfc0aca0fa36f03a5de77f9c8862487512,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_left_of_spoon.jpeg,A mug to the left of a spoon,,f729ec952c5d7f2b2f0b05d04e57888a9f9c12fac3c32e83b405d08908227b9b,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_right_of_spoon.jpeg,A mug to the right of a spoon,,d05871f3816e4f6fc2218943f30d1910e6944ba9db6284ecd284c56a3f728f5f,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_left_of_sunglasses.jpeg,A mug to the left of a sunglasses,,18cf3102deec312c49cb7cbe2c66f40733d8414f5c99acd6fe636758534bdb84,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/mug_right_of_sunglasses.jpeg,A mug to the right of a sunglasses,,27d8634b07f4086dec8f2a9dd3b78ec84d51c4ef1d2310e6ee9fc58b75dcbb1c,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/plate_left_of_phone.jpeg,A plate to the left of a phone,,8909fbed27fbefb8d81ec3fb611cb7a33a8e75216585a9ef5221bbd060e9e9bc,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/plate_right_of_phone.jpeg,A plate to the right of a phone,,9cd6faf29efe9f8cb39257cbb27b1d1e47199dca6bd262c74fe009a90b03a756,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/plate_left_of_remote.jpeg,A plate to the left of a remote,,cf3302896dfd8204a6b785574ecccbab46f9c102adeee92f232022a3f0a3c67f,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/plate_right_of_remote.jpeg,A plate to the right of a remote,,8febfbaefd3c309b00a94a35a051fd7286191aa0ccf2b2dcfaf6a7592949921c,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/remote_left_of_flower.jpeg,A remote to the left of a flower,,f7d7af2d42d2aec7ebd4ff485a73a1f150c0de585dee3baa7f45015c5ed639cb,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/remote_right_of_flower.jpeg,A remote to the right of a flower,,aa226d2458ddf30b6fd703eff5af116e9b3d514f11c960bd13ab63b7d1350e2f,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/remote_left_of_fork.jpeg,A remote to the left of a fork,,f777bacf913e9b7f38540f4c34124a50f8ddb84c4d01eb60fa4ee7a91f21feeb,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/remote_right_of_fork.jpeg,A remote to the right of a fork,,761c51e2bcb205bd4aedad2e0587133e31c8a6911f34f0410b19437c77e2c7db,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/sunglasses_left_of_tape.jpeg,A sunglasses to the left of a tape,,7ed349f13650d70f4465c8e34b2c25fe8ac9ed5e4a19ed719a4240342ceaa060,whatsup.zip
+WhatsUp B,whatsup/controlled_clevr/sunglasses_right_of_tape.jpeg,A sunglasses to the right of a tape,,00309e479be099a37aa17b6d7f0c2cbc6ecbaaadf22f38243ac6749c5b50b416,whatsup.zip
+COCO control,coco/val2017/000000498919.jpg,apple,1907643,207e1007cad81d6fdb5e4061c0a652c351b217c23570dbe0bac920929841d537,http://images.cocodataset.org/val2017/000000498919.jpg
+COCO control,coco/val2017/000000384468.jpg,elephant,584692,48bd9dc34673e87bc289a035bd0cd2fcf91c02b3db5ce349445af0ad09f4596b,http://images.cocodataset.org/val2017/000000384468.jpg
+COCO control,coco/val2017/000000340930.jpg,scissors,1159003,a5d2ff6f3bef3a3d053908adf0bfe7e4727c2287612391157711ad3ce5def638,http://images.cocodataset.org/val2017/000000340930.jpg
+COCO control,coco/val2017/000000441468.jpg,fire hydrant,416562,32fe328e4e9e63511f429d3ac48e2495b6a678ee4cb823c60e1deee2d3bbeb61,http://images.cocodataset.org/val2017/000000441468.jpg
+COCO control,coco/val2017/000000076547.jpg,backpack,1166503,f4f730a011b99aaa7b9ee851b6ba4c77fe2e3c4c81d12d58b7221d0f1b199c01,http://images.cocodataset.org/val2017/000000076547.jpg
+COCO control,coco/val2017/000000466085.jpg,sink,1982690,f0dc9224a570e5e078ff47793398848f100df778b3e923bfb3f7bb71bc6f6cdb,http://images.cocodataset.org/val2017/000000466085.jpg
+COCO control,coco/val2017/000000104619.jpg,giraffe,597107,fee25badbab3d64676b392665523bfcd5babae659be992b056095272b4d3941d,http://images.cocodataset.org/val2017/000000104619.jpg
+COCO control,coco/val2017/000000292330.jpg,baseball bat,628868,69b3cc092cd58a3a62415a760fa09dc38cf576443d99464d17d5c42118843851,http://images.cocodataset.org/val2017/000000292330.jpg
+COCO control,coco/val2017/000000402118.jpg,snowboard,616981,9929f3551f62916f162403544a23cd69e152eab8e01f0f88f9a82384dd93f6bb,http://images.cocodataset.org/val2017/000000402118.jpg
+COCO control,coco/val2017/000000382111.jpg,horse,54844,8f6fe40126d22774f86651a7d98b707290fb6e3fb894f2324ee40ffd6085ecba,http://images.cocodataset.org/val2017/000000382111.jpg
+COCO control,coco/val2017/000000482477.jpg,bird,37047,11756fa9063688cdbe68e468f5e1caa9d489ae1de4f435e953ef767bdc19a3f2,http://images.cocodataset.org/val2017/000000482477.jpg
+COCO control,coco/val2017/000000129113.jpg,spoon,1529722,7afcf3b9fe07b838a808faf6cf1ba83e1527ad4e63fa79173f8a339bc3114d0d,http://images.cocodataset.org/val2017/000000129113.jpg
+COCO control,coco/val2017/000000400082.jpg,hot dog,1067903,2a7d805a00ba4b5bacf9573e745de52ba9746743659bf622027d694f0d43cffb,http://images.cocodataset.org/val2017/000000400082.jpg
+COCO control,coco/val2017/000000477227.jpg,boat,178187,98c0f1246858b67ac269275596311bd8b04007606fa759530af7d20bfd59ecf6,http://images.cocodataset.org/val2017/000000477227.jpg
+COCO control,coco/val2017/000000239843.jpg,stop sign,269175,1b84c6eb650f77532334b4cde867fe0bdeeaa6d4cb580f60b6e3601e09f94e93,http://images.cocodataset.org/val2017/000000239843.jpg
+COCO control,coco/val2017/000000190753.jpg,suitcase,1185758,44e80dccef157b3c8db7096d10e78386c29d96bc901564a6fb9f43ed915c3b4e,http://images.cocodataset.org/val2017/000000190753.jpg
+COCO control,coco/val2017/000000450439.jpg,kite,1463108,78606863d9db34150c552041ef05bcb17bbb2f2f3b706b5bd30c80ae1f9d38b9,http://images.cocodataset.org/val2017/000000450439.jpg
+COCO control,coco/val2017/000000476810.jpg,book,1147902,839a55abf664962806b4bf17111c33bcf9c082a0f7cb7a661d7257368de834d3,http://images.cocodataset.org/val2017/000000476810.jpg
+COCO control,coco/val2017/000000361147.jpg,tennis racket,657044,1dde87767efc309a84d3449b83e53b98d8d3158da273afadd5b7f67baf981b00,http://images.cocodataset.org/val2017/000000361147.jpg
+COCO control,coco/val2017/000000492878.jpg,bottle,85826,cd77b71fa218eea179e9a94733b0b6c353617952198f20fdd63ab47b88ba7792,http://images.cocodataset.org/val2017/000000492878.jpg
+COCO control,coco/val2017/000000277051.jpg,knife,693547,931599e488b3d21bc7d1b79cd94287d4ff52c1edf84e53180764d80e0fbddbe7,http://images.cocodataset.org/val2017/000000277051.jpg
+COCO control,coco/val2017/000000350388.jpg,broccoli,1915460,ee7973cada25a734fafed6e6938823c5e7dee82e76ad2d3749350d193ea8179f,http://images.cocodataset.org/val2017/000000350388.jpg
+COCO control,coco/val2017/000000131138.jpg,laptop,1098624,2598539292e89180ada7b17491bb6f7d3793dd792897e22ef8bbe21f3eec87cb,http://images.cocodataset.org/val2017/000000131138.jpg
+COCO control,coco/val2017/000000006763.jpg,tie,293563,e3d8430df8ae6fd8021ca48ce988bcb8a1ae648be8bd3b73b1f0cc9c37f82484,http://images.cocodataset.org/val2017/000000006763.jpg
+COCO control,coco/val2017/000000292997.jpg,car,346726,9cbd814d4a5dd69d5652df7570f59b9a9570b3c3ad706bcf343a06805267771c,http://images.cocodataset.org/val2017/000000292997.jpg
+COCO control,coco/val2017/000000574702.jpg,motorcycle,151973,43404f8739d1929d5d4e7dc52c28fa0c0730848e82e706783ea46c861947b412,http://images.cocodataset.org/val2017/000000574702.jpg
+COCO control,coco/val2017/000000311394.jpg,toothbrush,341957,630ac42e9d95acc23ae0dc0e43f024d9835e54b91f09b05eb5244e59404bf1dc,http://images.cocodataset.org/val2017/000000311394.jpg
+COCO control,coco/val2017/000000136466.jpg,oven,1123098,a5fa6720a287411e8c67feea268a9fd833c8c4cfebb0cd7f599a36d7c6bf1e13,http://images.cocodataset.org/val2017/000000136466.jpg
+COCO control,coco/val2017/000000478474.jpg,truck,399070,c42290624ebf62118f2ca3ccee1ccaf905c3ba2468db26961f23b9a370d9f552,http://images.cocodataset.org/val2017/000000478474.jpg
+COCO control,coco/val2017/000000105335.jpg,carrot,1063531,c304cfc54f2b3ee939e1e9cb5a710a42cd8647c1256348c3e24cfd218e8a77a9,http://images.cocodataset.org/val2017/000000105335.jpg
+COCO control,coco/val2017/000000030213.jpg,refrigerator,333104,27fdc374629bb5fc3c059eb7f5516b940596f0b50087adf364b6b09922089eaf,http://images.cocodataset.org/val2017/000000030213.jpg
+COCO control,coco/val2017/000000216419.jpg,clock,334295,abb81404f3a6cfcf5ad6bc07bf74127b671ddc3bff462528b9148a43bf7b65d7,http://images.cocodataset.org/val2017/000000216419.jpg
+COCO control,coco/val2017/000000161032.jpg,umbrella,284705,8c57b1f9042b59d09a82cfea238c0f11bca7ed54ad57a52c5a24b7b59c7b556e,http://images.cocodataset.org/val2017/000000161032.jpg
+COCO control,coco/val2017/000000215245.jpg,zebra,591432,8f26d81db7cb960105b0dbfdd5e2846a4aace8d2fb352b0698f00afb3fe6ebb4,http://images.cocodataset.org/val2017/000000215245.jpg
+COCO control,coco/val2017/000000013659.jpg,dining table,119383,b357d19dee467587a8788ac4e5b45677f4fde1b62726c690795e188ae75d822b,http://images.cocodataset.org/val2017/000000013659.jpg
+COCO control,coco/val2017/000000438226.jpg,sandwich,309693,af641faad7004d62ea7e1eaaf6876b8d4a3c1f0516f4cb45e1239abc734e4c63,http://images.cocodataset.org/val2017/000000438226.jpg

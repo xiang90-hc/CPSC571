@@ -1,0 +1,3899 @@
+{
+  "cutout_ids": {
+    "apple": "1047723",
+    "bottle": "79735",
+    "cup": "670367"
+  },
+  "groups": [
+    {
+      "K": 0.819340705871582,
+      "crossing_mover": "bottle",
+      "delta_ml": -1.2661209106445312,
+      "delta_mu": 0.3725605010986328,
+      "direction": "down",
+      "failures": [
+        {
+          "margin": 1.3847408294677734,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 1.8368473052978516,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_84__q_bottle__above_below",
+          "truth": "below"
+        }
+      ],
+      "layout": "bottle_upper_cup_lower",
+      "lower": "cup",
+      "ml_Il": 3.1803207397460938,
+      "ml_Iu": 1.9141998291015625,
+      "mu_Il": 1.8368473052978516,
+      "mu_Iu": 2.2094078063964844,
+      "order": "above_below",
+      "passed": false,
+      "trial_ids": [
+        "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+        "dev_bottle_upper_cup_lower__base__q_cup__above_below",
+        "dev_bottle_upper_cup_lower__bottle_down_84__q_bottle__above_below",
+        "dev_bottle_upper_cup_lower__bottle_down_84__q_cup__above_below",
+        "dev_bottle_upper_cup_lower__cup_down_84__q_bottle__above_below",
+        "dev_bottle_upper_cup_lower__cup_down_84__q_cup__above_below"
+      ],
+      "upper": "bottle"
+    },
+    {
+      "K": 0.3665809631347656,
+      "crossing_mover": "bottle",
+      "delta_ml": -0.4422760009765625,
+      "delta_mu": 0.29088592529296875,
+      "direction": "down",
+      "failures": [
+        {
+          "margin": 0.10038185119628906,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+          "truth": "below"
+        },
+        {
+          "margin": -0.5120162963867188,
+          "prediction": "below",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+          "truth": "above"
+        },
+        {
+          "margin": -0.33350181579589844,
+          "prediction": "below",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_84__q_cup__below_above",
+          "truth": "above"
+        },
+        {
+          "margin": 0.21756935119628906,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_84__q_bottle__below_above",
+          "truth": "below"
+        }
+      ],
+      "layout": "bottle_upper_cup_lower",
+      "lower": "cup",
+      "ml_Il": 0.10877418518066406,
+      "ml_Iu": -0.33350181579589844,
+      "mu_Il": 0.21756935119628906,
+      "mu_Iu": 0.5084552764892578,
+      "order": "below_above",
+      "passed": false,
+      "trial_ids": [
+        "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+        "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+        "dev_bottle_upper_cup_lower__bottle_down_84__q_bottle__below_above",
+        "dev_bottle_upper_cup_lower__bottle_down_84__q_cup__below_above",
+        "dev_bottle_upper_cup_lower__cup_down_84__q_bottle__below_above",
+        "dev_bottle_upper_cup_lower__cup_down_84__q_cup__below_above"
+      ],
+      "upper": "bottle"
+    },
+    {
+      "K": 0.5042343139648438,
+      "crossing_mover": "cup",
+      "delta_ml": 1.042083740234375,
+      "delta_mu": 0.0336151123046875,
+      "direction": "up",
+      "failures": [
+        {
+          "margin": 1.3847408294677734,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 1.026571273803711,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_84__q_bottle__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 0.9929561614990234,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_84__q_bottle__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 0.8758869171142578,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_84__q_cup__above_below",
+          "truth": "below"
+        }
+      ],
+      "layout": "bottle_upper_cup_lower",
+      "lower": "cup",
+      "ml_Il": 0.8758869171142578,
+      "ml_Iu": 1.9179706573486328,
+      "mu_Il": 0.9929561614990234,
+      "mu_Iu": 1.026571273803711,
+      "order": "above_below",
+      "passed": false,
+      "trial_ids": [
+        "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+        "dev_bottle_upper_cup_lower__base__q_cup__above_below",
+        "dev_bottle_upper_cup_lower__bottle_up_84__q_bottle__above_below",
+        "dev_bottle_upper_cup_lower__bottle_up_84__q_cup__above_below",
+        "dev_bottle_upper_cup_lower__cup_up_84__q_bottle__above_below",
+        "dev_bottle_upper_cup_lower__cup_up_84__q_cup__above_below"
+      ],
+      "upper": "bottle"
+    },
+    {
+      "K": 0.2798919677734375,
+      "crossing_mover": "cup",
+      "delta_ml": 0.6899337768554688,
+      "delta_mu": 0.13014984130859375,
+      "direction": "up",
+      "failures": [
+        {
+          "margin": 0.10038185119628906,
+          "prediction": "above",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+          "truth": "below"
+        },
+        {
+          "margin": -0.5120162963867188,
+          "prediction": "below",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+          "truth": "above"
+        },
+        {
+          "margin": -0.7030220031738281,
+          "prediction": "below",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_84__q_cup__below_above",
+          "truth": "above"
+        }
+      ],
+      "layout": "bottle_upper_cup_lower",
+      "lower": "cup",
+      "ml_Il": -1.3929557800292969,
+      "ml_Iu": -0.7030220031738281,
+      "mu_Il": -0.3243217468261719,
+      "mu_Iu": -0.19417190551757812,
+      "order": "below_above",
+      "passed": false,
+      "trial_ids": [
+        "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+        "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+        "dev_bottle_upper_cup_lower__bottle_up_84__q_bottle__below_above",
+        "dev_bottle_upper_cup_lower__bottle_up_84__q_cup__below_above",
+        "dev_bottle_upper_cup_lower__cup_up_84__q_bottle__below_above",
+        "dev_bottle_upper_cup_lower__cup_up_84__q_cup__below_above"
+      ],
+      "upper": "bottle"
+    },
+    {
+      "K": 0.7149181365966797,
+      "crossing_mover": "cup",
+      "delta_ml": -0.5597267150878906,
+      "delta_mu": 0.8701095581054688,
+      "direction": "down",
+      "failures": [
+        {
+          "margin": 0.6768646240234375,
+          "prediction": "above",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 0.9833660125732422,
+          "prediction": "above",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_84__q_cup__above_below",
+          "truth": "below"
+        }
+      ],
+      "layout": "cup_upper_bottle_lower",
+      "lower": "bottle",
+      "ml_Il": 2.9195613861083984,
+      "ml_Iu": 2.359834671020508,
+      "mu_Il": 0.9833660125732422,
+      "mu_Iu": 1.853475570678711,
+      "order": "above_below",
+      "passed": false,
+      "trial_ids": [
+        "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+        "dev_cup_upper_bottle_lower__base__q_bottle__above_below",
+        "dev_cup_upper_bottle_lower__cup_down_84__q_cup__above_below",
+        "dev_cup_upper_bottle_lower__cup_down_84__q_bottle__above_below",
+        "dev_cup_upper_bottle_lower__bottle_down_84__q_cup__above_below",
+        "dev_cup_upper_bottle_lower__bottle_down_84__q_bottle__above_below"
+      ],
+      "upper": "cup"
+    },
+    {
+      "K": 0.46794986724853516,
+      "crossing_mover": "cup",
+      "delta_ml": -0.18053817749023438,
+      "delta_mu": 0.7553615570068359,
+      "direction": "down",
+      "failures": [],
+      "layout": "cup_upper_bottle_lower",
+      "lower": "bottle",
+      "ml_Il": 0.5096321105957031,
+      "ml_Iu": 0.32909393310546875,
+      "mu_Il": -0.20061492919921875,
+      "mu_Iu": 0.5547466278076172,
+      "order": "below_above",
+      "passed": true,
+      "trial_ids": [
+        "dev_cup_upper_bottle_lower__base__q_cup__below_above",
+        "dev_cup_upper_bottle_lower__base__q_bottle__below_above",
+        "dev_cup_upper_bottle_lower__cup_down_84__q_cup__below_above",
+        "dev_cup_upper_bottle_lower__cup_down_84__q_bottle__below_above",
+        "dev_cup_upper_bottle_lower__bottle_down_84__q_cup__below_above",
+        "dev_cup_upper_bottle_lower__bottle_down_84__q_bottle__below_above"
+      ],
+      "upper": "cup"
+    },
+    {
+      "K": 0.15337276458740234,
+      "crossing_mover": "bottle",
+      "delta_ml": 0.4447803497314453,
+      "delta_mu": 0.13803482055664062,
+      "direction": "up",
+      "failures": [
+        {
+          "margin": 0.6768646240234375,
+          "prediction": "above",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 0.7595672607421875,
+          "prediction": "above",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_84__q_cup__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 0.6215324401855469,
+          "prediction": "above",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_84__q_cup__above_below",
+          "truth": "below"
+        },
+        {
+          "margin": 1.3702621459960938,
+          "prediction": "above",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_84__q_bottle__above_below",
+          "truth": "below"
+        }
+      ],
+      "layout": "cup_upper_bottle_lower",
+      "lower": "bottle",
+      "ml_Il": 1.3702621459960938,
+      "ml_Iu": 1.815042495727539,
+      "mu_Il": 0.6215324401855469,
+      "mu_Iu": 0.7595672607421875,
+      "order": "above_below",
+      "passed": false,
+      "trial_ids": [
+        "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+        "dev_cup_upper_bottle_lower__base__q_bottle__above_below",
+        "dev_cup_upper_bottle_lower__cup_up_84__q_cup__above_below",
+        "dev_cup_upper_bottle_lower__cup_up_84__q_bottle__above_below",
+        "dev_cup_upper_bottle_lower__bottle_up_84__q_cup__above_below",
+        "dev_cup_upper_bottle_lower__bottle_up_84__q_bottle__above_below"
+      ],
+      "upper": "cup"
+    },
+    {
+      "K": 0.2678365707397461,
+      "crossing_mover": "bottle",
+      "delta_ml": 0.49686622619628906,
+      "delta_mu": -0.038806915283203125,
+      "direction": "up",
+      "failures": [],
+      "layout": "cup_upper_bottle_lower",
+      "lower": "bottle",
+      "ml_Il": -0.48193359375,
+      "ml_Iu": 0.014932632446289062,
+      "mu_Il": -0.539794921875,
+      "mu_Iu": -0.5786018371582031,
+      "order": "below_above",
+      "passed": true,
+      "trial_ids": [
+        "dev_cup_upper_bottle_lower__base__q_cup__below_above",
+        "dev_cup_upper_bottle_lower__base__q_bottle__below_above",
+        "dev_cup_upper_bottle_lower__cup_up_84__q_cup__below_above",
+        "dev_cup_upper_bottle_lower__cup_up_84__q_bottle__below_above",
+        "dev_cup_upper_bottle_lower__bottle_up_84__q_cup__below_above",
+        "dev_cup_upper_bottle_lower__bottle_up_84__q_bottle__below_above"
+      ],
+      "upper": "cup"
+    }
+  ],
+  "k_of_8": 2,
+  "mean_K": 0.446765661239624,
+  "n_binary_truth": 176,
+  "n_correct": 108,
+  "n_scenes": 46,
+  "n_trials": 184,
+  "n_undecided": 0,
+  "split": "dev",
+  "trajectories": [
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.20499801635742188,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.15752601623535156,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1369762420654297,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1964282989501953,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1287384033203125,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.3847408294677734,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.5897388458251953,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_28__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.7472648620605469,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_42__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.8842411041259766,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_56__q_bottle__above_below",
+          "truth": "aligned",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 2.080669403076172,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_70__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 2.2094078063964844,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_84__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.07570838928222656,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.029935836791992188,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.015535354614257812,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.15665817260742188,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0858154296875,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.813119888305664,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.8888282775878906,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_28__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.8588924407958984,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_42__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.8433570861816406,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_56__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 2.0000152587890625,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_70__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 1.9141998291015625,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_84__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.08642768859863281,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.023235321044921875,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.20383262634277344,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.22751426696777344,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.08890342712402344,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.3847408294677734,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.4711685180664062,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_28__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.4944038391113281,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_42__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.6982364654541016,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_56__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.925750732421875,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_70__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 1.8368473052978516,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_84__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.2372760772705078,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.2013721466064453,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.26058006286621094,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.3375091552734375,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.3304634094238281,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.813119888305664,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 2.050395965576172,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_28__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 2.251768112182617,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_42__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 2.512348175048828,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_56__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 2.8498573303222656,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_70__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 3.1803207397460938,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_84__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.0930023193359375,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.04656219482421875,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.04332923889160156,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.20087432861328125,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.024305343627929688,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.10038185119628906,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.19338417053222656,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_28__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.2399463653564453,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_42__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.2832756042480469,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_56__q_bottle__below_above",
+          "truth": "aligned",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.4841499328613281,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_70__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.5084552764892578,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_84__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.08982276916503906,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.009431838989257812,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.034576416015625,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.0594635009765625,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.014780044555664062,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.5120162963867188,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.4221935272216797,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_28__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.4127616882324219,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_42__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.3781852722167969,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_56__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.3187217712402344,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_70__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.33350181579589844,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_down_84__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.07522964477539062,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.05841636657714844,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.08922576904296875,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.07578086853027344,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.031005859375,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.10038185119628906,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.025152206420898438,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_28__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.08356857299804688,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_42__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.17279434204101562,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_56__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.24857521057128906,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_70__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.21756935119628906,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_84__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.040958404541015625,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.3060436248779297,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1395549774169922,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": true,
+          "delta_margin": 0.25092506408691406,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": true,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.11669158935546875,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [
+        [
+          56,
+          70
+        ]
+      ],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": [
+        56,
+        70
+      ],
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.5120162963867188,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.4710578918457031,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_28__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.16501426696777344,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_42__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.02545928955078125,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_56__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.2254657745361328,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_70__q_cup__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.10877418518066406,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_down_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_down_84__q_cup__below_above",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1345996856689453,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.04739952087402344,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.18670082092285156,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.09952545166015625,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.15914344787597656,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.3847408294677734,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.5193405151367188,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_28__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.4719409942626953,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_42__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.2852401733398438,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_56__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.1857147216796875,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_70__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 1.026571273803711,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_84__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.009614944458007812,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.005893707275390625,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.07689285278320312,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.04213905334472656,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.05458831787109375,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.813119888305664,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.8227348327636719,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_28__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.8286285400390625,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_42__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.9055213928222656,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_56__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.863382339477539,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_70__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 1.9179706573486328,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_84__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.08005714416503906,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.18643569946289062,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0068264007568359375,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.08266639709472656,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.03579902648925781,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.3847408294677734,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.3046836853027344,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_28__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.1182479858398438,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_42__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.1114215850830078,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_56__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.0287551879882812,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_70__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.9929561614990234,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_84__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.17682266235351562,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.1429901123046875,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.3858642578125,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.11314201354980469,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.11841392517089844,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.813119888305664,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.6362972259521484,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_28__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.493307113647461,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_42__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.107442855834961,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_56__q_cup__above_below",
+          "truth": "aligned",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.9943008422851562,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_70__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.8758869171142578,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_84__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": true,
+          "delta_margin": -0.19712066650390625,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": true,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.027252197265625,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.10303497314453125,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.07570457458496094,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.05405426025390625,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [
+        [
+          0,
+          28
+        ]
+      ],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": [
+        0,
+        28
+      ],
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.10038185119628906,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.09673881530761719,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_28__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.06948661804199219,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_42__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.17252159118652344,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_56__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.24822616577148438,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_70__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.19417190551757812,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_84__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.054386138916015625,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0061664581298828125,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.06768226623535156,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.030666351318359375,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0321044921875,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.5120162963867188,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.5664024353027344,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_28__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.5725688934326172,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_42__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.6402511596679688,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_56__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.6709175109863281,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_70__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.7030220031738281,
+          "scene_id": "dev_bottle_upper_cup_lower__bottle_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__bottle_up_84__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": true,
+          "delta_margin": -0.12378311157226562,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": true,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.04912567138671875,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.08625411987304688,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0706939697265625,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.09484672546386719,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [
+        [
+          0,
+          28
+        ]
+      ],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": [
+        0,
+        28
+      ],
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.10038185119628906,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_bottle__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.023401260375976562,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_28__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.07252693176269531,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_42__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.1587810516357422,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_56__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.2294750213623047,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_70__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.3243217468261719,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_84__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.19831466674804688,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.11238288879394531,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.1483440399169922,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.26541709899902344,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.1564807891845703,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "bottle_upper_cup_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.5120162963867188,
+          "scene_id": "dev_bottle_upper_cup_lower__base",
+          "trial_id": "dev_bottle_upper_cup_lower__base__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.7103309631347656,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_28",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_28__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.8227138519287109,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_42",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_42__q_cup__below_above",
+          "truth": "above",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.9710578918457031,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_56",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_56__q_cup__below_above",
+          "truth": "aligned",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -1.2364749908447266,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_70",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_70__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -1.3929557800292969,
+          "scene_id": "dev_bottle_upper_cup_lower__cup_up_84",
+          "trial_id": "dev_bottle_upper_cup_lower__cup_up_84__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.5668582916259766,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.2181415557861328,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.04280662536621094,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.23783111572265625,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.11097335815429688,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.6768646240234375,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.243722915649414,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_28__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.4618644714355469,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_42__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.5046710968017578,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_56__q_cup__above_below",
+          "truth": "aligned",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.742502212524414,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_70__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 1.853475570678711,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_84__q_cup__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.09909439086914062,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.011157989501953125,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.07515525817871094,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1234893798828125,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.2270660400390625,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.8461875915527344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.945281982421875,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_28__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.9341239929199219,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_42__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 2.009279251098633,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_56__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 2.1327686309814453,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_70__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 2.359834671020508,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_84__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.11210441589355469,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.002704620361328125,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.21780776977539062,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.05550193786621094,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.07620811462402344,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.6768646240234375,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.7889690399169922,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_28__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.7862644195556641,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_42__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.0040721893310547,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_56__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.0595741271972656,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_70__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.9833660125732422,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_84__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.5268974304199219,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.29952239990234375,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.28754615783691406,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.06336021423339844,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.022768020629882812,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.8461875915527344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 2.3730850219726562,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_28__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 2.672607421875,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_42__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 2.960153579711914,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_56__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 2.8967933654785156,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_70__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 2.9195613861083984,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_84__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.3901653289794922,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": true,
+          "delta_margin": 0.22554779052734375,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": true,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.09716987609863281,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.10097694396972656,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1629810333251953,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [
+        [
+          28,
+          42
+        ]
+      ],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": [
+        28,
+        42
+      ],
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.42209434509277344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.03192901611328125,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_28__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.1936187744140625,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_42__q_cup__below_above",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.2907886505126953,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_56__q_cup__below_above",
+          "truth": "aligned",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.3917655944824219,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_70__q_cup__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.5547466278076172,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_84__q_cup__below_above",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.03536796569824219,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.015066146850585938,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.13605880737304688,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.008693695068359375,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1255950927734375,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.0558319091796875,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.09119987487792969,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_28__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.07613372802734375,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_42__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.21219253540039062,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_56__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.20349884033203125,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_70__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.32909393310546875,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_down_84__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.20800018310546875,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0181121826171875,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1555156707763672,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.01569366455078125,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.139617919921875,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.42209434509277344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.2140941619873047,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_28__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.2322063446044922,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_42__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.076690673828125,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_56__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.06099700927734375,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_70__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.20061492919921875,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_84__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.29348182678222656,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.1903858184814453,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.001621246337890625,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.07675552368164062,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.1084442138671875,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "down",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.0558319091796875,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.34931373596191406,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_28__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.5396995544433594,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_42__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.54132080078125,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_56__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.6180763244628906,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_70__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.5096321105957031,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_down_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_down_84__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.449432373046875,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.051647186279296875,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.1261119842529297,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.2375030517578125,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.04853248596191406,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.6768646240234375,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.1262969970703125,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_28__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.0746498107910156,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_42__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.9485378265380859,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_56__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.7110347747802734,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_70__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.7595672607421875,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_84__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.285858154296875,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.15357017517089844,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.16347694396972656,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.07982635498046875,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.07987022399902344,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.8461875915527344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 2.1320457458496094,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_28__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.978475570678711,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_42__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.8149986267089844,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_56__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.7351722717285156,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_70__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 1.815042495727539,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_84__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.058101654052734375,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.08926010131835938,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.05275726318359375,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.030294418334960938,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.06402778625488281,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.6768646240234375,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.6187629699707031,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_28__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.7080230712890625,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_42__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.6552658081054688,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_56__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.6855602264404297,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_70__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.6215324401855469,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_84__q_cup__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.07559967041015625,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.046741485595703125,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.020572662353515625,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.26071739196777344,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.26463890075683594,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "above_below",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 1.8461875915527344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 1.9217872619628906,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_28__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 1.8750457763671875,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_42__q_bottle__above_below",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 1.8956184387207031,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_56__q_bottle__above_below",
+          "truth": "aligned",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 1.6349010467529297,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_70__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 1.3702621459960938,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_84__q_bottle__above_below",
+          "truth": "below",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.03157997131347656,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.07120323181152344,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.022596359252929688,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.22852134704589844,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.08904075622558594,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.42209434509277344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.3905143737792969,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_28__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.4617176055908203,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_42__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.4391212463378906,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_56__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.6676425933837891,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_70__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.5786018371582031,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_84__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.021816253662109375,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.018827438354492188,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.018224716186523438,
+          "end": 56,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0133056640625,
+          "end": 70,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.0051746368408203125,
+          "end": 84,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": false,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "cup",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.0558319091796875,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.034015655517578125,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_28__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.015188217163085938,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_42__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": 0.033412933349609375,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_56__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 70,
+          "margin": 0.020107269287109375,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_70__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 84,
+          "margin": 0.014932632446289062,
+          "scene_id": "dev_cup_upper_bottle_lower__cup_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__cup_up_84__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.03802299499511719,
+          "end": 28,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.05825233459472656,
+          "end": 42,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.1289825439453125,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.043209075927734375,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.1282024383544922,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": null,
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "cup",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": -0.42209434509277344,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 28,
+          "margin": -0.38407135009765625,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_28__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 42,
+          "margin": -0.3258190155029297,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_42__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.4548015594482422,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_56__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.4115924835205078,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_70__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.539794921875,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_84__q_cup__below_above",
+          "truth": "below",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    },
+    {
+      "adjacent": [
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": 0.08543968200683594,
+          "end": 28,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 0
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.04655647277832031,
+          "end": 42,
+          "raw_sign_after": 1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": false,
+          "start": 28
+        },
+        {
+          "decisive_strict_flip": true,
+          "delta_margin": -0.2439136505126953,
+          "end": 56,
+          "raw_sign_after": -1,
+          "raw_sign_before": 1,
+          "raw_strict_flip": true,
+          "start": 42
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.101776123046875,
+          "end": 70,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 56
+        },
+        {
+          "decisive_strict_flip": false,
+          "delta_margin": -0.2309589385986328,
+          "end": 84,
+          "raw_sign_after": -1,
+          "raw_sign_before": -1,
+          "raw_strict_flip": false,
+          "start": 70
+        }
+      ],
+      "crossing_motion": true,
+      "decisive_flip_intervals": [
+        [
+          42,
+          56
+        ]
+      ],
+      "decisive_samples": 6,
+      "direction": "up",
+      "first_flip_interval": [
+        42,
+        56
+      ],
+      "layout": "cup_upper_bottle_lower",
+      "mover": "bottle",
+      "order": "below_above",
+      "ref": "bottle",
+      "repeated_flip": false,
+      "samples": [
+        {
+          "displacement": 0,
+          "margin": 0.0558319091796875,
+          "scene_id": "dev_cup_upper_bottle_lower__base",
+          "trial_id": "dev_cup_upper_bottle_lower__base__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 28,
+          "margin": 0.14127159118652344,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_28",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_28__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 42,
+          "margin": 0.09471511840820312,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_42",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_42__q_bottle__below_above",
+          "truth": "above",
+          "word": "above"
+        },
+        {
+          "displacement": 56,
+          "margin": -0.1491985321044922,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_56",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_56__q_bottle__below_above",
+          "truth": "aligned",
+          "word": "below"
+        },
+        {
+          "displacement": 70,
+          "margin": -0.2509746551513672,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_70",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_70__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        },
+        {
+          "displacement": 84,
+          "margin": -0.48193359375,
+          "scene_id": "dev_cup_upper_bottle_lower__bottle_up_84",
+          "trial_id": "dev_cup_upper_bottle_lower__bottle_up_84__q_bottle__below_above",
+          "truth": "below",
+          "word": "below"
+        }
+      ],
+      "undecided_samples": []
+    }
+  ]
+}

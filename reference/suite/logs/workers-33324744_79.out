@@ -1,0 +1,18 @@
+{"experiment": "coco_wording", "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording", "task_index": 7}
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 1/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 2/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 3/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 4/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 5/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 6/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 7/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ab segment 8/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 1/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 2/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 3/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 4/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 5/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 6/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 7/8 completeness=True
+0007_coco-test-banana-1042596_bowl-1533127-b_move p0_ba segment 8/8 completeness=True
+DONE 0007_coco-test-banana-1042596_bowl-1533127-b_move 620.4s; IG failures=0

@@ -1,0 +1,38 @@
+Offline package checks. Synthetic stand-ins only for new measurements. No GPU or Slurm submission.
+test_frames_adjacent_cached_and_signs (test_cases.CaseTests.test_frames_adjacent_cached_and_signs) ... ok
+test_grouping_no_images_and_determinism (test_cases.CaseTests.test_grouping_no_images_and_determinism) ... ok
+test_invalid_inputs (test_cases.CaseTests.test_invalid_inputs) ... ok
+test_minimum_before_average_and_strict_success (test_cases.CaseTests.test_minimum_before_average_and_strict_success) ... ok
+test_original_accuracy_reproduced_and_ties_count_as_errors (test_diagnostics.Diagnostics.test_original_accuracy_reproduced_and_ties_count_as_errors) ... ok
+test_pilot_no_remaining_pair (test_diagnostics.Diagnostics.test_pilot_no_remaining_pair) ... ok
+test_shared_image_removes_every_affected_pair_and_weights_pairs_equally (test_diagnostics.Diagnostics.test_shared_image_removes_every_affected_pair_and_weights_pairs_equally) ... ok
+test_checkpoint_contract (test_inputs.InputTests.test_checkpoint_contract) ... ok
+test_priorities_and_corruption (test_inputs.InputTests.test_priorities_and_corruption) ... ok
+test_rebuild_with_local_crops (test_inputs.InputTests.test_rebuild_with_local_crops) ... ok
+test_directions_and_oracle (test_pipeline.Selection.test_directions_and_oracle) ... ok
+test_grid_deduplication (test_pipeline.Selection.test_grid_deduplication) ... ok
+test_mask_integrity (test_pipeline.Selection.test_mask_integrity) ... ok
+test_matched_random_null (test_pipeline.Selection.test_matched_random_null) ... ok
+test_replay_failure (test_pipeline.Selection.test_replay_failure) ... ok
+test_resume_and_cpu_publish (test_pipeline.Selection.test_resume_and_cpu_publish) ... ok
+test_sources_and_random_pool (test_pipeline.Selection.test_sources_and_random_pool) ... ok
+test_bootstrap_reproducible_and_paired (test_report.FullReport.test_bootstrap_reproducible_and_paired) ... ok
+test_expected_values_and_primary (test_report.FullReport.test_expected_values_and_primary) ... ok
+test_html_and_loss_interpretation (test_report.FullReport.test_html_and_loss_interpretation) ... ok
+test_maskwise_min_and_success_before_averaging (test_report.FullReport.test_maskwise_min_and_success_before_averaging) ... ok
+test_strata_denominators_and_pair_weights (test_report.FullReport.test_strata_denominators_and_pair_weights) ... ok
+test_thresholds_use_strict_joint_test (test_report.FullReport.test_thresholds_use_strict_joint_test) ... ok
+test_no_bootstrap_or_decision (test_report.PilotReport.test_no_bootstrap_or_decision) ... ok
+test_reject_incomplete_duplicate_inconsistent_and_nonfinite (test_report.PilotReport.test_reject_incomplete_duplicate_inconsistent_and_nonfinite) ... ok
+test_archive_counts (test_retrospective.ReplayTests.test_archive_counts) ... ok
+test_bootstrap (test_retrospective.ReplayTests.test_bootstrap) ... ok
+test_reject_partial_or_duplicate (test_retrospective.ReplayTests.test_reject_partial_or_duplicate) ... ok
+test_selection_and_threshold_boundaries (test_retrospective.ReplayTests.test_selection_and_threshold_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 3.587s
+
+OK
+PASS: dry-run, submission, copied job, queue guard, status, CPU report, resume, pilot, path handling
+PASS: synthetic full smoke, 40 + 40 checkpoints, 17,920 selections, 18 summary rows including oracle, 2,880 baselines, 3 HTML views. Outputs discarded.
+PASS: checked all seven controls and 28 counts against archive diagnostics

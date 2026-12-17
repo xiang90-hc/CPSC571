@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0025_whatsup-A-scarf_chair,whatsup,test,whatsup-A-chair_scarf,whatsup-A-scarf_chair,ab,0,0,5.04435920715332,left,left,1
+0025_whatsup-A-scarf_chair,whatsup,test,whatsup-A-chair_scarf,whatsup-A-scarf_chair,ab,0,1,-1.5393352508544922,right,right,1
+0025_whatsup-A-scarf_chair,whatsup,test,whatsup-A-chair_scarf,whatsup-A-scarf_chair,ba,0,0,0.5325660705566406,right,left,0
+0025_whatsup-A-scarf_chair,whatsup,test,whatsup-A-chair_scarf,whatsup-A-scarf_chair,ba,0,1,2.3725624084472656,left,left,1

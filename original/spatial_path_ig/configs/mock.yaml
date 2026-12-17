@@ -1,0 +1,83 @@
+name: mock
+description: Pipeline validation only; synthetic shapes. Never use this as research
+  evidence.
+model:
+  backend: mock
+  model_id: Qwen/Qwen2.5-VL-3B-Instruct
+  revision: main
+  device: cpu
+  dtype: float32
+  image_size: 112
+  answer_positive: left
+  answer_negative: right
+  local_files_only: false
+data:
+  kind: shapes
+  size: 112
+  frames: 3
+  seed: 42
+  object_size: 120
+  travel: 150
+  vertical_offset: 25
+  smoke_sequences: 3
+  coco:
+    enabled: false
+    root: ${SPATIAL_DATA_ROOT}/coco
+    download: true
+    dev_categories:
+    - apple
+    - bottle
+    - cup
+    test_categories:
+    - banana
+    - bowl
+    - clock
+    - scissors
+    - teddy bear
+    - vase
+    - backpack
+    - remote
+    dev_pairs: 2
+    test_pairs: 10
+    dev_controls: 1
+    test_controls: 4
+    selection_json: configs/coco_selection.json
+    min_area: 5000
+    border_margin: 4
+  whatsup:
+    enabled: false
+    root: ${SPATIAL_DATA_ROOT}/whatsup
+    download: true
+    subsets:
+    - A
+    - B
+    max_pairs: 50
+    seed: 42
+    pairs_csv: null
+experiment:
+  roles:
+  - ab
+  - ba
+  prompts:
+  - 'Where is the {A} relative to the {B}? Answer with one word: left or right.'
+  k_values:
+  - 1
+  - 8
+  main_k: 8
+  random_repeats: 2
+  delta_norm: false
+  score_tolerance: 0.001
+ig:
+  steps: 4
+  max_steps: 8
+  photo_steps: 8
+  photo_max_steps: 16
+  rtol: 0.01
+  atol: 0.001
+statistics:
+  bootstrap_samples: 100
+  seed: 42
+runtime:
+  injection_atol: 1.0e-06
+  injection_rtol: 1.0e-06
+  fail_on_completeness: true

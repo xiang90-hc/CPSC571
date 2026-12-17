@@ -1,0 +1,164 @@
+{
+  "n_conditions": 640,
+  "n_object_pairs": 10,
+  "reversed_threshold_counts": [
+    {
+      "threshold": 0.001,
+      "max_min": 487,
+      "sum_ig": 466,
+      "measured_min": 501,
+      "measured_mean": 487
+    },
+    {
+      "threshold": 0.01,
+      "max_min": 470,
+      "sum_ig": 457,
+      "measured_min": 487,
+      "measured_mean": 475
+    },
+    {
+      "threshold": 0.05,
+      "max_min": 406,
+      "sum_ig": 390,
+      "measured_min": 427,
+      "measured_mean": 412
+    },
+    {
+      "threshold": 0.1,
+      "max_min": 328,
+      "sum_ig": 320,
+      "measured_min": 348,
+      "measured_mean": 338
+    },
+    {
+      "threshold": 0.2,
+      "max_min": 206,
+      "sum_ig": 206,
+      "measured_min": 217,
+      "measured_mean": 224
+    },
+    {
+      "threshold": 0.3,
+      "max_min": 133,
+      "sum_ig": 136,
+      "measured_min": 143,
+      "measured_mean": 144
+    },
+    {
+      "threshold": 0.5,
+      "max_min": 57,
+      "sum_ig": 60,
+      "measured_min": 63,
+      "measured_mean": 63
+    }
+  ],
+  "predicted_ig": {
+    "original": {
+      "max_min": {
+        "worst_signed": 0.21935754120349885,
+        "positive_part": 0.2354684740304947,
+        "negative_shortfall": 0.016110932826995848,
+        "mean_signed": 0.32983861565589906,
+        "success_count_gt_0.001": 514,
+        "success_count_gt_0.20": 283
+      },
+      "sum_ig": {
+        "worst_signed": 0.17207190692424773,
+        "positive_part": 0.1970803439617157,
+        "negative_shortfall": 0.025008437037467957,
+        "mean_signed": 0.37617609947919844,
+        "success_count_gt_0.001": 480,
+        "success_count_gt_0.20": 231
+      }
+    },
+    "reversed": {
+      "max_min": {
+        "worst_signed": 0.16057490706443786,
+        "positive_part": 0.17827205061912538,
+        "negative_shortfall": 0.0176971435546875,
+        "mean_signed": 0.2515981882810593,
+        "success_count_gt_0.001": 487,
+        "success_count_gt_0.20": 206
+      },
+      "sum_ig": {
+        "worst_signed": 0.1523707240819931,
+        "positive_part": 0.1771095871925354,
+        "negative_shortfall": 0.024738863110542297,
+        "mean_signed": 0.27041568607091904,
+        "success_count_gt_0.001": 466,
+        "success_count_gt_0.20": 206
+      }
+    }
+  },
+  "posthoc_measured_two": {
+    "selection": "original order, AB mask on ties",
+    "reversed": {
+      "minimum": {
+        "worst_signed": 0.1757010191679001,
+        "positive_part": 0.1899888038635254,
+        "negative_shortfall": 0.014287784695625305,
+        "mean_signed": 0.2665619120001793,
+        "success_count_gt_0.001": 501,
+        "success_count_gt_0.20": 217
+      },
+      "mean": {
+        "worst_signed": 0.16806732714176179,
+        "positive_part": 0.18992172181606293,
+        "negative_shortfall": 0.02185439467430115,
+        "mean_signed": 0.2899823382496834,
+        "success_count_gt_0.001": 487,
+        "success_count_gt_0.20": 224
+      }
+    },
+    "paired_bootstrap": {
+      "unit": "object pair",
+      "samples": 20000,
+      "seed": 4710,
+      "interval": "percentile",
+      "reversed_minimum_minus_mean": {
+        "worst_signed": {
+          "estimate": 0.007633692026138306,
+          "ci95": [
+            -0.0006853605806827545,
+            0.016625223755836485
+          ]
+        },
+        "positive_part": {
+          "estimate": 6.708204746246338e-05,
+          "ci95": [
+            -0.007015144899487495,
+            0.007992761209607116
+          ]
+        },
+        "negative_shortfall": {
+          "estimate": -0.007566609978675842,
+          "ci95": [
+            -0.01215101458132267,
+            -0.003382649794220927
+          ]
+        },
+        "mean_signed": {
+          "estimate": -0.02342042624950409,
+          "ci95": [
+            -0.030482246540486813,
+            -0.017086248062551025
+          ]
+        },
+        "success_rate_gt_0.001": {
+          "estimate": 0.021875,
+          "ci95": [
+            0.003125,
+            0.04375
+          ]
+        },
+        "success_rate_gt_0.20": {
+          "estimate": -0.0109375,
+          "ci95": [
+            -0.0390625,
+            0.021875
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0019_whatsup-A-pillow_table,whatsup,test,whatsup-A-pillow_table,whatsup-A-pillow_table,ab,0,0,4.005266189575195,left,left,1
+0019_whatsup-A-pillow_table,whatsup,test,whatsup-A-pillow_table,whatsup-A-pillow_table,ab,0,1,-1.0029621124267578,right,right,1
+0019_whatsup-A-pillow_table,whatsup,test,whatsup-A-pillow_table,whatsup-A-pillow_table,ba,0,0,0.43402099609375,right,left,0
+0019_whatsup-A-pillow_table,whatsup,test,whatsup-A-pillow_table,whatsup-A-pillow_table,ba,0,1,1.9741344451904297,left,left,1

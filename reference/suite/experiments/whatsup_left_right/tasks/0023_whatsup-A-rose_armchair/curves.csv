@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0023_whatsup-A-rose_armchair,whatsup,test,whatsup-A-armchair_rose,whatsup-A-rose_armchair,ab,0,0,2.957429885864258,left,left,1
+0023_whatsup-A-rose_armchair,whatsup,test,whatsup-A-armchair_rose,whatsup-A-rose_armchair,ab,0,1,-1.1585464477539062,right,right,1
+0023_whatsup-A-rose_armchair,whatsup,test,whatsup-A-armchair_rose,whatsup-A-rose_armchair,ba,0,0,0.7694053649902344,right,left,0
+0023_whatsup-A-rose_armchair,whatsup,test,whatsup-A-armchair_rose,whatsup-A-rose_armchair,ba,0,1,1.0131568908691406,left,left,1

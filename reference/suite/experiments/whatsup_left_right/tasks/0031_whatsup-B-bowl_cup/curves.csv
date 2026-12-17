@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0031_whatsup-B-bowl_cup,whatsup,test,whatsup-B-bowl_cup,whatsup-B-bowl_cup,ab,0,0,7.304845809936523,left,left,1
+0031_whatsup-B-bowl_cup,whatsup,test,whatsup-B-bowl_cup,whatsup-B-bowl_cup,ab,0,1,-3.291309356689453,right,right,1
+0031_whatsup-B-bowl_cup,whatsup,test,whatsup-B-bowl_cup,whatsup-B-bowl_cup,ba,0,0,-4.996015548706055,right,right,1
+0031_whatsup-B-bowl_cup,whatsup,test,whatsup-B-bowl_cup,whatsup-B-bowl_cup,ba,0,1,6.146419525146484,left,left,1

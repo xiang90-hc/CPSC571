@@ -1,0 +1,11 @@
+{
+  "request_hash": "fe7ef34fad1d272519396d5992d9fc6710cb0fe034e2104bead52fb9e9049ad5",
+  "config_hash": "05d5ecd1baec9e30706d1e7d9e7d5140bcfc0b4c9c72bf0177512784ee206e76",
+  "source_hash": "f5fae0968395ccf775f946a933ff3950da89ec39ff4841b7a7cb81106e91efc2",
+  "tasks_hash": "973add6c82bab09e9f87fadce32c32d0804bc41be633f5977d02a0ccfb3b480b",
+  "task_count": 24,
+  "split": "test",
+  "counts": {
+    "coco": 24
+  }
+}

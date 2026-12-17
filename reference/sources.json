@@ -1,0 +1,64 @@
+{
+  "final_report": {
+    "name": "Spatial_Token_Selection (1)(2).pdf",
+    "sha256": "95024921e731c0daa493b8e91f7b953734a1a5461811165ec3c5825b2b18fd83"
+  },
+  "analysis": {
+    "name": "Spatial_Token_Selection_LaTeX.zip",
+    "sha256": "99e7ca97bdb8585777114a4b4265770544c3335b9a1654c9ccac1eed932fb26e"
+  },
+  "archive": {
+    "name": "Spatial_Backup_20261214.zip",
+    "sha256": "0536c35d1cbc5ee21447124b2a2028a509f94956356447936a86c2cfb490abd5"
+  },
+  "original_archives": [
+    {
+      "source": "final_results.zip",
+      "bytes": "22202468",
+      "sha256": "d0573f2d9d28fcb030ece87dc8c8aa53a660f53fa031fc3476f4f57845127ae6"
+    },
+    {
+      "source": "frozen_order (1).zip",
+      "bytes": "7103708",
+      "sha256": "d5459ee8c2083bd7c3bc6a872eecff5be0eafbeac28ce53f6f1e0cb754b86fbf"
+    },
+    {
+      "source": "results.zip",
+      "bytes": "25184577",
+      "sha256": "ebfdb4613c1cf3b91cace8252961538454d0a7c1218ded5f915477ef394372c2"
+    },
+    {
+      "source": "robust_patch (1).zip",
+      "bytes": "18835600",
+      "sha256": "47725021416cb35a1d1835b42106221ae3b0d04565556f01b9cc7d6542a6eed9"
+    },
+    {
+      "source": "role_swap(2).zip",
+      "bytes": "5673556",
+      "sha256": "a38a248965287b5f6c9f6b448704495b9e754aee0587401629cda8ef4a867ed6"
+    },
+    {
+      "source": "spatial_endpoint_bouchet_20261208.zip",
+      "bytes": "6808195",
+      "sha256": "557f4b80ed3a5c0996c9bf5d3a291468dfd25de008d21b193e1eb7a241a39a93"
+    }
+  ],
+  "raw_input_archives": [
+    {
+      "name": "coco.zip",
+      "size": 265334243,
+      "sha256": "b023e4d53bf1101a0fbfc859d713a714c96333ff8142f72af4970b636c72df31"
+    },
+    {
+      "name": "whatsup.zip",
+      "size": 322188560,
+      "sha256": "1b0a1e9c4712769e0473c12f668e92ca6a274d343cbac44153ba6f7febc13642"
+    }
+  ],
+  "experiment_6_jpegs": {
+    "source": "http://images.cocodataset.org/val2017/",
+    "records": "datasets/sources.csv",
+    "verified_against": "reference/control/manifest.json",
+    "count": 36
+  }
+}

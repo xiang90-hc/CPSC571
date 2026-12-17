@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "description": "Previously observed COCO identities, collected from fixed asset selections, task identity manifests and development source provenance. Use as a score-blind exclusion list for confirmation enrollment.",
+  "annotation_ids": [
+    79735,
+    340344,
+    670367,
+    1042596,
+    1047723,
+    1111918,
+    1153429,
+    1157946,
+    1159335,
+    1164368,
+    1533127
+  ],
+  "image_ids": [
+    3501,
+    102707,
+    164363,
+    213935,
+    222735,
+    253433,
+    262631,
+    311303,
+    368982,
+    370478,
+    521540
+  ],
+  "source_sha256": [
+    "3cb21f1a277e66bb9bab8c86105b50dbf512cb568a93d796a755af90ca56092a",
+    "818d0d0aa38c5f14ab15e3bae79a729c4dec8a41c7c383efd61cd82d146eb496",
+    "89dae8d757228c672004d256d5b441cc2f17571f007b598a7dc8ca70f159a81d",
+    "8c74b5f85f86940b3909c7c52bbc1b33be2a3dbdcceb2c3cdcb97090e378ad48",
+    "9615e4dc9099e860748ce3f839ed077fa6a1fa39a10b909c00600bf4e2b3f392",
+    "a4e68e6ae9eef4884fcc8d010ceaf4f72d55c234dc68a03c027f9aef2976436e",
+    "b17ade7d27315d9cab1ebc34b14ddcc08ecfafaee2a3c0f95fde3eac645d64a6",
+    "bce26964fc249081299c7ecfbfa59fedf79f5430a4f274472312d71b86a249c0",
+    "dbab49400b1bcc2dedab9fde0c1fbb9e908e71110eecdd3de38ac188b09e8664",
+    "e76c6f262920b8c8ba89654061dd83d50a8937291e3f8cda6e3215c9235c686b",
+    "f5ed1c21f176378a77e5e3dcd071908850d193cc200232790071fea5a1234aaf"
+  ],
+  "sources": [
+    {
+      "archive": "work.zip",
+      "sha256": "1e186d64ef463598306ab69b857fd8fff81afc4c4ad33399ab81874e7033605d",
+      "members": [
+        {
+          "path": "work/runs/final-suite-20261103T202613Z-dev-3506435/final_results.zip",
+          "sha256": "d0573f2d9d28fcb030ece87dc8c8aa53a660f53fa031fc3476f4f57845127ae6"
+        }
+      ]
+    },
+    {
+      "archive": "work.zip!work/runs/final-suite-20261103T202613Z-dev-3506435/final_results.zip",
+      "sha256": "d0573f2d9d28fcb030ece87dc8c8aa53a660f53fa031fc3476f4f57845127ae6",
+      "members": [
+        {
+          "path": "source/configs/coco_selection.json",
+          "sha256": "351db48e968b74358385f592d766c7cc43eabb010984ec5c95871e870ba4aa04"
+        },
+        {
+          "path": "experiments/coco_above_below/tasks.jsonl",
+          "sha256": "973add6c82bab09e9f87fadce32c32d0804bc41be633f5977d02a0ccfb3b480b"
+        },
+        {
+          "path": "experiments/coco_background/tasks.jsonl",
+          "sha256": "99542ee2b95563df8c05cd370e858bdcea62375487e0f526f67f27a337ce0bd7"
+        },
+        {
+          "path": "experiments/coco_left_right/tasks.jsonl",
+          "sha256": "19e59aeca5b12d0808cc92115bbd7010f5d6f13a465944eaf0eee1a6b6ce1c85"
+        },
+        {
+          "path": "experiments/coco_wording/tasks.jsonl",
+          "sha256": "d199463419a55a3ebd0ebcecdc2d0047122bd2d5ec222dad53adc26c470def54"
+        },
+        {
+          "path": "experiments/dev_dense_ig/tasks.jsonl",
+          "sha256": "14ce00883b6451f39b1a394cc6414e694091d9ad58f290258157a43ee482643b"
+        },
+        {
+          "path": "experiments/dev_dense_path/tasks.jsonl",
+          "sha256": "6ca21a7bc8f5a0eb8a5aa4d78bdd6d94e399ba559a8abb75819950ca2146d148"
+        }
+      ]
+    },
+    {
+      "archive": "round.zip",
+      "sha256": "3607e4d0ebe34a6058cd4034b044c3348a66d4ccc3f294b02a0504e7271370a0",
+      "members": [
+        {
+          "path": "011/experiment/split_manifest.jsonl",
+          "sha256": "d628cf08b743735edf3038d8f9b802d4f73c600a5b71557e25a04a5c20b97b13"
+        },
+        {
+          "path": "013/experiment/split_manifest.jsonl",
+          "sha256": "7e96d24cf59d3080c9c80c942bd4e72b0890390a2dce02f3b5d00134c88bdec7"
+        }
+      ]
+    },
+    {
+      "archive": "round(1).zip",
+      "sha256": "9a992b4c47a5c99cbcfd4e916a463d941cbb50c1eaee9c68187f2cdd6a883d35",
+      "members": [
+        {
+          "path": "provenance.json",
+          "sha256": "68d4442ad58c98e787eb242fd7a676f3b781d0ec7013a37efffa92107e29499d"
+        }
+      ]
+    }
+  ],
+  "coverage": "Includes the archived original COCO selection, all archived task manifests with COCO cutout inputs in the final suite, Round 11/13 split identities, and the December three-object development study. Additional experiments outside these archives must be merged when present. What’sUp photographs are outside the COCO cutout registry. No model scores or ranking outcomes were used."
+}

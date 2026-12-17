@@ -1,0 +1,30 @@
+# Existing evidence and the proposed follow-up
+
+The question comes from *Explaining Spatial Answer Changes through Visual Token Path Attribution*. When object appearance stays fixed and only positions change, which visual representations explain changes in the model's spatial preferences? The evidence below distinguishes answers, attribution rankings and measured patch effects.
+
+## Experiments from the original proposal
+
+| Experiment | Design | Existing evidence |
+|---|---|---|
+| Local attribution | The original COCO sets contain 20 horizontal and 20 vertical trajectories with one moving object, nine frames and two question roles (AB and BA). Each segment copies features from the later frame to the earlier one at eight positions. | Across both axes and both target directions, directional success was 96.88%–98.75% for local IG, 70.00%–75.94% for the initial gradient times the feature change and 47.97%–50.53% for random selection. Local IG led on both metrics. |
+| Endpoint ablation | Compare cumulative path IG and direct endpoint IG on identical patches from frame 8 to frame 0. | Direct endpoint IG produced a larger mean signed effect in all four comparisons. Both methods had 65% directional success for increasing the left/right score. Explaining a local change and predicting an endpoint patch are distinct tasks. |
+| Controls and external checks | Further tests included joint translation, alternative backgrounds and alternative wording. What’sUp provided pairs of photographs. | Local directional success was 96.56%–99.06% across background and wording conditions. On 50 real left/right photo pairs, direct endpoint IG achieved 85% directional success for decreases and 82% for increases. Paired photographs cannot establish the effect of intermediate frames. |
+| Role swap | On the same two-object images, ask about A relative to B and B relative to A with a fixed answer order. | Full cumulative attribution maps were negatively correlated on 20/20 horizontal and 19/20 vertical trajectories. Top-eight sets for opposite goals shared 2.11 positions on average. Neither correlation nor overlap reveals the effect of actually patching the same positions. |
+
+The values come from the main tables and individual task attributions of the two-object `final-suite`. [original_k8.csv](original_k8.csv) contains the pooled direction stratum from the original summary. [Study_design_EN.md](Study_design_EN.md) records the plan before the follow-up. Its closing status applies to that point in time. The ten object pairs reuse images. Repeated directions, roles and positions are dependent.
+
+## Follow-up analyses
+
+- **Candidate search.** The search covered 130 verified tasks. Across both directions in the horizontal, vertical, background and wording settings, searching over eight endpoint and eight path candidates gave a smaller mean signed effect than searching over 16 endpoint candidates. It outperformed eight endpoint plus eight random candidates. Earlier region attribution and wording development runs covered only two object pairs.
+- **Three-object confirmation.** A contrast score combined questions about moving and stationary reference objects. This evaluation of Visual Progress differs from the segment-level attribution in the original two-object proposal. Three subsequent `ig_all` analyses examined these three-object results further.
+- **Split analysis.** This analysis separated positions common to the two selection methods from those unique to each. There were 35 usable trajectories. The primary comparison included five complete groups of four trajectories each, with 5.6/8 shared positions on average. Across four combinations of two answer orders and two patch directions, positions unique to Visual Progress had lower group mean effects than positions unique to endpoint IG. This does not establish equivalence.
+- **Order analysis.** Object roles were fixed. Only the displayed order of “above or below” and “below or above” changed. Endpoint IG was recomputed for each prompt and both sets of positions were tested across prompts. Of 48 trajectories, 47 passed numerical checks, yielding 11 complete groups. The mean for each of these 11 groups favored the attribution computed for the current order in both orders and both patch directions. Of 44 individual trajectories in those groups, 38 met all four criteria. This result applies only to the two-question objective.
+- **Retry analysis.** Of 24 targets that failed the numerical check, 18 passed after increasing integration precision and six still failed. Trajectories with both targets available rose from 31/48 to 43/48. This post hoc sensitivity analysis leaves the original results unchanged.
+
+## The single new control
+
+Return to the two-object question in the original proposal. Use AB to select positions predicted to raise the score. Keep the images, donor frame, recipient frame, eight positions and answer order fixed, then change only the question to BA. Each question uses its own unpatched score as baseline. Predict a decrease for BA. Apply the same reasoning when selecting positions for a decrease, and test the reverse transfer from BA to AB. Set these definitions before observing intervention outcomes.
+
+Compare the fixed positions against random selection, measure the loss relative to choosing new positions for the target question and count how often both questions meet their opposite goals. If random selection performs well, examine aligned and opposed trials separately. If target selection is also weak, the role swap alone cannot account for failure. Strong transfer would show that these visual representations work for both questions. It would leave open whether the model understands spatial relations or depends exclusively on those pixels.
+
+Report adjacent-frame and endpoint results separately. Keep the dataset and questions from the original proposal. This post hoc experiment was added later and should be described as such. New model scores require a successful Bouchet job, completed verification and a generated results archive.

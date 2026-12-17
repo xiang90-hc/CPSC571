@@ -1,0 +1,3 @@
+dataset,scope,n_integrals,n_failed,pass_fraction,mean_abs_error,median_relative_error,max_abs_error,mean_steps
+coco,endpoint,10,0,1.0,0.012511808222188846,0.0019168421000771902,0.039422804198693484,396.8
+coco,segment,80,0,1.0,0.028530159728711625,0.03136229305297834,0.11165772260574158,45.2

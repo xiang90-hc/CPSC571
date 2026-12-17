@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0007_whatsup-A-dog_table,whatsup,test,whatsup-A-dog_table,whatsup-A-dog_table,ab,0,0,3.7881317138671875,left,left,1
+0007_whatsup-A-dog_table,whatsup,test,whatsup-A-dog_table,whatsup-A-dog_table,ab,0,1,-1.1210556030273438,right,right,1
+0007_whatsup-A-dog_table,whatsup,test,whatsup-A-dog_table,whatsup-A-dog_table,ba,0,0,-0.13753128051757812,right,right,1
+0007_whatsup-A-dog_table,whatsup,test,whatsup-A-dog_table,whatsup-A-dog_table,ba,0,1,0.902984619140625,left,left,1

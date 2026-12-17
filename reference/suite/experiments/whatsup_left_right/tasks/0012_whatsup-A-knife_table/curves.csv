@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0012_whatsup-A-knife_table,whatsup,test,whatsup-A-knife_table,whatsup-A-knife_table,ab,0,0,3.666797637939453,left,left,1
+0012_whatsup-A-knife_table,whatsup,test,whatsup-A-knife_table,whatsup-A-knife_table,ab,0,1,-0.5803909301757812,right,right,1
+0012_whatsup-A-knife_table,whatsup,test,whatsup-A-knife_table,whatsup-A-knife_table,ba,0,0,0.8998432159423828,right,left,0
+0012_whatsup-A-knife_table,whatsup,test,whatsup-A-knife_table,whatsup-A-knife_table,ba,0,1,1.48114013671875,left,left,1

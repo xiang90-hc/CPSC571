@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0022_whatsup-A-remote_chair,whatsup,test,whatsup-A-chair_remote,whatsup-A-remote_chair,ab,0,0,4.725610733032227,left,left,1
+0022_whatsup-A-remote_chair,whatsup,test,whatsup-A-chair_remote,whatsup-A-remote_chair,ab,0,1,0.019887924194335938,right,left,0
+0022_whatsup-A-remote_chair,whatsup,test,whatsup-A-chair_remote,whatsup-A-remote_chair,ba,0,0,0.5225715637207031,right,left,0
+0022_whatsup-A-remote_chair,whatsup,test,whatsup-A-chair_remote,whatsup-A-remote_chair,ba,0,1,1.0226821899414062,left,left,1

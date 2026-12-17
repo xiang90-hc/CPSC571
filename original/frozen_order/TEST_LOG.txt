@@ -1,0 +1,27 @@
+test_all_groups_and_strict_joint_threshold (test_cases.CaseSheetTest.test_all_groups_and_strict_joint_threshold) ... ok
+test_first_case_per_axis_and_category_order_invariant (test_cases.CaseSheetTest.test_first_case_per_axis_and_category_order_invariant) ... ok
+test_grid_without_images_and_unadjusted_scores (test_cases.CaseSheetTest.test_grid_without_images_and_unadjusted_scores) ... ok
+test_input_errors (test_cases.CaseSheetTest.test_input_errors) ... ok
+test_real_frame_lookup_once_and_embedded_references (test_cases.CaseSheetTest.test_real_frame_lookup_once_and_embedded_references) ... ok
+test_checkpoint_contract (test_inputs.InputTests.test_checkpoint_contract) ... ok
+test_priorities_and_corruption (test_inputs.InputTests.test_priorities_and_corruption) ... ok
+test_rebuild_with_local_crops (test_inputs.InputTests.test_rebuild_with_local_crops) ... ok
+test_all_roles_and_signs (test_protocol.Protocol.test_all_roles_and_signs) ... ok
+test_full_export_resume_and_corruption (test_protocol.Protocol.test_full_export_resume_and_corruption) ... ok
+test_guards (test_protocol.Protocol.test_guards) ... ok
+test_original_anchors_and_freeze (test_protocol.Protocol.test_original_anchors_and_freeze) ... ok
+test_qwen_engine_dispatch_with_stub_contexts (test_protocol.Protocol.test_qwen_engine_dispatch_with_stub_contexts) ... ok
+test_replace_rows (test_protocol.Protocol.test_replace_rows) ... ok
+test_tied_top8_and_selection (test_protocol.Protocol.test_tied_top8_and_selection) ... ok
+test_bootstrap_reproducibility (test_report.ReportTests.test_bootstrap_reproducibility) ... ok
+test_different_order_same_selections (test_report.ReportTests.test_different_order_same_selections) ... ok
+test_direction_threshold_uniform_and_tie (test_report.ReportTests.test_direction_threshold_uniform_and_tie) ... ok
+test_export_and_empty_intervals (test_report.ReportTests.test_export_and_empty_intervals) ... ok
+test_interpretation_criterion (test_report.ReportTests.test_interpretation_criterion) ... ok
+test_nonuniform_coverage_and_paired_contrasts (test_report.ReportTests.test_nonuniform_coverage_and_paired_contrasts) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.652s
+
+OK
+PASS: dry-run, submission, copied job, queue guard, status, CPU report, resume, pilot, path handling

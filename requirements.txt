@@ -1,0 +1,2 @@
+# CPU replay of the five-experiment report.
+numpy==2.2.6

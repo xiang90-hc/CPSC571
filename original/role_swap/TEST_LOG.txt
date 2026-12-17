@@ -1,0 +1,22 @@
+test_bad_indices (test_cases.TestCaseSheet.test_bad_indices) ... ok
+test_grid_and_curves_without_images (test_cases.TestCaseSheet.test_grid_and_curves_without_images) ... ok
+test_images_once_per_task (test_cases.TestCaseSheet.test_images_once_per_task) ... ok
+test_checkpoint_contract (test_inputs.InputTests.test_checkpoint_contract) ... ok
+test_priorities_and_corruption (test_inputs.InputTests.test_priorities_and_corruption) ... ok
+test_rebuild_with_local_crops (test_inputs.InputTests.test_rebuild_with_local_crops) ... ok
+test_all_48_archived_control_means (test_protocol.Protocol.test_all_48_archived_control_means) ... ok
+test_guards_and_sign (test_protocol.Protocol.test_guards_and_sign) ... ok
+test_pilot_gate_resume_and_export (test_protocol.Protocol.test_pilot_gate_resume_and_export) ... ok
+test_ranking_and_copy (test_protocol.Protocol.test_ranking_and_copy) ... ok
+test_reference (test_protocol.Protocol.test_reference) ... ok
+test_scoring_runs_all_conditions_with_synthetic_cross (test_protocol.Protocol.test_scoring_runs_all_conditions_with_synthetic_cross) ... ok
+test_paired_uncertainty_and_stable_output (test_report.ReportTests.test_paired_uncertainty_and_stable_output) ... ok
+test_reject_bad_values (test_report.ReportTests.test_reject_bad_values) ... ok
+test_strata_and_case_safety (test_report.ReportTests.test_strata_and_case_safety) ... ok
+test_unequal_pair_sizes_and_joint_denominator (test_report.ReportTests.test_unequal_pair_sizes_and_joint_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.102s
+
+OK
+PASS: dry-run, submission, copied job, queue guard, status, CPU report, resume, pilot, path handling

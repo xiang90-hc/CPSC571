@@ -1,0 +1,149 @@
+{
+  "task_id": "0021_whatsup-A-remote_armchair",
+  "dataset": "whatsup",
+  "split": "test",
+  "pair_id": "whatsup-A-armchair_remote",
+  "sequence_id": "whatsup-A-remote_armchair",
+  "movement": "photo_pair",
+  "status": "complete",
+  "injection": [
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 3.427326202392578,
+      "injected": 3.427326202392578,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": -0.14983749389648438,
+      "injected": -0.14983749389648438,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 1.1635761260986328,
+      "injected": 1.1635761260986328,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": 0.5093326568603516,
+      "injected": 0.5093326568603516,
+      "abs_error": 0.0,
+      "passed": true
+    }
+  ],
+  "segments": [],
+  "endpoint": [
+    {
+      "task_id": "0021_whatsup-A-remote_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_remote",
+      "sequence_id": "whatsup-A-remote_armchair",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 3.427326202392578,
+      "f1": -0.14983749389648438,
+      "steps": 32,
+      "abs_error": 0.011655734015221242,
+      "rel_error": 0.0032583731147984257,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.011655734015221242,
+          "passed": true
+        }
+      ],
+      "matched_path_budget": false
+    },
+    {
+      "task_id": "0021_whatsup-A-remote_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_remote",
+      "sequence_id": "whatsup-A-remote_armchair",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 1.1635761260986328,
+      "f1": 0.5093326568603516,
+      "steps": 32,
+      "abs_error": 0.019240335284848697,
+      "rel_error": 0.029408524791618817,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.019240335284848697,
+          "passed": true
+        }
+      ],
+      "matched_path_budget": false
+    }
+  ],
+  "cancellation": [
+    {
+      "task_id": "0021_whatsup-A-remote_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_remote",
+      "sequence_id": "whatsup-A-remote_armchair",
+      "role": "ab",
+      "prompt_id": 0,
+      "ratio": 0.40760037216446476,
+      "segment_ratio": 0.40760037216446476
+    },
+    {
+      "task_id": "0021_whatsup-A-remote_armchair",
+      "dataset": "whatsup",
+      "split": "test",
+      "pair_id": "whatsup-A-armchair_remote",
+      "sequence_id": "whatsup-A-remote_armchair",
+      "role": "ba",
+      "prompt_id": 0,
+      "ratio": 0.7188539305323738,
+      "segment_ratio": 0.7188539305323738
+    }
+  ],
+  "metadata": {
+    "backend": "qwen",
+    "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "transformers": "4.57.1",
+    "torch": "2.8.0+cu128",
+    "dtype": "torch.float32",
+    "device": "cuda",
+    "image_size": 448,
+    "n_visual_tokens": 256,
+    "hidden_size": 2048,
+    "answer_positive": "left",
+    "answer_negative": "right",
+    "answer_token_ids": [
+      2359,
+      1291
+    ],
+    "score_definition": "first_token_logit_positive_minus_negative",
+    "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+    "math_sdpa": true
+  },
+  "ig_failed_count": 0,
+  "elapsed_seconds": 49.526376724243164,
+  "peak_gpu_memory_gb": 16.022021770477295
+}

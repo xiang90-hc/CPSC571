@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0006_whatsup-A-bottle_chair,whatsup,test,whatsup-A-bottle_chair,whatsup-A-bottle_chair,ab,0,0,5.465850830078125,left,left,1
+0006_whatsup-A-bottle_chair,whatsup,test,whatsup-A-bottle_chair,whatsup-A-bottle_chair,ab,0,1,-1.8805713653564453,right,right,1
+0006_whatsup-A-bottle_chair,whatsup,test,whatsup-A-bottle_chair,whatsup-A-bottle_chair,ba,0,0,-0.7075729370117188,right,right,1
+0006_whatsup-A-bottle_chair,whatsup,test,whatsup-A-bottle_chair,whatsup-A-bottle_chair,ba,0,1,2.0949668884277344,left,left,1

@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0026_whatsup-A-shoes_chair,whatsup,test,whatsup-A-chair_shoes,whatsup-A-shoes_chair,ab,0,0,5.016538619995117,left,left,1
+0026_whatsup-A-shoes_chair,whatsup,test,whatsup-A-chair_shoes,whatsup-A-shoes_chair,ab,0,1,-0.4809589385986328,right,right,1
+0026_whatsup-A-shoes_chair,whatsup,test,whatsup-A-chair_shoes,whatsup-A-shoes_chair,ba,0,0,-0.3339347839355469,right,right,1
+0026_whatsup-A-shoes_chair,whatsup,test,whatsup-A-chair_shoes,whatsup-A-shoes_chair,ba,0,1,2.2169647216796875,left,left,1

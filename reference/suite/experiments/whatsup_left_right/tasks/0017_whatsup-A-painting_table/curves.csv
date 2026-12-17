@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0017_whatsup-A-painting_table,whatsup,test,whatsup-A-painting_table,whatsup-A-painting_table,ab,0,0,2.768430709838867,left,left,1
+0017_whatsup-A-painting_table,whatsup,test,whatsup-A-painting_table,whatsup-A-painting_table,ab,0,1,-0.48006439208984375,right,right,1
+0017_whatsup-A-painting_table,whatsup,test,whatsup-A-painting_table,whatsup-A-painting_table,ba,0,0,1.015615463256836,right,left,0
+0017_whatsup-A-painting_table,whatsup,test,whatsup-A-painting_table,whatsup-A-painting_table,ba,0,1,1.2879009246826172,left,left,1

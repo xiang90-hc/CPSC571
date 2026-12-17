@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0034_whatsup-B-bowl_sunglasses,whatsup,test,whatsup-B-bowl_sunglasses,whatsup-B-bowl_sunglasses,ab,0,0,5.146305084228516,left,left,1
+0034_whatsup-B-bowl_sunglasses,whatsup,test,whatsup-B-bowl_sunglasses,whatsup-B-bowl_sunglasses,ab,0,1,-2.9203643798828125,right,right,1
+0034_whatsup-B-bowl_sunglasses,whatsup,test,whatsup-B-bowl_sunglasses,whatsup-B-bowl_sunglasses,ba,0,0,-2.7278881072998047,right,right,1
+0034_whatsup-B-bowl_sunglasses,whatsup,test,whatsup-B-bowl_sunglasses,whatsup-B-bowl_sunglasses,ba,0,1,7.115545272827148,left,left,1

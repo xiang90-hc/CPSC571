@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0000_whatsup-A-ball-of-yarn_table,whatsup,test,whatsup-A-ball-of-yarn_table,whatsup-A-ball-of-yarn_table,ab,0,0,3.204008102416992,left,left,1
+0000_whatsup-A-ball-of-yarn_table,whatsup,test,whatsup-A-ball-of-yarn_table,whatsup-A-ball-of-yarn_table,ab,0,1,-1.233236312866211,right,right,1
+0000_whatsup-A-ball-of-yarn_table,whatsup,test,whatsup-A-ball-of-yarn_table,whatsup-A-ball-of-yarn_table,ba,0,0,0.66766357421875,right,left,0
+0000_whatsup-A-ball-of-yarn_table,whatsup,test,whatsup-A-ball-of-yarn_table,whatsup-A-ball-of-yarn_table,ba,0,1,0.9185333251953125,left,left,1

@@ -1,0 +1,4 @@
+dataset,images,positive_label,positive_correct,positive_total,negative_label,negative_correct,negative_total,accuracy_pct,label_gap_pp
+coco_left_right,180,left,160,160,right,151,160,97.1875,5.625
+coco_above_below,180,above,160,160,below,49,160,65.3125,69.375
+whatsup_left_right,100,left,100,100,right,75,100,87.5,25.0

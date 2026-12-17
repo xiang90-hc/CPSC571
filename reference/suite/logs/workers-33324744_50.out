@@ -1,0 +1,18 @@
+{"experiment": "coco_background", "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background", "task_index": 2}
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 1/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 2/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 3/8 completeness=False
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 4/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 5/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 6/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 7/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ab segment 8/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 1/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 2/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 3/8 completeness=False
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 4/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 5/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 6/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 7/8 completeness=True
+0002_coco-test-teddy-bear-1159335_vase-1153429-both_move p0_ba segment 8/8 completeness=True
+DONE 0002_coco-test-teddy-bear-1159335_vase-1153429-both_move 751.1s; IG failures=2

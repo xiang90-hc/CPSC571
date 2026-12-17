@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0030_whatsup-B-book_headphones,whatsup,test,whatsup-B-book_headphones,whatsup-B-book_headphones,ab,0,0,5.454877853393555,left,left,1
+0030_whatsup-B-book_headphones,whatsup,test,whatsup-B-book_headphones,whatsup-B-book_headphones,ab,0,1,-1.1859569549560547,right,right,1
+0030_whatsup-B-book_headphones,whatsup,test,whatsup-B-book_headphones,whatsup-B-book_headphones,ba,0,0,-2.3251266479492188,right,right,1
+0030_whatsup-B-book_headphones,whatsup,test,whatsup-B-book_headphones,whatsup-B-book_headphones,ba,0,1,4.048648834228516,left,left,1

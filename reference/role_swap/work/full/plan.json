@@ -1,0 +1,59 @@
+{
+  "mode": "full",
+  "signature": "55f7a226df2e823361e5c1951add8cc1408b636937da7166a58d1efe79843eb1",
+  "audit": {
+    "reference_sha256": "1b3908cf34f9d20227f37af613827cc674269b4d13b70edba2a538859a17d523",
+    "trajectories": 40,
+    "planned_conditions": 1600,
+    "counts": {
+      "segment_ig": 1280,
+      "path_ig": 160,
+      "endpoint_ig": 160
+    },
+    "reference_only": true,
+    "controls": {
+      "left_right/segment_ig": {
+        "n": 640,
+        "both_valid": 612,
+        "mean_overlap": 3.025,
+        "same_success": 0.98125,
+        "random_success": 0.4925
+      },
+      "left_right/path_ig": {
+        "n": 80,
+        "both_valid": 56,
+        "mean_overlap": 2.55,
+        "same_success": 0.625,
+        "random_success": 0.49375
+      },
+      "left_right/endpoint_ig": {
+        "n": 80,
+        "both_valid": 56,
+        "mean_overlap": 3.225,
+        "same_success": 0.725,
+        "random_success": 0.49375
+      },
+      "above_below/segment_ig": {
+        "n": 640,
+        "both_valid": 616,
+        "mean_overlap": 2.26875,
+        "same_success": 0.971875,
+        "random_success": 0.48875000000000013
+      },
+      "above_below/path_ig": {
+        "n": 80,
+        "both_valid": 60,
+        "mean_overlap": 1.675,
+        "same_success": 0.55,
+        "random_success": 0.49750000000000005
+      },
+      "above_below/endpoint_ig": {
+        "n": 80,
+        "both_valid": 60,
+        "mean_overlap": 2.75,
+        "same_success": 0.8,
+        "random_success": 0.49750000000000005
+      }
+    }
+  }
+}

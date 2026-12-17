@@ -1,0 +1,5 @@
+task_id,dataset,split,pair_id,sequence_id,role,prompt_id,frame_index,score,label,prediction,correct
+0015_whatsup-A-mug_armchair,whatsup,test,whatsup-A-armchair_mug,whatsup-A-mug_armchair,ab,0,0,4.7874603271484375,left,left,1
+0015_whatsup-A-mug_armchair,whatsup,test,whatsup-A-armchair_mug,whatsup-A-mug_armchair,ab,0,1,-0.9737701416015625,right,right,1
+0015_whatsup-A-mug_armchair,whatsup,test,whatsup-A-armchair_mug,whatsup-A-mug_armchair,ba,0,0,0.32193756103515625,right,left,0
+0015_whatsup-A-mug_armchair,whatsup,test,whatsup-A-armchair_mug,whatsup-A-mug_armchair,ba,0,1,1.288808822631836,left,left,1

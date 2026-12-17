@@ -1,0 +1,685 @@
+{
+  "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+  "dataset": "coco",
+  "split": "test",
+  "pair_id": "backpack-1164368_clock-340344",
+  "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+  "movement": "a_move",
+  "status": "complete",
+  "injection": [
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 4.365100860595703,
+      "injected": 4.365100860595703,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": 3.956136703491211,
+      "injected": 3.956136703491211,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 2,
+      "normal": 2.7461509704589844,
+      "injected": 2.7461509704589844,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 3,
+      "normal": 2.195758819580078,
+      "injected": 2.195758819580078,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 4,
+      "normal": 0.39952850341796875,
+      "injected": 0.39952850341796875,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 5,
+      "normal": 0.2268695831298828,
+      "injected": 0.2268695831298828,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 6,
+      "normal": 0.17543601989746094,
+      "injected": 0.17543601989746094,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 7,
+      "normal": -0.07309532165527344,
+      "injected": -0.07309532165527344,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ab",
+      "prompt_id": 0,
+      "frame_index": 8,
+      "normal": -0.8461246490478516,
+      "injected": -0.8461246490478516,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 0,
+      "normal": 0.24421310424804688,
+      "injected": 0.24421310424804688,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 1,
+      "normal": 0.6336708068847656,
+      "injected": 0.6336708068847656,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 2,
+      "normal": 0.9349517822265625,
+      "injected": 0.9349517822265625,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 3,
+      "normal": 1.2024898529052734,
+      "injected": 1.2024898529052734,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 4,
+      "normal": 1.8824653625488281,
+      "injected": 1.8824653625488281,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 5,
+      "normal": 2.7600765228271484,
+      "injected": 2.7600765228271484,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 6,
+      "normal": 3.9163684844970703,
+      "injected": 3.9163684844970703,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 7,
+      "normal": 4.406036376953125,
+      "injected": 4.406036376953125,
+      "abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "role": "ba",
+      "prompt_id": 0,
+      "frame_index": 8,
+      "normal": 4.813282012939453,
+      "injected": 4.813282012939453,
+      "abs_error": 0.0,
+      "passed": true
+    }
+  ],
+  "segments": [
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 0,
+      "f0": 4.365100860595703,
+      "f1": 3.956136703491211,
+      "steps": 128,
+      "abs_error": 0.013672355400558445,
+      "rel_error": 0.0334316716099526,
+      "passed": true,
+      "gradient_evaluations": 160,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.0953825254473486,
+          "passed": false
+        },
+        {
+          "steps": 128,
+          "abs_error": 0.013672355400558445,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 1,
+      "f0": 3.956136703491211,
+      "f1": 2.7461509704589844,
+      "steps": 32,
+      "abs_error": 0.03304687469790224,
+      "rel_error": 0.027311788722571718,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.03304687469790224,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 2,
+      "f0": 2.7461509704589844,
+      "f1": 2.195758819580078,
+      "steps": 32,
+      "abs_error": 0.01349222112185089,
+      "rel_error": 0.024513832728729014,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.01349222112185089,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 3,
+      "f0": 2.195758819580078,
+      "f1": 0.39952850341796875,
+      "steps": 32,
+      "abs_error": 0.04148007818730548,
+      "rel_error": 0.023092850518152547,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.04148007818730548,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 4,
+      "f0": 0.39952850341796875,
+      "f1": 0.2268695831298828,
+      "steps": 32,
+      "abs_error": 0.009360305150039494,
+      "rel_error": 0.05421269364143816,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.009360305150039494,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 5,
+      "f0": 0.2268695831298828,
+      "f1": 0.17543601989746094,
+      "steps": 32,
+      "abs_error": 0.0030094818212091923,
+      "rel_error": 0.058512022735226765,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.0030094818212091923,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 6,
+      "f0": 0.17543601989746094,
+      "f1": -0.07309532165527344,
+      "steps": 32,
+      "abs_error": 0.007991760845470708,
+      "rel_error": 0.03215594779934419,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.007991760845470708,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": 7,
+      "f0": -0.07309532165527344,
+      "f1": -0.8461246490478516,
+      "steps": 128,
+      "abs_error": 0.09696270952190389,
+      "rel_error": 0.12543212280051308,
+      "passed": true,
+      "gradient_evaluations": 160,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.17840452635209658,
+          "passed": false
+        },
+        {
+          "steps": 128,
+          "abs_error": 0.09696270952190389,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 0,
+      "f0": 0.24421310424804688,
+      "f1": 0.6336708068847656,
+      "steps": 32,
+      "abs_error": 0.00860642951556656,
+      "rel_error": 0.022098496081343472,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.00860642951556656,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 1,
+      "f0": 0.6336708068847656,
+      "f1": 0.9349517822265625,
+      "steps": 128,
+      "abs_error": 0.005533219387871213,
+      "rel_error": 0.01836564483234925,
+      "passed": true,
+      "gradient_evaluations": 160,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.1038786393164628,
+          "passed": false
+        },
+        {
+          "steps": 128,
+          "abs_error": 0.005533219387871213,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 2,
+      "f0": 0.9349517822265625,
+      "f1": 1.2024898529052734,
+      "steps": 32,
+      "abs_error": 0.04446726681635482,
+      "rel_error": 0.1662091182146409,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.04446726681635482,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 3,
+      "f0": 1.2024898529052734,
+      "f1": 1.8824653625488281,
+      "steps": 32,
+      "abs_error": 0.04092045230208896,
+      "rel_error": 0.06017930310981287,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.04092045230208896,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 4,
+      "f0": 1.8824653625488281,
+      "f1": 2.7600765228271484,
+      "steps": 32,
+      "abs_error": 0.02128547379106749,
+      "rel_error": 0.024253877747312535,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.02128547379106749,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 5,
+      "f0": 2.7600765228271484,
+      "f1": 3.9163684844970703,
+      "steps": 32,
+      "abs_error": 0.0818394499074202,
+      "rel_error": 0.07077749618636743,
+      "passed": true,
+      "gradient_evaluations": 32,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.0818394499074202,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 6,
+      "f0": 3.9163684844970703,
+      "f1": 4.406036376953125,
+      "steps": 128,
+      "abs_error": 0.029359512685914524,
+      "rel_error": 0.059958010599090686,
+      "passed": true,
+      "gradient_evaluations": 160,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.24934302148176357,
+          "passed": false
+        },
+        {
+          "steps": 128,
+          "abs_error": 0.029359512685914524,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": 7,
+      "f0": 4.406036376953125,
+      "f1": 4.813282012939453,
+      "steps": 128,
+      "abs_error": 0.0331367576654884,
+      "rel_error": 0.08136798712460815,
+      "passed": true,
+      "gradient_evaluations": 160,
+      "attempts": [
+        {
+          "steps": 32,
+          "abs_error": 0.45649534194672015,
+          "passed": false
+        },
+        {
+          "steps": 128,
+          "abs_error": 0.0331367576654884,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "endpoint": [
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 4.365100860595703,
+      "f1": -0.8461246490478516,
+      "steps": 512,
+      "abs_error": 0.18392965249950066,
+      "rel_error": 0.03529489410103869,
+      "passed": true,
+      "gradient_evaluations": 512,
+      "attempts": [
+        {
+          "steps": 512,
+          "abs_error": 0.18392965249950066,
+          "passed": true
+        }
+      ],
+      "matched_path_budget": true
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "segment_index": -1,
+      "f0": 0.24421310424804688,
+      "f1": 4.813282012939453,
+      "steps": 640,
+      "abs_error": 0.11374688862997573,
+      "rel_error": 0.024894982085650608,
+      "passed": true,
+      "gradient_evaluations": 640,
+      "attempts": [
+        {
+          "steps": 640,
+          "abs_error": 0.11374688862997573,
+          "passed": true
+        }
+      ],
+      "matched_path_budget": true
+    }
+  ],
+  "cancellation": [
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ab",
+      "prompt_id": 0,
+      "ratio": 0.4931455744263157,
+      "segment_ratio": 0.7741684897768489
+    },
+    {
+      "task_id": "0022_coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "dataset": "coco",
+      "split": "test",
+      "pair_id": "backpack-1164368_clock-340344",
+      "sequence_id": "coco-test-backpack-1164368_clock-340344-a_move-above_below",
+      "role": "ba",
+      "prompt_id": 0,
+      "ratio": 0.5087379279852842,
+      "segment_ratio": 0.8152712411014871
+    }
+  ],
+  "metadata": {
+    "backend": "qwen",
+    "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "requested_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "resolved_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "transformers": "4.57.1",
+    "torch": "2.8.0+cu128",
+    "dtype": "torch.float32",
+    "device": "cuda",
+    "image_size": 448,
+    "n_visual_tokens": 256,
+    "hidden_size": 2048,
+    "answer_positive": "above",
+    "answer_negative": "below",
+    "answer_token_ids": [
+      48432,
+      53177
+    ],
+    "score_definition": "first_token_logit_positive_minus_negative",
+    "injection": "post_merger_raster_features_into_inputs_embeds_with_official_mrope",
+    "math_sdpa": true
+  },
+  "ig_failed_count": 0,
+  "elapsed_seconds": 814.9478530883789,
+  "peak_gpu_memory_gb": 16.04719305038452
+}

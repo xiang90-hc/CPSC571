@@ -1,0 +1,47 @@
+UTC 2026-12-13T10:51:15Z | JobID 37104590 | run full | Python /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/envs/spatial-ig/bin/python
+/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/envs/spatial-ig/bin/python /nfs/roberts/project/cpsc4710/cpsc4710_hx259/role_swap/experiment.py run --mode full --output /nfs/roberts/project/cpsc4710/cpsc4710_hx259/role_swap/work/full --original /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig --experiments /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments 
+Verified 0/40 saved trajectories. 40 pending.
+Offline snapshot: /nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3
+Inputs ready: 40 trajectories, 0 using original feature checkpoints.
+[1/40] left_right_0000_coco-test-teddy-bear-1159335_vase-1153429-a_move | native max drift 0 | 40 conditions saved
+[2/40] above_below_0000_coco-test-teddy-bear-1159335_vase-1153429-a_move-above_below | native max drift 0 | 40 conditions saved
+Both axis pilots passed; continuing full set.
+[3/40] left_right_0001_coco-test-teddy-bear-1159335_vase-1153429-b_move | native max drift 0 | 40 conditions saved
+[4/40] above_below_0001_coco-test-teddy-bear-1159335_vase-1153429-b_move-above_below | native max drift 0 | 40 conditions saved
+[5/40] left_right_0003_coco-test-clock-340344_remote-1111918-a_move | native max drift 0 | 40 conditions saved
+[6/40] above_below_0003_coco-test-clock-340344_remote-1111918-a_move-above_below | native max drift 0 | 40 conditions saved
+[7/40] left_right_0004_coco-test-clock-340344_remote-1111918-b_move | native max drift 0 | 40 conditions saved
+[8/40] above_below_0004_coco-test-clock-340344_remote-1111918-b_move-above_below | native max drift 0 | 40 conditions saved
+[9/40] left_right_0006_coco-test-banana-1042596_bowl-1533127-a_move | native max drift 0 | 40 conditions saved
+[10/40] above_below_0006_coco-test-banana-1042596_bowl-1533127-a_move-above_below | native max drift 0 | 40 conditions saved
+[11/40] left_right_0007_coco-test-banana-1042596_bowl-1533127-b_move | native max drift 0 | 40 conditions saved
+[12/40] above_below_0007_coco-test-banana-1042596_bowl-1533127-b_move-above_below | native max drift 0 | 40 conditions saved
+[13/40] left_right_0009_coco-test-backpack-1164368_scissors-1157946-a_move | native max drift 0 | 40 conditions saved
+[14/40] above_below_0009_coco-test-backpack-1164368_scissors-1157946-a_move-above_below | native max drift 0 | 40 conditions saved
+[15/40] left_right_0010_coco-test-backpack-1164368_scissors-1157946-b_move | native max drift 0 | 40 conditions saved
+[16/40] above_below_0010_coco-test-backpack-1164368_scissors-1157946-b_move-above_below | native max drift 0 | 40 conditions saved
+[17/40] left_right_0012_coco-test-clock-340344_vase-1153429-a_move | native max drift 0 | 40 conditions saved
+[18/40] above_below_0012_coco-test-clock-340344_vase-1153429-a_move-above_below | native max drift 0 | 40 conditions saved
+[19/40] left_right_0013_coco-test-clock-340344_vase-1153429-b_move | native max drift 0 | 40 conditions saved
+[20/40] above_below_0013_coco-test-clock-340344_vase-1153429-b_move-above_below | native max drift 0 | 40 conditions saved
+[21/40] left_right_0014_coco-test-remote-1111918_teddy-bear-1159335-a_move | native max drift 0 | 40 conditions saved
+[22/40] above_below_0014_coco-test-remote-1111918_teddy-bear-1159335-a_move-above_below | native max drift 0 | 40 conditions saved
+[23/40] left_right_0015_coco-test-remote-1111918_teddy-bear-1159335-b_move | native max drift 0 | 40 conditions saved
+[24/40] above_below_0015_coco-test-remote-1111918_teddy-bear-1159335-b_move-above_below | native max drift 0 | 40 conditions saved
+[25/40] left_right_0016_coco-test-clock-340344_teddy-bear-1159335-a_move | native max drift 0 | 40 conditions saved
+[26/40] above_below_0016_coco-test-clock-340344_teddy-bear-1159335-a_move-above_below | native max drift 0 | 40 conditions saved
+[27/40] left_right_0017_coco-test-clock-340344_teddy-bear-1159335-b_move | native max drift 0 | 40 conditions saved
+[28/40] above_below_0017_coco-test-clock-340344_teddy-bear-1159335-b_move-above_below | native max drift 0 | 40 conditions saved
+[29/40] left_right_0018_coco-test-banana-1042596_vase-1153429-a_move | native max drift 0 | 40 conditions saved
+[30/40] above_below_0018_coco-test-banana-1042596_vase-1153429-a_move-above_below | native max drift 0 | 40 conditions saved
+[31/40] left_right_0019_coco-test-banana-1042596_vase-1153429-b_move | native max drift 0 | 40 conditions saved
+[32/40] above_below_0019_coco-test-banana-1042596_vase-1153429-b_move-above_below | native max drift 0 | 40 conditions saved
+[33/40] left_right_0020_coco-test-bowl-1533127_vase-1153429-a_move | native max drift 0 | 40 conditions saved
+[34/40] above_below_0020_coco-test-bowl-1533127_vase-1153429-a_move-above_below | native max drift 0 | 40 conditions saved
+[35/40] left_right_0021_coco-test-bowl-1533127_vase-1153429-b_move | native max drift 0 | 40 conditions saved
+[36/40] above_below_0021_coco-test-bowl-1533127_vase-1153429-b_move-above_below | native max drift 0 | 40 conditions saved
+[37/40] left_right_0022_coco-test-backpack-1164368_clock-340344-a_move | native max drift 0 | 40 conditions saved
+[38/40] above_below_0022_coco-test-backpack-1164368_clock-340344-a_move-above_below | native max drift 0 | 40 conditions saved
+[39/40] left_right_0023_coco-test-backpack-1164368_clock-340344-b_move | native max drift 0 | 40 conditions saved
+[40/40] above_below_0023_coco-test-backpack-1164368_clock-340344-b_move-above_below | native max drift 0 | 40 conditions saved
+COMPLETE full | 1600 conditions | /nfs/roberts/project/cpsc4710/cpsc4710_hx259/role_swap/work/full/results.zip

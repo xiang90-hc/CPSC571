@@ -1,0 +1,4 @@
+condition,metric,full_n,full_success,unflagged_n,unflagged_success
+Small,directional_success,1280,1160,1250,1131
+Large,reproduction,63,12,63,12
+What'sUp,reproduction,75,28,75,28

@@ -1,0 +1,79 @@
+{
+  "complete": true,
+  "expected_tasks": 156,
+  "completed_tasks": 156,
+  "experiments": [
+    {
+      "experiment": "coco_left_right",
+      "split": "test",
+      "expected_tasks": 24,
+      "completed_tasks": 24,
+      "complete": true,
+      "ig_failed": 10,
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_left_right",
+      "error": ""
+    },
+    {
+      "experiment": "coco_above_below",
+      "split": "test",
+      "expected_tasks": 24,
+      "completed_tasks": 24,
+      "complete": true,
+      "ig_failed": 20,
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_above_below",
+      "error": ""
+    },
+    {
+      "experiment": "coco_background",
+      "split": "test",
+      "expected_tasks": 24,
+      "completed_tasks": 24,
+      "complete": true,
+      "ig_failed": 14,
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_background",
+      "error": ""
+    },
+    {
+      "experiment": "coco_wording",
+      "split": "test",
+      "expected_tasks": 24,
+      "completed_tasks": 24,
+      "complete": true,
+      "ig_failed": 8,
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/coco_wording",
+      "error": ""
+    },
+    {
+      "experiment": "whatsup_left_right",
+      "split": "whatsup",
+      "expected_tasks": 50,
+      "completed_tasks": 50,
+      "complete": true,
+      "ig_failed": 1,
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/whatsup_left_right",
+      "error": ""
+    },
+    {
+      "experiment": "dev_dense_path",
+      "split": "dev",
+      "expected_tasks": 5,
+      "completed_tasks": 5,
+      "complete": true,
+      "ig_failed": 0,
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_path",
+      "error": ""
+    },
+    {
+      "experiment": "dev_dense_ig",
+      "split": "dev",
+      "expected_tasks": 5,
+      "completed_tasks": 5,
+      "complete": true,
+      "ig_failed": 0,
+      "run_dir": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/final-suite-20261103T202613Z-dev-3506435/experiments/dev_dense_ig",
+      "error": ""
+    }
+  ],
+  "report_errors": [],
+  "baseline_run": "/nfs/roberts/project/cpsc4710/cpsc4710_hx259/spatial_path_ig/work/runs/20261103T202613Z-dev-3506435"
+}
